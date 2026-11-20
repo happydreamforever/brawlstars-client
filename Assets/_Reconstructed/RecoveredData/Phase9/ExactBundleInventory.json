@@ -1,0 +1,320 @@
+{
+  "count": 63,
+  "files": [
+    {
+      "file": "0535092c609ffa1315b08d4bea1ab708_monoscripts_ad063ab2c05f6c0e8c92843d6912cba7.bundle",
+      "bytes": 9683,
+      "sha256": "3801635154b77750934abc35b69e4afbaa771498e8dd03b4975b16327fe36908"
+    },
+    {
+      "file": "0535092c609ffa1315b08d4bea1ab708_unitybuiltinassets_6299abcdd4061b4c5d28ed2e369719fe.bundle",
+      "bytes": 55430,
+      "sha256": "03d19fc8dd4aa10e5c9090aa6d36b0745bc06b6a3f31d189b5d8491873119425"
+    },
+    {
+      "file": "catalog_1.12.bin",
+      "bytes": 69153,
+      "sha256": "bc44b33e8114cc873fb52841cfb08822bf9a94790ce5bb98515884352c8d3d6a"
+    },
+    {
+      "file": "catalog_1.12.hash",
+      "bytes": 32,
+      "sha256": "4a372e8a827cfa46488fc672e0cbf8631af477560b3f1f654c63a76f40582c12"
+    },
+    {
+      "file": "defaultlocalgroup_assets_8-bit_4efe23ef01a68fcf0799b228f1e0c4b9.bundle",
+      "bytes": 651896,
+      "sha256": "a3e150acba3206468e4573e8cd5f312376bfc5afa23d9ffa707522fb45c0f0c8"
+    },
+    {
+      "file": "defaultlocalgroup_assets_assets__brawlstars_configs_audioconfig.asset_55d63589fa65f093526af45d88ca0f1d.bundle",
+      "bytes": 3714069,
+      "sha256": "47a50c459deffcfacb04147b3532db457595b0193ef59d15f11edfe949f2b75b"
+    },
+    {
+      "file": "defaultlocalgroup_assets_assets__brawlstars_configs_boxconfig.asset_15f485bd2829dc75f5fefbcaeded69eb.bundle",
+      "bytes": 1929,
+      "sha256": "fe5a97203afb07f9448e318e72b7b6b72383bd3cbcf2f29da521a3df43638469"
+    },
+    {
+      "file": "defaultlocalgroup_assets_assets__brawlstars_configs_brawlersconfig.asset_f26c41322a3f26688b92f01626018cfd.bundle",
+      "bytes": 1670426,
+      "sha256": "19639d936201071919b2a6f173eed433e5720e02d160e2ce84bda07cd5754c73"
+    },
+    {
+      "file": "defaultlocalgroup_assets_assets__brawlstars_configs_gamemodesconfig.asset_2b174a55e51975c3b351ded41468b184.bundle",
+      "bytes": 2180,
+      "sha256": "71d45ac8fdf4ea96ad4f063b637753871b666e7d46cd3b5643044cf7089e31d3"
+    },
+    {
+      "file": "defaultlocalgroup_assets_assets__brawlstars_configs_mapsconfig.asset_a7e42809eacd5991ee4f3e86e8f637b1.bundle",
+      "bytes": 416302,
+      "sha256": "00d241ad2287f816062cf209026a16e31a583ce1af636eab3909f13fde2f2fa9"
+    },
+    {
+      "file": "defaultlocalgroup_assets_assets__brawlstars_configs_playernames.asset_16097ffe97061b9690f0b2139c0ce609.bundle",
+      "bytes": 1792,
+      "sha256": "8c2c54cf4b21ef8f0fe07f1e74e6a2cd5f6e2a6ead21437d3973593535f87ee6"
+    },
+    {
+      "file": "defaultlocalgroup_assets_assets__brawlstars_configs_questconfig.asset_718def5dc65171b2f07eedcb5358c025.bundle",
+      "bytes": 2117,
+      "sha256": "19df6016cf96b0b53b285d12a0a4de88d83e046ab4ff883248f9754756b9175d"
+    },
+    {
+      "file": "defaultlocalgroup_assets_assets__brawlstars_configs_starrdropconfig.asset_37e20752e81c291a3ac14c651a18720b.bundle",
+      "bytes": 1662,
+      "sha256": "68e676603ad04d4c44f59b421b9353facc83888584b08751963164755afec78d"
+    },
+    {
+      "file": "defaultlocalgroup_assets_barley_8eb3b5824fc4c851a0d574e646b1cb78.bundle",
+      "bytes": 478522,
+      "sha256": "236e93414c8ec4653a8cb51a3ad7006905c11a59e6476ad0c945890b28621f72"
+    },
+    {
+      "file": "defaultlocalgroup_assets_berry_806f006b9fae6678c5784ecea6a12368.bundle",
+      "bytes": 1528105,
+      "sha256": "d650de9425de82eac5df0cd309616962165846918310e557c900d295c529ec56"
+    },
+    {
+      "file": "defaultlocalgroup_assets_bo_e8a8b31da6e4b7dfc13e9fadb32f96a2.bundle",
+      "bytes": 1537081,
+      "sha256": "7029d23268e3df1cebc814443d7d4dc9790d53bfe7420e769e0dc7370764cdad"
+    },
+    {
+      "file": "defaultlocalgroup_assets_brock_c57a62e1af7d93797db8865787e99b66.bundle",
+      "bytes": 519917,
+      "sha256": "6371ac6dfb1f55441dbcb6ca8fa39d2fa6e727116da8ae65f1801978ffb06872"
+    },
+    {
+      "file": "defaultlocalgroup_assets_bull_70375bf650d6d5345148083df269da73.bundle",
+      "bytes": 1508484,
+      "sha256": "f41d99e0d061169cbfb207f884c3f0bb2ad15d2dd989199fc8a443e4cca237b3"
+    },
+    {
+      "file": "defaultlocalgroup_assets_buzz_45bad5ffcfd526784586f6aba91a614f.bundle",
+      "bytes": 2445948,
+      "sha256": "ead1adfee384c16fa7befacc5dda211e7ab064dbc5c4575b978423f03709af65"
+    },
+    {
+      "file": "defaultlocalgroup_assets_colette_b766c0835dce746fae10c1db8411c43e.bundle",
+      "bytes": 5357023,
+      "sha256": "a9cdddfc6809f64aac79a6600f4ff8a1dfa3d0a24b4b86252d1c724731ffdb5a"
+    },
+    {
+      "file": "defaultlocalgroup_assets_colt_aff59a57db465b38a6e00b715d66b57c.bundle",
+      "bytes": 2168361,
+      "sha256": "351e1ca74619a8af446771f72c8d2de9ccfa6fbec7f6440e02c9ea90c9513c67"
+    },
+    {
+      "file": "defaultlocalgroup_assets_crow_0f2d4baf51e36737850df480868940af.bundle",
+      "bytes": 3082058,
+      "sha256": "5054d8e85ae123dbefcd2ccc3bfe0e085afe50486a5beaee8696c0df65dd096d"
+    },
+    {
+      "file": "defaultlocalgroup_assets_darryl_92bdd3040129d955d234dc0737037afa.bundle",
+      "bytes": 980938,
+      "sha256": "5053885107127f6c1aa212948e0c199cdb28dedb7ae7ed7752ae411d09c1c1aa"
+    },
+    {
+      "file": "defaultlocalgroup_assets_doug_dab3e0208971774264fbe016ae3ac0ce.bundle",
+      "bytes": 2367307,
+      "sha256": "8c317a7836d8193086a0ebef8f5b2ab00b01eba9ca87ab24ac138d72733840d5"
+    },
+    {
+      "file": "defaultlocalgroup_assets_dynamike_0392a38eea6637b7c4f88dc1b2c3155e.bundle",
+      "bytes": 1739782,
+      "sha256": "90712154c4490c597ba9e7d0060a306e3af1eb81c1fd069aa4d25a71f39dae52"
+    },
+    {
+      "file": "defaultlocalgroup_assets_edgar_12a128dd09b87ecca08e934f0a4a9695.bundle",
+      "bytes": 1760021,
+      "sha256": "e0e7d0380c16d83dc1d7733d7bc1f082769c5cf15a8ded91a7f9a31215c5aee0"
+    },
+    {
+      "file": "defaultlocalgroup_assets_eve_8f033d8a189c232401c1951400c33445.bundle",
+      "bytes": 2893369,
+      "sha256": "a0299793845adeae91d2bb1b9003d341909eaf14571fe8d20910bcff114659ba"
+    },
+    {
+      "file": "defaultlocalgroup_assets_gale_aff886445f25eea683595308ba4594ad.bundle",
+      "bytes": 3465849,
+      "sha256": "aec68ba4b8f6f1b5d7ce32c4b4f0e840fbe7c51ac2362715d9161c16fb9e0645"
+    },
+    {
+      "file": "defaultlocalgroup_assets_gene_9fc23de35fd62634b8dc03917a0fe2ca.bundle",
+      "bytes": 1576465,
+      "sha256": "1bbc5a38ffbe0414f8a3b9fd9c385ab3db6cc50553f2f97eec3faca0400d62e3"
+    },
+    {
+      "file": "defaultlocalgroup_assets_gray_c6d13f6c39e628a556fd07b53e9595fa.bundle",
+      "bytes": 1340343,
+      "sha256": "68dba09ddd1eeb4c428135d8c933d4a64b317cbbdd8681327cd96991cf4fa6ce"
+    },
+    {
+      "file": "defaultlocalgroup_assets_griff_4b777c380c34743566db974e9d297e43.bundle",
+      "bytes": 2626764,
+      "sha256": "ac24b5c40969e4bd4583ab85a409267c04d96066cc51012d045b69ae74050259"
+    },
+    {
+      "file": "defaultlocalgroup_assets_grom_75764ccad58343aee7e95223f330d17c.bundle",
+      "bytes": 2511045,
+      "sha256": "968222450b3274ae4b44cb1af59d2f5016e131f0261d2a904b28c8ba76f543cc"
+    },
+    {
+      "file": "defaultlocalgroup_assets_jacky_b345064fd50349daadb011c3d5e84fb9.bundle",
+      "bytes": 2851547,
+      "sha256": "65a66efb3e6d183e53ea667505b33b23a7194f6cfd7ca6e256c08f2fc4b9febb"
+    },
+    {
+      "file": "defaultlocalgroup_assets_jessie_900728200d63aa1680f717085f36748a.bundle",
+      "bytes": 1860719,
+      "sha256": "4af022b48e4dbd92ca02472b4c7b62e087c5e7a0170f02acfe82bbd18822dd91"
+    },
+    {
+      "file": "defaultlocalgroup_assets_kenji_2afedf9b727a068dd9f4ef9098466aca.bundle",
+      "bytes": 1515111,
+      "sha256": "df5391a751564c3dc869ccb3e5fa06b685f09dbc35f105ae5c8dc3318a9efd60"
+    },
+    {
+      "file": "defaultlocalgroup_assets_kit_d079eb299dd1b28ebb3b235cd82ac518.bundle",
+      "bytes": 1378838,
+      "sha256": "ae6502b074439c1f45a486d0328d3b60c701481818c783897de95f2bc1058a14"
+    },
+    {
+      "file": "defaultlocalgroup_assets_leon_f509ab7237d061887171598b502d7843.bundle",
+      "bytes": 1701830,
+      "sha256": "c1702772b7164538d5e6ae8bd0172558b599e60b11cb866e79a01f721f1c4f85"
+    },
+    {
+      "file": "defaultlocalgroup_assets_lola_b61d590bd2afd36ef5394cb7b4de4694.bundle",
+      "bytes": 3292949,
+      "sha256": "4e46c9f9f3ddfdd70c442d5fef7cb5499efac06871ef087064dee32913bdf4fb"
+    },
+    {
+      "file": "defaultlocalgroup_assets_maisie_85fe4a3399b741a02b84329fd8ccfe22.bundle",
+      "bytes": 3459109,
+      "sha256": "8c944cef497f769ca64e1a151b89a8d60d791e32437fd10cab99d8e9fff67f57"
+    },
+    {
+      "file": "defaultlocalgroup_assets_mandy_866fea30187a0bd9abe75dfa572ffc8c.bundle",
+      "bytes": 4146593,
+      "sha256": "802dc8b8dcf7c62b163e40b1d2b2f6aa63026f9639760e7fc05a66ce4c126470"
+    },
+    {
+      "file": "defaultlocalgroup_assets_meg_b2a837ddb8c480918bafc0be21b63a1a.bundle",
+      "bytes": 3035823,
+      "sha256": "f0c9601006330f64ebfd648b78416635597afa664d847b4a41077dcece3b08c4"
+    },
+    {
+      "file": "defaultlocalgroup_assets_mortis_da7bc3147b261572f849cf14c11455e2.bundle",
+      "bytes": 707770,
+      "sha256": "7bb14eeeedddbbca4bda0e837522b72bb90173a4ada05f45a1b03dab7e925f95"
+    },
+    {
+      "file": "defaultlocalgroup_assets_nita_ffa64f1330b7bc88f8cda6040a191a48.bundle",
+      "bytes": 747553,
+      "sha256": "cb3582e62c6677b03cd1b560482d0e970b9a9baed2e669ba8393f49f19e1c20d"
+    },
+    {
+      "file": "defaultlocalgroup_assets_otis_dfb810753bb39ff7c25187181ce7816a.bundle",
+      "bytes": 2267753,
+      "sha256": "4e68c015ffeb91cd6975ff8a170cd2089f9318972f4c9ff96c8617ab74c48951"
+    },
+    {
+      "file": "defaultlocalgroup_assets_pam_748e9990ffc75c1cc5f43c6216980706.bundle",
+      "bytes": 3639803,
+      "sha256": "d4af8c330881c8a27b858db79a3eecc8b05f5a6020397c48799c8df0f59e3c91"
+    },
+    {
+      "file": "defaultlocalgroup_assets_penny_0e311059581f2aba679e6df9828d805a.bundle",
+      "bytes": 2950849,
+      "sha256": "6066b89179e78c0f1dea5be3664523b5c54793cdb2acd080d092c950908a7842"
+    },
+    {
+      "file": "defaultlocalgroup_assets_piper_23c90efd7dc4f08ddb762a2493991e7d.bundle",
+      "bytes": 1178103,
+      "sha256": "1ac7723a430db38e080889cdccd8431b86a2935020d9f3de08da8fdc75470326"
+    },
+    {
+      "file": "defaultlocalgroup_assets_poco_5c5e8c45acf2a3f20cd2bf57c6a0d324.bundle",
+      "bytes": 631107,
+      "sha256": "257607df6b971e05fbb679d3c8ade068d5eeff0a329103bbdb8c73c0c160fcb0"
+    },
+    {
+      "file": "defaultlocalgroup_assets_primo_ac11cd9b7eed5187f46ecb372a76ce83.bundle",
+      "bytes": 1737720,
+      "sha256": "4f12dd4d1b3dc3deb5d5c529dc0b57f658c34a8204959b859d67a715e8e24749"
+    },
+    {
+      "file": "defaultlocalgroup_assets_rico_b40020b78328e891957627102156000d.bundle",
+      "bytes": 1480755,
+      "sha256": "8f9c4eeefe8e30c4e47ea17c4e8c36c3c2eee110f7ac2b03fff8380bc94e4ebd"
+    },
+    {
+      "file": "defaultlocalgroup_assets_rosa_d13932521940a5aefdaf145b089cf914.bundle",
+      "bytes": 679761,
+      "sha256": "f5151251c10f3afaf4649803a16e85b55e059245123aef3e4a6d5141e94c1205"
+    },
+    {
+      "file": "defaultlocalgroup_assets_ruffs_89a44b209936552f054ac9fc483aaf26.bundle",
+      "bytes": 1500334,
+      "sha256": "7941234e833a1e7b2681fb9679c73e5c20e8750e05ec88adad502011001ee3d8"
+    },
+    {
+      "file": "defaultlocalgroup_assets_sandy_9e0bc69dd6b643990c0ea329e1e3f0d9.bundle",
+      "bytes": 2113040,
+      "sha256": "5ef5ec27710046db663ac76675cf9ec279e2d691c19bfa44f04c8056377a3114"
+    },
+    {
+      "file": "defaultlocalgroup_assets_shelly_15f881975f0cad23a715918e2807b8a9.bundle",
+      "bytes": 953180,
+      "sha256": "553dc730bc7f6b7baa274730a919dae35804511b6d6668147a03c6ab8bac84b6"
+    },
+    {
+      "file": "defaultlocalgroup_assets_spike_90d1f894ceb07d21295f2b633a373737.bundle",
+      "bytes": 3029627,
+      "sha256": "95a9831cb670ea96c47103612b0325bf42129cd1513dc2d883069a6f75c5dbb5"
+    },
+    {
+      "file": "defaultlocalgroup_assets_starrnova_18d9f5c60dcaac72e5f567dc080324eb.bundle",
+      "bytes": 3427865,
+      "sha256": "c910a761410042913b35964af74fced07e128d2cad87524e799dce171e40005e"
+    },
+    {
+      "file": "defaultlocalgroup_assets_stu_d3657faee2eb20e5c853d7d3b07a05cf.bundle",
+      "bytes": 3813926,
+      "sha256": "b0758a581511f2f60635b9eb29e01d66809f13517e3fef42e0e3559844475e80"
+    },
+    {
+      "file": "defaultlocalgroup_assets_surge_f81cee558c01339593857e88159997fb.bundle",
+      "bytes": 1205254,
+      "sha256": "070a761918bd6be36e5ec33e829fb12a81a1ed94ee7c215b979ab3d70237861a"
+    },
+    {
+      "file": "defaultlocalgroup_assets_tara_282e0352209e1833e8fe4f98fafb735b.bundle",
+      "bytes": 3311414,
+      "sha256": "f52467023836b7bbf4820fe97e7e20975a099f1223e48a179e3acc3f0b811b20"
+    },
+    {
+      "file": "defaultlocalgroup_assets_willow_d974c061866e27d3ebfaae50197c2001.bundle",
+      "bytes": 3769507,
+      "sha256": "722f1b8ec6248930155df1cfb63f0d240e5d9d1a8293fb4e55bb64a808c1b386"
+    },
+    {
+      "file": "defaultlocalgroup_scenes_assets__brawlstars_scenes_gameplay.unity_1b3f17f3ede26ddb57b391a8a520fb60.bundle",
+      "bytes": 6813140,
+      "sha256": "cf81db51507d095ea6ece4d0909bcb2ab5855b248c648397dc52d01637020818"
+    },
+    {
+      "file": "defaultlocalgroup_scenes_assets__brawlstars_scenes_menu.unity_d7a80b2dc57a54d3d341c9b5a52280b3.bundle",
+      "bytes": 19012048,
+      "sha256": "10c2d03f0799339a4c06bd82b1181a1209b5ee21860b75363fd128832f3c1c48"
+    },
+    {
+      "file": "duplicateassetisolation_assets_all_f2455d26638018dcfa93e1d5396daaec.bundle",
+      "bytes": 2397190,
+      "sha256": "808a3e3557a4af9e66ff18d9e8ba5f6283c41c1b6ddbc790e247916f6de3ce35"
+    }
+  ]
+}

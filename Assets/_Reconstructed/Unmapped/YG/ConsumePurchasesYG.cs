@@ -1,0 +1,1 @@
+using UnityEngine; namespace YG { public partial class ConsumePurchasesYG:MonoBehaviour { public object consumed; private void Start(){YG2.ConsumePurchases(true);RecoveredConcreteRuntime.InvokeEvent(consumed);} }}

@@ -1,0 +1,1696 @@
+{
+  "unityVersion": "6000.3.9f1",
+  "mapCount": 67,
+  "serializedMapObjectCount": 28,
+  "mapsPerMode": {
+    "GemGrab": 11,
+    "Knockout": 9,
+    "Wipeout": 8,
+    "Showdown": 11,
+    "Heist": 5,
+    "HotZone": 5,
+    "BrawlBall": 9,
+    "Bounty": 9
+  },
+  "serializedMapObjects": {
+    "0": [
+      {
+        "name": "Player",
+        "location": "Any",
+        "mode": "Any",
+        "pathId": -5764693226068287905
+      }
+    ],
+    "1": [
+      {
+        "name": "Friend",
+        "location": "Any",
+        "mode": "Any",
+        "pathId": 3155459563486828762
+      }
+    ],
+    "2": [
+      {
+        "name": "Enemy",
+        "location": "Any",
+        "mode": "Any",
+        "pathId": -6517179538593928557
+      }
+    ],
+    "<": [
+      {
+        "name": "Player Spawn Point",
+        "location": "Any",
+        "mode": "Any",
+        "pathId": -7059252006249076902
+      }
+    ],
+    ">": [
+      {
+        "name": "Enemy Spawn Point",
+        "location": "Any",
+        "mode": "Any",
+        "pathId": 8768493118367589386
+      }
+    ],
+    "Y": [
+      {
+        "name": "Y (Football)",
+        "location": "Football",
+        "mode": "Any",
+        "pathId": 4898418298019132664
+      },
+      {
+        "name": "Y",
+        "location": "Any",
+        "mode": "Any",
+        "pathId": 1635772719086113743
+      }
+    ],
+    "C": [
+      {
+        "name": "C (Football)",
+        "location": "Football",
+        "mode": "Any",
+        "pathId": 3886790542308582700
+      },
+      {
+        "name": "C",
+        "location": "Any",
+        "mode": "Any",
+        "pathId": 2981455801921120565
+      }
+    ],
+    "N": [
+      {
+        "name": "N (Football)",
+        "location": "Football",
+        "mode": "Any",
+        "pathId": 8067499233897822809
+      },
+      {
+        "name": "N",
+        "location": "Any",
+        "mode": "Any",
+        "pathId": -8166981882913977574
+      }
+    ],
+    "F": [
+      {
+        "name": "F (Football)",
+        "location": "Football",
+        "mode": "Any",
+        "pathId": -8718035955177190080
+      },
+      {
+        "name": "F (Dust)",
+        "location": "Dust",
+        "mode": "Any",
+        "pathId": 3878053930210033350
+      },
+      {
+        "name": "F (Mine)",
+        "location": "Mine",
+        "mode": "Any",
+        "pathId": 5907751911914566099
+      }
+    ],
+    "T": [
+      {
+        "name": "T (Dust)",
+        "location": "Dust",
+        "mode": "Any",
+        "pathId": -4555528418511963875
+      }
+    ],
+    "M": [
+      {
+        "name": "M (Dust)",
+        "location": "Dust",
+        "mode": "Any",
+        "pathId": 3293313876408464369
+      },
+      {
+        "name": "M (Mine)",
+        "location": "Mine",
+        "mode": "Any",
+        "pathId": 3773620845344864656
+      }
+    ],
+    "W": [
+      {
+        "name": "W (Dust)",
+        "location": "Dust",
+        "mode": "Any",
+        "pathId": -4383396762031123892
+      },
+      {
+        "name": "W (Mine)",
+        "location": "Mine",
+        "mode": "Any",
+        "pathId": -792546177138422335
+      }
+    ],
+    "X": [
+      {
+        "name": "X (Mine)",
+        "location": "Mine",
+        "mode": "Any",
+        "pathId": -4887397450316574961
+      }
+    ],
+    "4": [
+      {
+        "name": "4 (Showdown Crate)",
+        "location": "Any",
+        "mode": "Showdown",
+        "pathId": -4532588860015000179
+      }
+    ],
+    "-": [
+      {
+        "name": "Enemy Showdown",
+        "location": "Any",
+        "mode": "Showdown",
+        "pathId": -1822173941354753602
+      }
+    ],
+    "8": [
+      {
+        "name": "8 (Safe Enemy)",
+        "location": "Any",
+        "mode": "Heist",
+        "pathId": -4510362809582977946
+      },
+      {
+        "name": "8 (Hot Zone)",
+        "location": "Any",
+        "mode": "HotZone",
+        "pathId": -5901241565834917959
+      }
+    ],
+    "9": [
+      {
+        "name": "9 (Safe Friend)",
+        "location": "Any",
+        "mode": "Heist",
+        "pathId": 4670378582978150181
+      }
+    ],
+    "I": [
+      {
+        "name": "I",
+        "location": "Any",
+        "mode": "Any",
+        "pathId": 2484853598613544176
+      }
+    ],
+    "6": [
+      {
+        "name": "6 (Brawl Ball)",
+        "location": "Any",
+        "mode": "BrawlBall",
+        "pathId": -7059252006249076902
+      }
+    ],
+    "7": [
+      {
+        "name": "7 (Brawl Ball)",
+        "location": "Any",
+        "mode": "BrawlBall",
+        "pathId": 8768493118367589386
+      }
+    ]
+  },
+  "specialClientDerivedHandling": {
+    "8@Bounty": "scene-owned blueStarBounty marker",
+    "6@BrawlBall": "blue respawn slot; serialized MapObject uses Player Spawn Point prefab",
+    "7@BrawlBall": "red respawn slot; serialized MapObject uses Enemy Spawn Point prefab",
+    "8@Heist": "all recovered Heist grids contain two 8 cells and zero 9 cells; choose serialized enemy-safe (8) or friend-safe (9) prefab by proximity to 2=Enemy / 1=Friend spawn centroids"
+  },
+  "unresolvedTokenTotals": {
+    "3": 36,
+    "B": 313,
+    "D": 463,
+    "G": 2,
+    "H": 2,
+    "J": 1008,
+    "K": 3,
+    "L": 3,
+    "P": 1,
+    "Z": 1,
+    "a": 34,
+    "b": 136,
+    "c": 4,
+    "f": 2,
+    "v": 6
+  },
+  "maps": [
+    {
+      "nameEN": "Vantage Point",
+      "gridName": "GemGrab_14",
+      "mode": "GemGrab",
+      "location": "Mine",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 24,
+        "F": 138,
+        "M": 36,
+        "X": 16,
+        "Y": 10
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Hard Rock Mine",
+      "gridName": "GemGrab_1",
+      "mode": "GemGrab",
+      "location": "Mine",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 24,
+        "F": 138,
+        "I": 10,
+        "M": 28,
+        "X": 14,
+        "Y": 10
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Crystal Arcade",
+      "gridName": "GemGrab_2",
+      "mode": "GemGrab",
+      "location": "Mine",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "B": 10,
+        "C": 2,
+        "F": 126,
+        "I": 6,
+        "M": 16,
+        "N": 10,
+        "X": 4
+      },
+      "unresolvedNonMapObjectTokens": {
+        "B": 10
+      }
+    },
+    {
+      "nameEN": "Flooded Mine",
+      "gridName": "GemGrab_11",
+      "mode": "GemGrab",
+      "location": "Mine",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "F": 158,
+        "M": 18,
+        "T": 12,
+        "W": 44,
+        "X": 16
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Deathcap Cave",
+      "gridName": "GemGrab_3",
+      "mode": "GemGrab",
+      "location": "Mine",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 2,
+        "F": 130,
+        "M": 10,
+        "N": 30,
+        "T": 4,
+        "X": 10,
+        "Y": 2
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Merch Fort",
+      "gridName": "GemGrab_4",
+      "mode": "GemGrab",
+      "location": "Mine",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "B": 8,
+        "D": 8,
+        "F": 82,
+        "M": 44,
+        "X": 22
+      },
+      "unresolvedNonMapObjectTokens": {
+        "B": 8,
+        "D": 8
+      }
+    },
+    {
+      "nameEN": "Undermine",
+      "gridName": "GemGrab_5",
+      "mode": "GemGrab",
+      "location": "Mine",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "F": 166,
+        "M": 42,
+        "N": 8,
+        "T": 2,
+        "X": 2,
+        "Y": 8
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Chill Space",
+      "gridName": "GemGrab_7",
+      "mode": "GemGrab",
+      "location": "Mine",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 14,
+        "F": 118,
+        "M": 38,
+        "X": 10,
+        "Y": 18
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Dark Pool",
+      "gridName": "GemGrab_9",
+      "mode": "GemGrab",
+      "location": "Mine",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 8,
+        "F": 100,
+        "M": 30,
+        "N": 22,
+        "Y": 36
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Diamond Dust",
+      "gridName": "GemGrab_12",
+      "mode": "GemGrab",
+      "location": "Mine",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "F": 162,
+        "M": 63,
+        "X": 13,
+        "Y": 12
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Echo Chamber",
+      "gridName": "GemGrab_10",
+      "mode": "GemGrab",
+      "location": "Mine",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "F": 92,
+        "G": 2,
+        "H": 2,
+        "M": 30,
+        "W": 56,
+        "X": 10
+      },
+      "unresolvedNonMapObjectTokens": {
+        "H": 2,
+        "G": 2
+      }
+    },
+    {
+      "nameEN": "Goldarm Gulch",
+      "gridName": "Knockout_8",
+      "mode": "Knockout",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 2,
+        "F": 124,
+        "M": 72,
+        "T": 2,
+        "W": 52,
+        "Y": 4
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Belle's Rock",
+      "gridName": "Knockout_9",
+      "mode": "Knockout",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 4,
+        "F": 42,
+        "I": 10,
+        "M": 36,
+        "N": 48,
+        "T": 8,
+        "Y": 18
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Ends Meet",
+      "gridName": "Knockout_1",
+      "mode": "Knockout",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "B": 12,
+        "C": 12,
+        "F": 149,
+        "M": 40,
+        "T": 12,
+        "W": 8,
+        "X": 12,
+        "Y": 16,
+        "c": 2
+      },
+      "unresolvedNonMapObjectTokens": {
+        "c": 2,
+        "B": 12
+      }
+    },
+    {
+      "nameEN": "Middle Ground",
+      "gridName": "Knockout_2",
+      "mode": "Knockout",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "B": 12,
+        "C": 8,
+        "F": 24,
+        "M": 12,
+        "T": 4,
+        "W": 54,
+        "X": 12,
+        "Y": 20,
+        "a": 14
+      },
+      "unresolvedNonMapObjectTokens": {
+        "B": 12,
+        "a": 14
+      }
+    },
+    {
+      "nameEN": "Luis' Revenge",
+      "gridName": "Knockout_13",
+      "mode": "Knockout",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 24,
+        "F": 141,
+        "M": 30,
+        "N": 8,
+        "W": 18,
+        "X": 6,
+        "Y": 20,
+        "a": 8,
+        "f": 2
+      },
+      "unresolvedNonMapObjectTokens": {
+        "a": 8,
+        "f": 2
+      }
+    },
+    {
+      "nameEN": "Flaring Phoenix",
+      "gridName": "Knockout_15",
+      "mode": "Knockout",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 10,
+        "F": 114,
+        "I": 6,
+        "M": 74,
+        "W": 18,
+        "Y": 22
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Riverside",
+      "gridName": "Knockout_16",
+      "mode": "Knockout",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "F": 168,
+        "M": 90,
+        "T": 4,
+        "W": 88
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Flowing Springs",
+      "gridName": "Knockout_17",
+      "mode": "Knockout",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "B": 12,
+        "C": 4,
+        "D": 12,
+        "F": 84,
+        "M": 56,
+        "T": 2,
+        "W": 105,
+        "Y": 12
+      },
+      "unresolvedNonMapObjectTokens": {
+        "D": 12,
+        "B": 12
+      }
+    },
+    {
+      "nameEN": "X Marks the Spot",
+      "gridName": "Knockout_19",
+      "mode": "Knockout",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "B": 2,
+        "C": 2,
+        "F": 80,
+        "I": 5,
+        "M": 26,
+        "N": 6,
+        "T": 2,
+        "W": 44,
+        "Y": 8,
+        "v": 6
+      },
+      "unresolvedNonMapObjectTokens": {
+        "B": 2,
+        "v": 6
+      }
+    },
+    {
+      "nameEN": "Wicked Twig",
+      "gridName": "Deathmatch_6",
+      "mode": "Wipeout",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 20,
+        "F": 36,
+        "N": 14,
+        "W": 20,
+        "Y": 24
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Infinite Doom",
+      "gridName": "Deathmatch_1",
+      "mode": "Wipeout",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 6,
+        "F": 125,
+        "M": 16,
+        "N": 24,
+        "Y": 18
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Camping Grounds",
+      "gridName": "Deathmatch_2",
+      "mode": "Wipeout",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 4,
+        "F": 58,
+        "M": 94,
+        "N": 10,
+        "Y": 4
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Friendly Fire: Off",
+      "gridName": "Deathmatch_3",
+      "mode": "Wipeout",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 4,
+        "F": 32,
+        "M": 34,
+        "N": 6,
+        "T": 10,
+        "W": 69,
+        "Y": 12
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Translocator Exchange",
+      "gridName": "Deathmatch_4",
+      "mode": "Wipeout",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 4,
+        "F": 36,
+        "M": 58,
+        "N": 6,
+        "T": 10,
+        "Y": 10,
+        "a": 12,
+        "c": 2
+      },
+      "unresolvedNonMapObjectTokens": {
+        "a": 12,
+        "c": 2
+      }
+    },
+    {
+      "nameEN": "Slayer's Paradise",
+      "gridName": "Deathmatch_5",
+      "mode": "Wipeout",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 8,
+        "F": 56,
+        "M": 48,
+        "N": 10,
+        "T": 8,
+        "W": 18,
+        "Y": 18
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Quad Damage",
+      "gridName": "Deathmatch_7",
+      "mode": "Wipeout",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 10,
+        "F": 54,
+        "M": 46,
+        "T": 4,
+        "W": 36,
+        "Y": 12
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Spice Production",
+      "gridName": "Deathmatch_561",
+      "mode": "Wipeout",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 16,
+        "F": 108,
+        "M": 30,
+        "T": 4,
+        "X": 20
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Double Trouble",
+      "gridName": "Survival_611",
+      "mode": "Showdown",
+      "location": "Dust",
+      "rows": 60,
+      "cols": 60,
+      "symbols": {
+        "1": 10,
+        "2": 10,
+        "3": 12,
+        "4": 36,
+        "D": 14,
+        "F": 212,
+        "M": 404,
+        "T": 23,
+        "W": 50
+      },
+      "unresolvedNonMapObjectTokens": {
+        "3": 12,
+        "D": 14
+      }
+    },
+    {
+      "nameEN": "Skull Creek",
+      "gridName": "Survival_1",
+      "mode": "Showdown",
+      "location": "Dust",
+      "rows": 60,
+      "cols": 60,
+      "symbols": {
+        "1": 10,
+        "2": 10,
+        "3": 12,
+        "4": 22,
+        "B": 67,
+        "D": 12,
+        "F": 578,
+        "M": 233,
+        "N": 40,
+        "T": 27,
+        "W": 42,
+        "X": 98
+      },
+      "unresolvedNonMapObjectTokens": {
+        "3": 12,
+        "B": 67,
+        "D": 12
+      }
+    },
+    {
+      "nameEN": "Acid Lakes",
+      "gridName": "Survival_5",
+      "mode": "Showdown",
+      "location": "Dust",
+      "rows": 60,
+      "cols": 60,
+      "symbols": {
+        "1": 10,
+        "2": 10,
+        "4": 40,
+        "B": 11,
+        "C": 15,
+        "D": 84,
+        "F": 583,
+        "M": 202,
+        "N": 119,
+        "T": 59,
+        "W": 316,
+        "X": 40
+      },
+      "unresolvedNonMapObjectTokens": {
+        "D": 84,
+        "B": 11
+      }
+    },
+    {
+      "nameEN": "Island Invasion",
+      "gridName": "Survival_8",
+      "mode": "Showdown",
+      "location": "Dust",
+      "rows": 60,
+      "cols": 60,
+      "symbols": {
+        "1": 10,
+        "2": 10,
+        "4": 44,
+        "B": 4,
+        "C": 16,
+        "D": 18,
+        "F": 1040,
+        "M": 340,
+        "N": 16,
+        "W": 1200,
+        "Y": 52
+      },
+      "unresolvedNonMapObjectTokens": {
+        "D": 18,
+        "B": 4
+      }
+    },
+    {
+      "nameEN": "Hot Maze",
+      "gridName": "Survival_12",
+      "mode": "Showdown",
+      "location": "Dust",
+      "rows": 60,
+      "cols": 60,
+      "symbols": {
+        "1": 10,
+        "2": 10,
+        "4": 32,
+        "B": 28,
+        "C": 8,
+        "D": 55,
+        "F": 453,
+        "M": 201,
+        "N": 259,
+        "T": 21,
+        "W": 174,
+        "X": 50
+      },
+      "unresolvedNonMapObjectTokens": {
+        "D": 55,
+        "B": 28
+      }
+    },
+    {
+      "nameEN": "Scorched Stone",
+      "gridName": "Survival_2",
+      "mode": "Showdown",
+      "location": "Dust",
+      "rows": 60,
+      "cols": 60,
+      "symbols": {
+        "1": 10,
+        "2": 10,
+        "4": 32,
+        "B": 30,
+        "D": 38,
+        "F": 1054,
+        "M": 528
+      },
+      "unresolvedNonMapObjectTokens": {
+        "D": 38,
+        "B": 30
+      }
+    },
+    {
+      "nameEN": "Feast or Famine",
+      "gridName": "Survival_4",
+      "mode": "Showdown",
+      "location": "Dust",
+      "rows": 60,
+      "cols": 60,
+      "symbols": {
+        "1": 10,
+        "2": 10,
+        "3": 12,
+        "4": 24,
+        "B": 58,
+        "D": 113,
+        "F": 790,
+        "M": 216,
+        "T": 26,
+        "W": 185
+      },
+      "unresolvedNonMapObjectTokens": {
+        "B": 58,
+        "D": 113,
+        "3": 12
+      }
+    },
+    {
+      "nameEN": "Double Trouble",
+      "gridName": "Survival_7",
+      "mode": "Showdown",
+      "location": "Dust",
+      "rows": 60,
+      "cols": 60,
+      "symbols": {
+        "1": 10,
+        "2": 10,
+        "4": 36,
+        "D": 14,
+        "F": 212,
+        "M": 404,
+        "T": 23,
+        "W": 50
+      },
+      "unresolvedNonMapObjectTokens": {
+        "D": 14
+      }
+    },
+    {
+      "nameEN": "Cavern Churn",
+      "gridName": "Survival_6",
+      "mode": "Showdown",
+      "location": "Dust",
+      "rows": 60,
+      "cols": 60,
+      "symbols": {
+        "1": 10,
+        "2": 10,
+        "4": 35,
+        "C": 8,
+        "D": 25,
+        "F": 351,
+        "M": 1643,
+        "W": 9
+      },
+      "unresolvedNonMapObjectTokens": {
+        "D": 25
+      }
+    },
+    {
+      "nameEN": "Dune Drift",
+      "gridName": "Survival_10",
+      "mode": "Showdown",
+      "location": "Dust",
+      "rows": 60,
+      "cols": 60,
+      "symbols": {
+        "1": 10,
+        "2": 10,
+        "4": 24,
+        "B": 1,
+        "C": 17,
+        "D": 15,
+        "F": 245,
+        "M": 674,
+        "N": 11,
+        "T": 9,
+        "W": 106,
+        "Y": 22
+      },
+      "unresolvedNonMapObjectTokens": {
+        "D": 15,
+        "B": 1
+      }
+    },
+    {
+      "nameEN": "Ghost Point",
+      "gridName": "Survival_13",
+      "mode": "Showdown",
+      "location": "Dust",
+      "rows": 60,
+      "cols": 60,
+      "symbols": {
+        "1": 10,
+        "2": 10,
+        "4": 35,
+        "B": 36,
+        "D": 37,
+        "F": 1036,
+        "M": 340
+      },
+      "unresolvedNonMapObjectTokens": {
+        "B": 36,
+        "D": 37
+      }
+    },
+    {
+      "nameEN": "Bandit Stash",
+      "gridName": "Bankheist_1",
+      "mode": "Heist",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "8": 2,
+        "C": 2,
+        "D": 12,
+        "F": 72,
+        "N": 51,
+        "W": 48,
+        "Y": 4,
+        "b": 136
+      },
+      "unresolvedNonMapObjectTokens": {
+        "b": 136,
+        "D": 12
+      }
+    },
+    {
+      "nameEN": "Kaboom Canyon",
+      "gridName": "Bankheist_2",
+      "mode": "Heist",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "8": 2,
+        "B": 2,
+        "C": 4,
+        "F": 111,
+        "I": 12,
+        "M": 22,
+        "N": 8,
+        "T": 4,
+        "W": 32,
+        "Y": 20
+      },
+      "unresolvedNonMapObjectTokens": {
+        "B": 2
+      }
+    },
+    {
+      "nameEN": "Safe Zone",
+      "gridName": "Bankheist_3",
+      "mode": "Heist",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "8": 2,
+        "B": 8,
+        "C": 4,
+        "F": 92,
+        "I": 16,
+        "M": 26,
+        "T": 4,
+        "W": 36,
+        "X": 10
+      },
+      "unresolvedNonMapObjectTokens": {
+        "B": 8
+      }
+    },
+    {
+      "nameEN": "G.G. Mortuary",
+      "gridName": "Bankheist_4",
+      "mode": "Heist",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "8": 2,
+        "B": 4,
+        "F": 160,
+        "M": 10,
+        "N": 30,
+        "T": 4,
+        "W": 20,
+        "X": 2,
+        "Y": 10
+      },
+      "unresolvedNonMapObjectTokens": {
+        "B": 4
+      }
+    },
+    {
+      "nameEN": "Fancy Fencing",
+      "gridName": "Bankheist_5",
+      "mode": "Heist",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "8": 2,
+        "C": 8,
+        "D": 6,
+        "F": 80,
+        "N": 68,
+        "W": 39,
+        "Y": 8
+      },
+      "unresolvedNonMapObjectTokens": {
+        "D": 6
+      }
+    },
+    {
+      "nameEN": "Temple of Boom",
+      "gridName": "KingOfHill_3",
+      "mode": "HotZone",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "8": 2,
+        "C": 2,
+        "F": 88,
+        "M": 40,
+        "N": 14,
+        "T": 4,
+        "W": 24,
+        "X": 6
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Golden Hacks",
+      "gridName": "KingOfHill_6",
+      "mode": "HotZone",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "8": 1,
+        "C": 12,
+        "F": 114,
+        "M": 50,
+        "N": 8,
+        "T": 2,
+        "W": 16,
+        "X": 6,
+        "Y": 20
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Breakout Brawl",
+      "gridName": "KingOfHill_4",
+      "mode": "HotZone",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "8": 2,
+        "C": 8,
+        "F": 76,
+        "M": 53,
+        "N": 8,
+        "P": 1,
+        "T": 2,
+        "W": 40,
+        "X": 10,
+        "Y": 10,
+        "Z": 1
+      },
+      "unresolvedNonMapObjectTokens": {
+        "P": 1,
+        "Z": 1
+      }
+    },
+    {
+      "nameEN": "Controller Chaos",
+      "gridName": "KingOfHill_5",
+      "mode": "HotZone",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "8": 2,
+        "C": 6,
+        "F": 154,
+        "M": 72,
+        "T": 2,
+        "W": 20,
+        "X": 10,
+        "Y": 6
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Street Brawler 2",
+      "gridName": "KingOfHill_7",
+      "mode": "HotZone",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "8": 2,
+        "C": 6,
+        "F": 131,
+        "M": 42,
+        "T": 4,
+        "X": 12,
+        "Y": 18
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Sneaky Fields",
+      "gridName": "Laserball_4",
+      "mode": "BrawlBall",
+      "location": "Football",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "6": 3,
+        "7": 3,
+        "C": 12,
+        "F": 94,
+        "J": 112,
+        "Y": 70
+      },
+      "unresolvedNonMapObjectTokens": {
+        "J": 112
+      }
+    },
+    {
+      "nameEN": "Penalty Kick",
+      "gridName": "Laserball_10",
+      "mode": "BrawlBall",
+      "location": "Football",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "6": 3,
+        "7": 3,
+        "C": 12,
+        "F": 148,
+        "J": 112,
+        "N": 16,
+        "Y": 30
+      },
+      "unresolvedNonMapObjectTokens": {
+        "J": 112
+      }
+    },
+    {
+      "nameEN": "Galaxy Arena",
+      "gridName": "Laserball_30",
+      "mode": "BrawlBall",
+      "location": "Football",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "6": 3,
+        "7": 3,
+        "C": 12,
+        "F": 130,
+        "J": 112,
+        "N": 18,
+        "Y": 40
+      },
+      "unresolvedNonMapObjectTokens": {
+        "J": 112
+      }
+    },
+    {
+      "nameEN": "Shoulder Bash",
+      "gridName": "Laserball_31",
+      "mode": "BrawlBall",
+      "location": "Football",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "6": 3,
+        "7": 3,
+        "C": 4,
+        "F": 68,
+        "J": 112,
+        "N": 14,
+        "Y": 56
+      },
+      "unresolvedNonMapObjectTokens": {
+        "J": 112
+      }
+    },
+    {
+      "nameEN": "Center Field",
+      "gridName": "Laserball_33",
+      "mode": "BrawlBall",
+      "location": "Football",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "6": 3,
+        "7": 3,
+        "8": 1,
+        "C": 16,
+        "F": 98,
+        "J": 112,
+        "Y": 44
+      },
+      "unresolvedNonMapObjectTokens": {
+        "J": 112
+      }
+    },
+    {
+      "nameEN": "Warped Beach",
+      "gridName": "Laserball_34",
+      "mode": "BrawlBall",
+      "location": "Football",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "6": 3,
+        "7": 3,
+        "8": 1,
+        "C": 10,
+        "F": 32,
+        "J": 112,
+        "N": 6,
+        "Y": 66
+      },
+      "unresolvedNonMapObjectTokens": {
+        "J": 112
+      }
+    },
+    {
+      "nameEN": "Super Beach",
+      "gridName": "Laserball_6",
+      "mode": "BrawlBall",
+      "location": "Football",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "6": 3,
+        "7": 3,
+        "C": 10,
+        "F": 52,
+        "I": 6,
+        "J": 112,
+        "N": 32,
+        "Y": 24
+      },
+      "unresolvedNonMapObjectTokens": {
+        "J": 112
+      }
+    },
+    {
+      "nameEN": "Playbox",
+      "gridName": "Laserball_9",
+      "mode": "BrawlBall",
+      "location": "Football",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "6": 3,
+        "7": 3,
+        "C": 4,
+        "F": 100,
+        "J": 112,
+        "N": 12,
+        "Y": 50
+      },
+      "unresolvedNonMapObjectTokens": {
+        "J": 112
+      }
+    },
+    {
+      "nameEN": "Substitute",
+      "gridName": "Laserball_11",
+      "mode": "BrawlBall",
+      "location": "Football",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "6": 3,
+        "7": 3,
+        "C": 4,
+        "F": 82,
+        "J": 112,
+        "K": 2,
+        "L": 2,
+        "Y": 78
+      },
+      "unresolvedNonMapObjectTokens": {
+        "J": 112,
+        "L": 2,
+        "K": 2
+      }
+    },
+    {
+      "nameEN": "Stone Fort",
+      "gridName": "Wanted_3",
+      "mode": "Bounty",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 2,
+        "F": 164,
+        "I": 24,
+        "M": 8,
+        "N": 14,
+        "Y": 4
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Shooting Star",
+      "gridName": "Wanted_7",
+      "mode": "Bounty",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "B": 2,
+        "C": 4,
+        "F": 48,
+        "I": 8,
+        "M": 30,
+        "T": 2,
+        "W": 18,
+        "X": 6,
+        "Y": 2
+      },
+      "unresolvedNonMapObjectTokens": {
+        "B": 2
+      }
+    },
+    {
+      "nameEN": "Pool Party",
+      "gridName": "Wanted_10",
+      "mode": "Bounty",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 4,
+        "F": 56,
+        "M": 14,
+        "T": 24,
+        "W": 126,
+        "Y": 6
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Dry Season",
+      "gridName": "Wanted_14",
+      "mode": "Bounty",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 6,
+        "F": 100,
+        "I": 10,
+        "M": 26,
+        "Y": 6
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Beach Bounty",
+      "gridName": "Wanted_15",
+      "mode": "Bounty",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "B": 6,
+        "C": 8,
+        "F": 144,
+        "M": 46,
+        "N": 8,
+        "T": 14,
+        "X": 8
+      },
+      "unresolvedNonMapObjectTokens": {
+        "B": 6
+      }
+    },
+    {
+      "nameEN": "Sunstroke",
+      "gridName": "Wanted_16",
+      "mode": "Bounty",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "F": 122,
+        "M": 70,
+        "T": 2
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Chain Reaction",
+      "gridName": "Wanted_21",
+      "mode": "Bounty",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 12,
+        "F": 134,
+        "M": 12,
+        "N": 16,
+        "T": 8,
+        "W": 30,
+        "X": 8,
+        "Y": 16
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Cozy Cannons",
+      "gridName": "Wanted_25",
+      "mode": "Bounty",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "8": 1,
+        "C": 2,
+        "F": 144,
+        "M": 36,
+        "N": 32,
+        "T": 4,
+        "W": 18,
+        "X": 6,
+        "Y": 2
+      },
+      "unresolvedNonMapObjectTokens": {}
+    },
+    {
+      "nameEN": "Heat Wave",
+      "gridName": "Wanted_27",
+      "mode": "Bounty",
+      "location": "Dust",
+      "rows": 33,
+      "cols": 21,
+      "symbols": {
+        "1": 3,
+        "2": 3,
+        "C": 6,
+        "F": 160,
+        "K": 1,
+        "L": 1,
+        "M": 24,
+        "N": 14,
+        "X": 24,
+        "Y": 12
+      },
+      "unresolvedNonMapObjectTokens": {
+        "L": 1,
+        "K": 1
+      }
+    }
+  ]
+}

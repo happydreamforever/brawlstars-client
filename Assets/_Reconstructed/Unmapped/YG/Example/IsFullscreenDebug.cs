@@ -1,0 +1,1 @@
+using UnityEngine; namespace YG.Example { public partial class IsFullscreenDebug:MonoBehaviour { public object debugText; private void Start(){UpdateDebug();} public void UpdateDebug(){RecoveredCompatibilityPrimitives.SetText(debugText,"Fullscreen: "+Screen.fullScreen);} public void UpdateDebugInvoke(){UpdateDebug();} }}

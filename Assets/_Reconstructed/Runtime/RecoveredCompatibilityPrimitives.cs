@@ -1,0 +1,12 @@
+using System; using System.Collections; using System.Collections.Generic; using System.Reflection; using UnityEngine;
+public static class RecoveredCompatibilityPrimitives {
+ public static void SetText(object target,string value){if(target==null)return; if(target is UnityEngine.UI.Text u){u.text=value??string.Empty;return;} if(target is TMPro.TMP_Text t){t.text=value??string.Empty;return;} try{var p=target.GetType().GetProperty("text",BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic);if(p!=null&&p.CanWrite)p.SetValue(target,value??string.Empty,null);}catch{}}
+ public static List<T> List<T>(object source) where T:class{var r=new List<T>();if(source==null)return r;if(source is T one){r.Add(one);return r;}if(source is IEnumerable e)foreach(var x in e)if(x is T t)r.Add(t);return r;}
+ public static void SetActive(object source,bool active){foreach(var g in List<GameObject>(source))if(g)g.SetActive(active);}
+ public static Vector2 JoystickAxis(object source){var j=source as UltimateJoystick;return j?new Vector2(j.GetHorizontalAxis(),j.GetVerticalAxis()):Vector2.zero;}
+ public static Color ColorOr(object source,Color fallback){return source is Color c?c:fallback;}
+ public static IEnumerator NextFrame(){yield return null;}
+ public static string GetText(object target){if(target==null)return string.Empty;if(target is UnityEngine.UI.Text u)return u.text??string.Empty;if(target is TMPro.TMP_Text t)return t.text??string.Empty;if(target is UnityEngine.UI.InputField i)return i.text??string.Empty;if(target is TMPro.TMP_InputField ti)return ti.text??string.Empty;try{var p=target.GetType().GetProperty("text",BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic);var v=p!=null?p.GetValue(target,null):null;return v==null?string.Empty:v.ToString();}catch{return string.Empty;}}
+ public static bool GetToggle(object target,bool fallback=false){if(target is UnityEngine.UI.Toggle t)return t.isOn;try{var p=target?.GetType().GetProperty("isOn",BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic);if(p!=null&&p.GetValue(target,null) is bool b)return b;}catch{}return fallback;}
+ public static void SetToggle(object target,bool value){if(target is UnityEngine.UI.Toggle t){t.isOn=value;return;}try{var p=target?.GetType().GetProperty("isOn",BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic);if(p!=null&&p.CanWrite)p.SetValue(target,value,null);}catch{}}
+}

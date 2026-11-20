@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "targetUnity": "6000.3.9f1",
+  "csharpFiles": 270,
+  "csharpLexicalIssues": 0,
+  "emptyMethodCandidates": 0,
+  "sourceChecks": {
+    "return_default": 0,
+    "recovered_method_runtime": 0,
+    "not_implemented": 0,
+    "explicit_localhost": 0,
+    "offline_runtime_markers": 0,
+    "pending_markers": 0
+  },
+  "jsonFiles": 29,
+  "jsonIssues": 0,
+  "packages": {
+    "com.unity.ai.navigation": "2.0.10",
+    "com.unity.addressables": "2.8.1",
+    "com.unity.animation.rigging": "1.4.1",
+    "com.unity.cinemachine": "3.1.5",
+    "com.unity.inputsystem": "1.18.0",
+    "com.unity.render-pipelines.universal": "17.3.0",
+    "com.unity.ugui": "2.0.0"
+  },
+  "exactShippedBundles": 61,
+  "bundleHashMismatch": 0,
+  "bundleMissingAgainstV9": 0,
+  "editorFallbackAudioOgg": 171,
+  "unsupportedM4aRemaining": 0,
+  "addressablesCatalogUpdateDisabled": true,
+  "clientChatEndpointRecovered": "wss://brawl.dengame.ru/?chat=1&playerId=",
+  "clientPromoEndpointRecovered": "https://brawl.dengame.ru/promo/redeem-promo",
+  "offlineBackendIncluded": false,
+  "unityEditorCompileExecuted": false,
+  "issues": [],
+  "emptyMethods": []
+}

@@ -1,0 +1,1 @@
+namespace YG.Example { public partial class YandexMetricaExample { public static void TestSend(){YandexMetrica.Send("test_event",new System.Collections.Generic.Dictionary<string,string>{{"source","recovered-client"}});} }}

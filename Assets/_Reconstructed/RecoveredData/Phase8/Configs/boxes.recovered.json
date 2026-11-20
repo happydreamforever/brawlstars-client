@@ -1,0 +1,140 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": -6575650512302776860
+  },
+  "m_Name": "BoxConfig",
+  "boxes": [
+    {
+      "name": "0 Brawl",
+      "boxType": 0,
+      "minCoins": 20,
+      "maxCoins": 50,
+      "minGems": 0,
+      "maxGems": 0,
+      "minExp": 6,
+      "maxExp": 13,
+      "countBrawlers": 2,
+      "brawlerChance": 1.0,
+      "skinChance": 0.5,
+      "avatarChance": 2.0
+    },
+    {
+      "name": "1 Big",
+      "boxType": 1,
+      "minCoins": 60,
+      "maxCoins": 150,
+      "minGems": 0,
+      "maxGems": 0,
+      "minExp": 12,
+      "maxExp": 26,
+      "countBrawlers": 3,
+      "brawlerChance": 3.0,
+      "skinChance": 1.5,
+      "avatarChance": 5.0
+    },
+    {
+      "name": "2 Mega",
+      "boxType": 2,
+      "minCoins": 160,
+      "maxCoins": 400,
+      "minGems": 1,
+      "maxGems": 3,
+      "minExp": 24,
+      "maxExp": 52,
+      "countBrawlers": 4,
+      "brawlerChance": 10.0,
+      "skinChance": 5.0,
+      "avatarChance": 15.0
+    },
+    {
+      "name": "3 Omega",
+      "boxType": 3,
+      "minCoins": 360,
+      "maxCoins": 800,
+      "minGems": 10,
+      "maxGems": 10,
+      "minExp": 39,
+      "maxExp": 84,
+      "countBrawlers": 5,
+      "brawlerChance": 100.0,
+      "skinChance": 100.0,
+      "avatarChance": 50.0
+    },
+    {
+      "name": "4 Bling1",
+      "boxType": 4,
+      "minCoins": 40,
+      "maxCoins": 100,
+      "minGems": 0,
+      "maxGems": 0,
+      "minExp": 12,
+      "maxExp": 26,
+      "countBrawlers": 2,
+      "brawlerChance": 0.0,
+      "skinChance": 2.0,
+      "avatarChance": 4.0
+    },
+    {
+      "name": "5 Bling2",
+      "boxType": 5,
+      "minCoins": 120,
+      "maxCoins": 300,
+      "minGems": 0,
+      "maxGems": 0,
+      "minExp": 24,
+      "maxExp": 52,
+      "countBrawlers": 3,
+      "brawlerChance": 0.0,
+      "skinChance": 6.0,
+      "avatarChance": 12.0
+    },
+    {
+      "name": "6 Bling3",
+      "boxType": 6,
+      "minCoins": 360,
+      "maxCoins": 800,
+      "minGems": 2,
+      "maxGems": 6,
+      "minExp": 48,
+      "maxExp": 104,
+      "countBrawlers": 4,
+      "brawlerChance": 0.0,
+      "skinChance": 20.0,
+      "avatarChance": 40.0
+    },
+    {
+      "name": "7 Bling4",
+      "boxType": 7,
+      "minCoins": 720,
+      "maxCoins": 1600,
+      "minGems": 10,
+      "maxGems": 20,
+      "minExp": 77,
+      "maxExp": 165,
+      "countBrawlers": 5,
+      "brawlerChance": 0.0,
+      "skinChance": 50.0,
+      "avatarChance": 80.0
+    },
+    {
+      "name": "8 Bling5",
+      "boxType": 8,
+      "minCoins": 1440,
+      "maxCoins": 3200,
+      "minGems": 20,
+      "maxGems": 40,
+      "minExp": 128,
+      "maxExp": 278,
+      "countBrawlers": 6,
+      "brawlerChance": 0.0,
+      "skinChance": 100.0,
+      "avatarChance": 100.0
+    }
+  ]
+}

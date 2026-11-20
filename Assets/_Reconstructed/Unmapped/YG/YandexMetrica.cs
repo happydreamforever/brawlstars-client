@@ -1,0 +1,1 @@
+namespace YG { public partial class YandexMetrica { public static void Send(string eventName){RecoveredPlatformRuntime.Metric(eventName);} public static void Send(string eventName,object eventParams){RecoveredPlatformRuntime.Metric(eventName,eventParams);} }}

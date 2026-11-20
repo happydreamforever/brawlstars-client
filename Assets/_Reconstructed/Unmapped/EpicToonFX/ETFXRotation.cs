@@ -1,0 +1,1 @@
+using UnityEngine; namespace EpicToonFX { public partial class ETFXRotation:MonoBehaviour { public Vector3 rotateVector; public spaceEnum rotateSpace; private void Start(){transform.hasChanged=false;} private void Update(){transform.Rotate(rotateVector*Time.deltaTime,rotateSpace==spaceEnum.Local?Space.Self:Space.World);} public enum spaceEnum{Local=0,World=1} }}

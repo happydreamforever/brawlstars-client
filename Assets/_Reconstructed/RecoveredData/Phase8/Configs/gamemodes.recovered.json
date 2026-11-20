@@ -1,0 +1,78 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": -7274038851794609751
+  },
+  "m_Name": "GameModesConfig",
+  "gameModes": [
+    {
+      "gameMode": 0,
+      "ruName": "НОКАУТ",
+      "enName": "KNOCKOUT",
+      "trName": "NAKAVT",
+      "esName": "NOQUEO",
+      "deName": "KNOCKOUT"
+    },
+    {
+      "gameMode": 1,
+      "ruName": "ЗАХВАТ КРИСТАЛЛОВ",
+      "enName": "GEM GRAB",
+      "trName": "ELMAS KAPMACA",
+      "esName": "ATRAPAGEMAS",
+      "deName": "JUWELENJAGD"
+    },
+    {
+      "gameMode": 2,
+      "ruName": "ЗАЧИСТКА",
+      "enName": "WIPEOUT",
+      "trName": "TEMİZLİK",
+      "esName": "ANIQUILACIÓN",
+      "deName": "ELIMINIERUNG"
+    },
+    {
+      "gameMode": 3,
+      "ruName": "СТОЛКНОВЕНИЕ",
+      "enName": "SHOWDOWN",
+      "trName": "HESAPLAŞMA",
+      "esName": "SUPERVIVENCIA",
+      "deName": "SHOWDOWN"
+    },
+    {
+      "gameMode": 4,
+      "ruName": "ОГРАБЛЕНИЕ",
+      "enName": "HEIST",
+      "trName": "SOYGUN",
+      "esName": "ATRACO",
+      "deName": "TRESORRAUB"
+    },
+    {
+      "gameMode": 5,
+      "ruName": "ГОРЯЧАЯ ЗОНА",
+      "enName": "HOT ZONE",
+      "trName": "SICAK BÖLGE",
+      "esName": "ZONA RESTRINGIDA",
+      "deName": "HOTZONE"
+    },
+    {
+      "gameMode": 6,
+      "ruName": "БРОУЛБОЛ",
+      "enName": "BRAWL BALL",
+      "trName": "SAVAŞ TOPU",
+      "esName": "BALÓN BRAWL",
+      "deName": "BRAWLBALL"
+    },
+    {
+      "gameMode": 7,
+      "ruName": "НАГРАДА ЗА ПОИМКУ",
+      "enName": "BOUNTY",
+      "trName": "ÖDÜL AVI",
+      "esName": "CAZA ESTELAR",
+      "deName": "KOPFGELDJAGD"
+    }
+  ]
+}

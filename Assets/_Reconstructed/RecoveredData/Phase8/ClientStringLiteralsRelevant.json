@@ -1,0 +1,5297 @@
+[
+  {
+    "index": 48,
+    "dataIndex": 476,
+    "value": "\nNo Location found for Key={0}"
+  },
+  {
+    "index": 49,
+    "dataIndex": 506,
+    "value": "\nRetry count set to {0} but cannot retry request due to error {1}. To override use a custom AssetBundle provider."
+  },
+  {
+    "index": 63,
+    "dataIndex": 841,
+    "value": "\neventCamera: "
+  },
+  {
+    "index": 114,
+    "dataIndex": 1337,
+    "value": "            model."
+  },
+  {
+    "index": 132,
+    "dataIndex": 1947,
+    "value": "   KeyCode:"
+  },
+  {
+    "index": 140,
+    "dataIndex": 2082,
+    "value": "  isBrawler: "
+  },
+  {
+    "index": 158,
+    "dataIndex": 2332,
+    "value": " - RenderPass was not provided with an execute function."
+  },
+  {
+    "index": 173,
+    "dataIndex": 2706,
+    "value": " = model."
+  },
+  {
+    "index": 202,
+    "dataIndex": 3535,
+    "value": " as a regular texture, the pass needs to break."
+  },
+  {
+    "index": 207,
+    "dataIndex": 3691,
+    "value": " attempts to blit too many mips. The pass will be skipped."
+  },
+  {
+    "index": 208,
+    "dataIndex": 3749,
+    "value": " attempts to blit too many mips. There are not enough mips in the destination texture. The pass will be skipped."
+  },
+  {
+    "index": 209,
+    "dataIndex": 3861,
+    "value": " attempts to blit too many mips. There are not enough mips in the source texture. The pass will be skipped."
+  },
+  {
+    "index": 210,
+    "dataIndex": 3968,
+    "value": " attempts to blit too many slices. The pass will be skipped."
+  },
+  {
+    "index": 211,
+    "dataIndex": 4028,
+    "value": " attempts to blit too many slices. There are not enough slices in the destination array. The pass will be skipped."
+  },
+  {
+    "index": 212,
+    "dataIndex": 4142,
+    "value": " attempts to blit too many slices. There are not enough slices in the source array. The pass will be skipped."
+  },
+  {
+    "index": 218,
+    "dataIndex": 4478,
+    "value": " bits hash key, the calling method doesn't support this key size, please use the appropriate API"
+  },
+  {
+    "index": 227,
+    "dataIndex": 4795,
+    "value": " contains a PreviousModels specifier - it must also include a VersionString modifier"
+  },
+  {
+    "index": 241,
+    "dataIndex": 5586,
+    "value": " does not have an implementation of the RecordRenderGraph method. Please implement this method, or consider turning on Compatibility Mode (RenderGraph disabled) in the menu Edit > Project Settings > Graphics > URP. Otherwise the render pass will have no effect. For more information, refer to https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@latest/index.html?subfolder=/manual/customizing-urp.html."
+  },
+  {
+    "index": 259,
+    "dataIndex": 6462,
+    "value": " gameobject."
+  },
+  {
+    "index": 264,
+    "dataIndex": 6616,
+    "value": " has multiple entries with the same display name, this prevents selection in EnumPopup."
+  },
+  {
+    "index": 272,
+    "dataIndex": 7422,
+    "value": " implementing interface ITextEdition is missing the implementation for keyboardType. Assigning a value to ITextEdition.keyboardType will not update its value."
+  },
+  {
+    "index": 273,
+    "dataIndex": 7580,
+    "value": " implementing interface ITextEdition is missing the implementation for keyboardType. Calling ITextEdition.keyboardType of this type will always return Default."
+  },
+  {
+    "index": 274,
+    "dataIndex": 7739,
+    "value": " implementing interface ITextEdition is missing the implementation for touchScreenKeyboard. Calling ITextEdition.touchScreenKeyboard of this type will always return null."
+  },
+  {
+    "index": 283,
+    "dataIndex": 8008,
+    "value": " internal data binding error. Please report this using the '<b>Help/Report a bug...</b>' menu item."
+  },
+  {
+    "index": 288,
+    "dataIndex": 8193,
+    "value": " into this native pass.\n"
+  },
+  {
+    "index": 295,
+    "dataIndex": 8483,
+    "value": " is mapped to a "
+  },
+  {
+    "index": 296,
+    "dataIndex": 8499,
+    "value": " is missing a constructor for previous model type "
+  },
+  {
+    "index": 311,
+    "dataIndex": 8982,
+    "value": " model) {"
+  },
+  {
+    "index": 312,
+    "dataIndex": 8991,
+    "value": " model, Dictionary<string, fsData> serialized) {"
+  },
+  {
+    "index": 328,
+    "dataIndex": 9307,
+    "value": " reads a texture that "
+  },
+  {
+    "index": 330,
+    "dataIndex": 9346,
+    "value": " render pass will not be added."
+  },
+  {
+    "index": 339,
+    "dataIndex": 9902,
+    "value": " targets to, the pass needs to break."
+  },
+  {
+    "index": 358,
+    "dataIndex": 10726,
+    "value": " uses multisampled shader resolve and so can't have any more passes merged into it."
+  },
+  {
+    "index": 392,
+    "dataIndex": 11659,
+    "value": "!(evt is IPointerEventInternal pe) || pe.compatibilityMouseEvent == null"
+  },
+  {
+    "index": 394,
+    "dataIndex": 11733,
+    "value": "!pointerEvent.processed"
+  },
+  {
+    "index": 404,
+    "dataIndex": 11932,
+    "value": "\", model."
+  },
+  {
+    "index": 407,
+    "dataIndex": 11990,
+    "value": "\". The tile size will be increased. To remove the limit on the number of tiles, set the Wrap mode to Repeat in the Image Import Settings"
+  },
+  {
+    "index": 456,
+    "dataIndex": 14665,
+    "value": "$request_set_protocol_version_editor"
+  },
+  {
+    "index": 477,
+    "dataIndex": 14806,
+    "value": "&avatarBrawler={0}"
+  },
+  {
+    "index": 478,
+    "dataIndex": 14824,
+    "value": "&avatarId={0}"
+  },
+  {
+    "index": 479,
+    "dataIndex": 14837,
+    "value": "&cups={0}"
+  },
+  {
+    "index": 527,
+    "dataIndex": 16289,
+    "value": "' in skin '"
+  },
+  {
+    "index": 546,
+    "dataIndex": 16932,
+    "value": "' is trying to bind a texture on the command buffer that is already set as a fragment attachment (SetRenderAttachment/SetRenderAttachmentDepth). A texture cannot be used as both in one pass, please fix its usage in the pass builder."
+  },
+  {
+    "index": 547,
+    "dataIndex": 17164,
+    "value": "' is trying to bind a texture on the command buffer that is not registered by its builder. Please indicate to the pass builder how the texture is used (UseTexture/CreateTransientTexture)."
+  },
+  {
+    "index": 548,
+    "dataIndex": 17351,
+    "value": "' is trying to read a texture on the command buffer that is not registered by its builder. Please indicate to the pass builder that the texture is read (UseTexture/CreateTransientTexture)."
+  },
+  {
+    "index": 549,
+    "dataIndex": 17539,
+    "value": "' is trying to write a texture on the command buffer that is not registered by its builder. Please indicate to the pass builder that the texture is written (UseTexture/CreateTransientTexture)."
+  },
+  {
+    "index": 551,
+    "dataIndex": 17891,
+    "value": "' is using the legacy rendergraph API. You cannot use legacy passes with the Native Render Pass Compiler. The APIs that are compatible with the Native Render Pass Compiler are AddUnsafePass, AddComputePass and AddRasterRenderPass."
+  },
+  {
+    "index": 592,
+    "dataIndex": 19025,
+    "value": "'-' is not allowed at head of a sequence in STD3 mode, found at {0}"
+  },
+  {
+    "index": 593,
+    "dataIndex": 19092,
+    "value": "'-' is not allowed at tail of a sequence in STD3 mode, found at {0}"
+  },
+  {
+    "index": 626,
+    "dataIndex": 20561,
+    "value": "'{0}' updates are not enabled; InputSystem.settings.updateMode is set to '{1}'"
+  },
+  {
+    "index": 652,
+    "dataIndex": 21112,
+    "value": "(Windows Mixed Reality HMD)|(Microsoft HoloLens)|(^(WindowsMR Headset))"
+  },
+  {
+    "index": 658,
+    "dataIndex": 21302,
+    "value": "(^(Oculus Touch Controller))|(^(Oculus Quest Controller))"
+  },
+  {
+    "index": 692,
+    "dataIndex": 22018,
+    "value": ") that was already released or not yet created. Make sure you declare it for reading in your pass or you don't read it before it's been written to at least once."
+  },
+  {
+    "index": 693,
+    "dataIndex": 22179,
+    "value": ") that was never created. Check that there is at least one pass writing to it first."
+  },
+  {
+    "index": 699,
+    "dataIndex": 22322,
+    "value": "), previously set at (pass "
+  },
+  {
+    "index": 701,
+    "dataIndex": 22351,
+    "value": "). Resource was probably declared for writing more than once in the same pass."
+  },
+  {
+    "index": 709,
+    "dataIndex": 22542,
+    "value": "* ColorMode, Gamut: {0}"
+  },
+  {
+    "index": 710,
+    "dataIndex": 22565,
+    "value": "* ColorMode, Hdr: {0}"
+  },
+  {
+    "index": 714,
+    "dataIndex": 22639,
+    "value": "* Keyboard Hidden, Hard: {0}"
+  },
+  {
+    "index": 715,
+    "dataIndex": 22667,
+    "value": "* Keyboard Hidden, Normal: {0}"
+  },
+  {
+    "index": 716,
+    "dataIndex": 22697,
+    "value": "* Keyboard: {0}"
+  },
+  {
+    "index": 732,
+    "dataIndex": 23020,
+    "value": "* UiMode, Night: {0}"
+  },
+  {
+    "index": 733,
+    "dataIndex": 23040,
+    "value": "* UiMode, Type: {0}"
+  },
+  {
+    "index": 750,
+    "dataIndex": 23151,
+    "value": ", PublicKeyToken="
+  },
+  {
+    "index": 751,
+    "dataIndex": 23168,
+    "value": ", PublicKeyToken=null"
+  },
+  {
+    "index": 766,
+    "dataIndex": 23394,
+    "value": ", pass "
+  },
+  {
+    "index": 777,
+    "dataIndex": 23521,
+    "value": "- Pass Culling Disabled -\n"
+  },
+  {
+    "index": 799,
+    "dataIndex": 24103,
+    "value": "--content-width-menu"
+  },
+  {
+    "index": 872,
+    "dataIndex": 26673,
+    "value": "-unity-background-scale-mode"
+  },
+  {
+    "index": 873,
+    "dataIndex": 26701,
+    "value": "-unity-editor-text-rendering-mode"
+  },
+  {
+    "index": 878,
+    "dataIndex": 26799,
+    "value": "-unity-overflow-clip-box"
+  },
+  {
+    "index": 913,
+    "dataIndex": 27651,
+    "value": ".AddRenderPasses(): Missing material. "
+  },
+  {
+    "index": 931,
+    "dataIndex": 28494,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\2D\\Rendergraph\\CopyCameraSortingLayerPass.cs"
+  },
+  {
+    "index": 932,
+    "dataIndex": 28619,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\2D\\Rendergraph\\DrawLight2DPass.cs"
+  },
+  {
+    "index": 933,
+    "dataIndex": 28733,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\2D\\Rendergraph\\DrawNormal2DPass.cs"
+  },
+  {
+    "index": 934,
+    "dataIndex": 28848,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\2D\\Rendergraph\\DrawRenderer2DPass.cs"
+  },
+  {
+    "index": 935,
+    "dataIndex": 28965,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\2D\\Rendergraph\\DrawShadow2DPass.cs"
+  },
+  {
+    "index": 936,
+    "dataIndex": 29080,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\2D\\Rendergraph\\GlobalPropertiesPass.cs"
+  },
+  {
+    "index": 938,
+    "dataIndex": 29319,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\2D\\Rendergraph\\UpscalePass.cs"
+  },
+  {
+    "index": 940,
+    "dataIndex": 29531,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Decal\\DBuffer\\DBufferRenderPass.cs"
+  },
+  {
+    "index": 941,
+    "dataIndex": 29646,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Decal\\DBuffer\\DecalForwardEmissivePass.cs"
+  },
+  {
+    "index": 942,
+    "dataIndex": 29768,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Decal\\DecalPreviewPass.cs"
+  },
+  {
+    "index": 943,
+    "dataIndex": 29874,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Decal\\ScreenSpace\\DecalGBufferRenderPass.cs"
+  },
+  {
+    "index": 944,
+    "dataIndex": 29998,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Decal\\ScreenSpace\\DecalScreenSpaceRenderPass.cs"
+  },
+  {
+    "index": 947,
+    "dataIndex": 30321,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs"
+  },
+  {
+    "index": 948,
+    "dataIndex": 30444,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\CapturePass.cs"
+  },
+  {
+    "index": 949,
+    "dataIndex": 30546,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\ColorGradingLutPass.cs"
+  },
+  {
+    "index": 950,
+    "dataIndex": 30656,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\CopyColorPass.cs"
+  },
+  {
+    "index": 951,
+    "dataIndex": 30760,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\CopyDepthPass.cs"
+  },
+  {
+    "index": 952,
+    "dataIndex": 30864,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\DeferredPass.cs"
+  },
+  {
+    "index": 953,
+    "dataIndex": 30967,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\DepthNormalOnlyPass.cs"
+  },
+  {
+    "index": 954,
+    "dataIndex": 31077,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\DepthOnlyPass.cs"
+  },
+  {
+    "index": 955,
+    "dataIndex": 31181,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\DrawObjectsPass.cs"
+  },
+  {
+    "index": 956,
+    "dataIndex": 31287,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\DrawScreenSpaceUIPass.cs"
+  },
+  {
+    "index": 957,
+    "dataIndex": 31399,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\DrawSkyboxPass.cs"
+  },
+  {
+    "index": 958,
+    "dataIndex": 31504,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\FinalBlitPass.cs"
+  },
+  {
+    "index": 959,
+    "dataIndex": 31608,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\GBufferPass.cs"
+  },
+  {
+    "index": 960,
+    "dataIndex": 31710,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\HDRDebugViewPass.cs"
+  },
+  {
+    "index": 961,
+    "dataIndex": 31817,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\InvokeOnRenderObjectCallbackPass.cs"
+  },
+  {
+    "index": 962,
+    "dataIndex": 31940,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\MainLightShadowCasterPass.cs"
+  },
+  {
+    "index": 963,
+    "dataIndex": 32056,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\MotionVectorRenderPass.cs"
+  },
+  {
+    "index": 964,
+    "dataIndex": 32169,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\PostProcessPassRenderGraph.cs"
+  },
+  {
+    "index": 965,
+    "dataIndex": 32286,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\ProbeVolumeDebugPass.cs"
+  },
+  {
+    "index": 966,
+    "dataIndex": 32397,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\RenderObjectsPass.cs"
+  },
+  {
+    "index": 967,
+    "dataIndex": 32505,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\ScreenSpaceAmbientOcclusionPass.cs"
+  },
+  {
+    "index": 968,
+    "dataIndex": 32627,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\StencilCrossFadeRenderPass.cs"
+  },
+  {
+    "index": 969,
+    "dataIndex": 32744,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\XRDepthMotionPass.cs"
+  },
+  {
+    "index": 970,
+    "dataIndex": 32852,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\Passes\\XROcclusionMeshPass.cs"
+  },
+  {
+    "index": 971,
+    "dataIndex": 32962,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\RendererFeatures\\FullScreenPassRendererFeature.cs"
+  },
+  {
+    "index": 972,
+    "dataIndex": 33092,
+    "value": ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@7327e77c1cc2\\Runtime\\RendererFeatures\\OnTilePostProcessPass.cs"
+  },
+  {
+    "index": 1009,
+    "dataIndex": 33899,
+    "value": "/avatar/0/"
+  },
+  {
+    "index": 1014,
+    "dataIndex": 33979,
+    "value": "/games/"
+  },
+  {
+    "index": 1165,
+    "dataIndex": 36172,
+    "value": "170gems"
+  },
+  {
+    "index": 1204,
+    "dataIndex": 36650,
+    "value": "2000gems"
+  },
+  {
+    "index": 1211,
+    "dataIndex": 36715,
+    "value": "30gems"
+  },
+  {
+    "index": 1212,
+    "dataIndex": 36721,
+    "value": "360gems"
+  },
+  {
+    "index": 1219,
+    "dataIndex": 36747,
+    "value": "5000gems"
+  },
+  {
+    "index": 1221,
+    "dataIndex": 36764,
+    "value": "500gems"
+  },
+  {
+    "index": 1226,
+    "dataIndex": 36843,
+    "value": "6000coins"
+  },
+  {
+    "index": 1231,
+    "dataIndex": 36861,
+    "value": "80gems"
+  },
+  {
+    "index": 1233,
+    "dataIndex": 36868,
+    "value": "950gems"
+  },
+  {
+    "index": 1239,
+    "dataIndex": 36968,
+    "value": ": Modifying global state from this command buffer is not allowed. Please ensure your render graph pass allows modifying global state."
+  },
+  {
+    "index": 1241,
+    "dataIndex": 37150,
+    "value": ": Using raster commands from a pass with no active render target is not allowed as it will use an undefined render target state. Please set up pass render targets using SetRenderAttachments."
+  },
+  {
+    "index": 1261,
+    "dataIndex": 38987,
+    "value": ";AnyKey;Button;Axis;Key;DiscreteButton;Keyboard"
+  },
+  {
+    "index": 1287,
+    "dataIndex": 39356,
+    "value": "<Gamepad>/a"
+  },
+  {
+    "index": 1288,
+    "dataIndex": 39367,
+    "value": "<Gamepad>/b"
+  },
+  {
+    "index": 1289,
+    "dataIndex": 39378,
+    "value": "<Gamepad>/dpad"
+  },
+  {
+    "index": 1290,
+    "dataIndex": 39392,
+    "value": "<Gamepad>/dpad/down"
+  },
+  {
+    "index": 1291,
+    "dataIndex": 39411,
+    "value": "<Gamepad>/dpad/left"
+  },
+  {
+    "index": 1292,
+    "dataIndex": 39430,
+    "value": "<Gamepad>/dpad/right"
+  },
+  {
+    "index": 1293,
+    "dataIndex": 39450,
+    "value": "<Gamepad>/dpad/up"
+  },
+  {
+    "index": 1294,
+    "dataIndex": 39467,
+    "value": "<Gamepad>/leftShoulder"
+  },
+  {
+    "index": 1295,
+    "dataIndex": 39489,
+    "value": "<Gamepad>/leftStick"
+  },
+  {
+    "index": 1296,
+    "dataIndex": 39508,
+    "value": "<Gamepad>/leftStickPress"
+  },
+  {
+    "index": 1297,
+    "dataIndex": 39532,
+    "value": "<Gamepad>/leftshoulder"
+  },
+  {
+    "index": 1298,
+    "dataIndex": 39554,
+    "value": "<Gamepad>/rightShoulder"
+  },
+  {
+    "index": 1299,
+    "dataIndex": 39577,
+    "value": "<Gamepad>/rightStick"
+  },
+  {
+    "index": 1300,
+    "dataIndex": 39597,
+    "value": "<Gamepad>/rightStickPress"
+  },
+  {
+    "index": 1301,
+    "dataIndex": 39622,
+    "value": "<Gamepad>/rightshoulder"
+  },
+  {
+    "index": 1302,
+    "dataIndex": 39645,
+    "value": "<Gamepad>/x"
+  },
+  {
+    "index": 1303,
+    "dataIndex": 39656,
+    "value": "<Gamepad>/y"
+  },
+  {
+    "index": 1307,
+    "dataIndex": 39704,
+    "value": "<Keyboard>/a"
+  },
+  {
+    "index": 1308,
+    "dataIndex": 39716,
+    "value": "<Keyboard>/backspace"
+  },
+  {
+    "index": 1309,
+    "dataIndex": 39736,
+    "value": "<Keyboard>/d"
+  },
+  {
+    "index": 1310,
+    "dataIndex": 39748,
+    "value": "<Keyboard>/downArrow"
+  },
+  {
+    "index": 1311,
+    "dataIndex": 39768,
+    "value": "<Keyboard>/e"
+  },
+  {
+    "index": 1312,
+    "dataIndex": 39780,
+    "value": "<Keyboard>/end"
+  },
+  {
+    "index": 1313,
+    "dataIndex": 39794,
+    "value": "<Keyboard>/enter"
+  },
+  {
+    "index": 1314,
+    "dataIndex": 39810,
+    "value": "<Keyboard>/escape"
+  },
+  {
+    "index": 1315,
+    "dataIndex": 39827,
+    "value": "<Keyboard>/home"
+  },
+  {
+    "index": 1316,
+    "dataIndex": 39842,
+    "value": "<Keyboard>/leftAlt"
+  },
+  {
+    "index": 1317,
+    "dataIndex": 39860,
+    "value": "<Keyboard>/leftArrow"
+  },
+  {
+    "index": 1318,
+    "dataIndex": 39880,
+    "value": "<Keyboard>/leftCtrl"
+  },
+  {
+    "index": 1319,
+    "dataIndex": 39899,
+    "value": "<Keyboard>/leftShift"
+  },
+  {
+    "index": 1320,
+    "dataIndex": 39919,
+    "value": "<Keyboard>/pageDown"
+  },
+  {
+    "index": 1321,
+    "dataIndex": 39938,
+    "value": "<Keyboard>/pageUp"
+  },
+  {
+    "index": 1322,
+    "dataIndex": 39955,
+    "value": "<Keyboard>/q"
+  },
+  {
+    "index": 1323,
+    "dataIndex": 39967,
+    "value": "<Keyboard>/rightArrow"
+  },
+  {
+    "index": 1324,
+    "dataIndex": 39988,
+    "value": "<Keyboard>/rightShift"
+  },
+  {
+    "index": 1325,
+    "dataIndex": 40009,
+    "value": "<Keyboard>/s"
+  },
+  {
+    "index": 1326,
+    "dataIndex": 40021,
+    "value": "<Keyboard>/tab"
+  },
+  {
+    "index": 1327,
+    "dataIndex": 40035,
+    "value": "<Keyboard>/upArrow"
+  },
+  {
+    "index": 1328,
+    "dataIndex": 40053,
+    "value": "<Keyboard>/w"
+  },
+  {
+    "index": 1345,
+    "dataIndex": 40380,
+    "value": "<Unnamed Action Map>"
+  },
+  {
+    "index": 1381,
+    "dataIndex": 41168,
+    "value": "<color=#ff7337>{0} SAFE MODE ►</color> {1}"
+  },
+  {
+    "index": 1382,
+    "dataIndex": 41212,
+    "value": "<color=gray>[PROMO] Ответ: "
+  },
+  {
+    "index": 1383,
+    "dataIndex": 41244,
+    "value": "<color=lime>[PROMO] → Отправка: "
+  },
+  {
+    "index": 1428,
+    "dataIndex": 41878,
+    "value": "> key in the data "
+  },
+  {
+    "index": 1459,
+    "dataIndex": 43652,
+    "value": "A pass is using UseTextureRandomWrite on two versions of the same resource.  Make sure you only access the latest version."
+  },
+  {
+    "index": 1461,
+    "dataIndex": 43799,
+    "value": "A read lock may not be acquired with the write lock held in this mode."
+  },
+  {
+    "index": 1469,
+    "dataIndex": 44308,
+    "value": "A type '{0}' that is defined in a partially trusted assembly cannot be type forwarded from an assembly with a different Public Key Token or without a public key token. To fix this, please either turn on unsafeTypeForwarding flag in the configuration file or remove the TypeForwardedFrom attribute."
+  },
+  {
+    "index": 1498,
+    "dataIndex": 45440,
+    "value": "Accessor indexes cannot be passed ByRef."
+  },
+  {
+    "index": 1507,
+    "dataIndex": 45578,
+    "value": "Action '{0}' does not belong to an action map; nowhere to remove from"
+  },
+  {
+    "index": 1508,
+    "dataIndex": 45647,
+    "value": "Action '{0}' is not part of action map '{1}'"
+  },
+  {
+    "index": 1517,
+    "dataIndex": 46133,
+    "value": "Action number {0} in map '{1}' has no name"
+  },
+  {
+    "index": 1518,
+    "dataIndex": 46175,
+    "value": "ActionEventPtr is invalid"
+  },
+  {
+    "index": 1533,
+    "dataIndex": 46576,
+    "value": "AddNoResize assumes that list capacity is sufficient (Capacity {0}, Length {1}), requested length {2}!"
+  },
+  {
+    "index": 1536,
+    "dataIndex": 46720,
+    "value": "Adding the specified count to the semaphore would cause it to exceed its maximum count."
+  },
+  {
+    "index": 1540,
+    "dataIndex": 46934,
+    "value": "Additional Wireframe Modes"
+  },
+  {
+    "index": 1543,
+    "dataIndex": 47046,
+    "value": "Address with id '{0}' does not have any valid keys, skipping..."
+  },
+  {
+    "index": 1552,
+    "dataIndex": 47608,
+    "value": "Addressables.UnloadSceneAsync() - Cannot find handle for scene {0}"
+  },
+  {
+    "index": 1566,
+    "dataIndex": 48038,
+    "value": "Alignment requested: {0} is not a non-zero, positive power of two."
+  },
+  {
+    "index": 1581,
+    "dataIndex": 48760,
+    "value": "Already have an event buffer set! Was OnUpdate() called recursively?"
+  },
+  {
+    "index": 1594,
+    "dataIndex": 49193,
+    "value": "An action map called '"
+  },
+  {
+    "index": 1595,
+    "dataIndex": 49215,
+    "value": "An address incompatible with the requested protocol was used"
+  },
+  {
+    "index": 1615,
+    "dataIndex": 50586,
+    "value": "An item with the same key has already been added"
+  },
+  {
+    "index": 1616,
+    "dataIndex": 50634,
+    "value": "An item with the same key has already been added."
+  },
+  {
+    "index": 1617,
+    "dataIndex": 50683,
+    "value": "An item with the same key has already been added. Key: {0}"
+  },
+  {
+    "index": 1618,
+    "dataIndex": 50741,
+    "value": "An item with the same key has already been added: {0}"
+  },
+  {
+    "index": 1627,
+    "dataIndex": 51154,
+    "value": "AnimationEvent"
+  },
+  {
+    "index": 1631,
+    "dataIndex": 51241,
+    "value": "Any Key"
+  },
+  {
+    "index": 1636,
+    "dataIndex": 51566,
+    "value": "AnyKey"
+  },
+  {
+    "index": 1639,
+    "dataIndex": 51722,
+    "value": "Append access can be requested only in write-only mode."
+  },
+  {
+    "index": 1673,
+    "dataIndex": 53071,
+    "value": "Array passed to ComputeBuffer.SetData(array) must be blittable.\n{0}"
+  },
+  {
+    "index": 1674,
+    "dataIndex": 53138,
+    "value": "Array passed to GraphicsBuffer.SetData(array) must be blittable.\n{0}"
+  },
+  {
+    "index": 1675,
+    "dataIndex": 53206,
+    "value": "Array passed to RenderingCommandBuffer.SetBufferData(array) must be blittable.\n{0}"
+  },
+  {
+    "index": 1676,
+    "dataIndex": 53288,
+    "value": "Array passed to SetIndexBufferData must be blittable.\n"
+  },
+  {
+    "index": 1677,
+    "dataIndex": 53342,
+    "value": "Array passed to SetVertexBufferData must be blittable.\n"
+  },
+  {
+    "index": 1695,
+    "dataIndex": 53931,
+    "value": "Assembly-CSharp-firstpass"
+  },
+  {
+    "index": 1702,
+    "dataIndex": 54036,
+    "value": "Assets/_BrawlStars/Configs/AudioConfig.asset"
+  },
+  {
+    "index": 1703,
+    "dataIndex": 54080,
+    "value": "Assets/_BrawlStars/Configs/BoxConfig.asset"
+  },
+  {
+    "index": 1704,
+    "dataIndex": 54122,
+    "value": "Assets/_BrawlStars/Configs/BrawlersConfig.asset"
+  },
+  {
+    "index": 1705,
+    "dataIndex": 54169,
+    "value": "Assets/_BrawlStars/Configs/GameModesConfig.asset"
+  },
+  {
+    "index": 1706,
+    "dataIndex": 54217,
+    "value": "Assets/_BrawlStars/Configs/MapsConfig.asset"
+  },
+  {
+    "index": 1707,
+    "dataIndex": 54260,
+    "value": "Assets/_BrawlStars/Configs/PlayerNames.asset"
+  },
+  {
+    "index": 1708,
+    "dataIndex": 54304,
+    "value": "Assets/_BrawlStars/Configs/QuestConfig.asset"
+  },
+  {
+    "index": 1709,
+    "dataIndex": 54348,
+    "value": "Assets/_BrawlStars/Configs/StarrDropConfig.asset"
+  },
+  {
+    "index": 1710,
+    "dataIndex": 54396,
+    "value": "Assets/_BrawlStars/Scenes/Gameplay.unity"
+  },
+  {
+    "index": 1713,
+    "dataIndex": 54467,
+    "value": "AssignLocalBox"
+  },
+  {
+    "index": 1718,
+    "dataIndex": 54639,
+    "value": "AsyncFlowControl objects can be used to restore flow only on the Context that had its flow suppressed."
+  },
+  {
+    "index": 1732,
+    "dataIndex": 55439,
+    "value": "Attempt made to download bundle with stripped AssetBundleRequestOptions.  Ensure that StripDownloadOptions is not enabled for this bundle's group. '"
+  },
+  {
+    "index": 1758,
+    "dataIndex": 56877,
+    "value": "Attempted to set property InputSystem.actions during Play-mode which is not supported. Assigning this property is only allowed in Edit-mode."
+  },
+  {
+    "index": 1765,
+    "dataIndex": 57391,
+    "value": "Attempting to add duplicate graph instance mapping:\n{0} => {1}"
+  },
+  {
+    "index": 1766,
+    "dataIndex": 57453,
+    "value": "Attempting to add duplicate parent instance mapping:\n{0} => {1}"
+  },
+  {
+    "index": 1805,
+    "dataIndex": 59569,
+    "value": "Automatic HDR Tonemapping"
+  },
+  {
+    "index": 1806,
+    "dataIndex": 59594,
+    "value": "Available: {0}/{1}   Parent: {2}/{3}   MeasureMode: {4}/{5},   Computed: {6}/{7}"
+  },
+  {
+    "index": 1807,
+    "dataIndex": 59674,
+    "value": "Avatar is not of type humanoid."
+  },
+  {
+    "index": 1808,
+    "dataIndex": 59705,
+    "value": "Avatar is not valid."
+  },
+  {
+    "index": 1809,
+    "dataIndex": 59725,
+    "value": "Avatar is null."
+  },
+  {
+    "index": 1875,
+    "dataIndex": 61359,
+    "value": "BestFitMapping"
+  },
+  {
+    "index": 1881,
+    "dataIndex": 61625,
+    "value": "BinaryObjectMap"
+  },
+  {
+    "index": 1894,
+    "dataIndex": 62240,
+    "value": "Bindings.Requests"
+  },
+  {
+    "index": 1907,
+    "dataIndex": 63138,
+    "value": "Bitmap Rendering specified and screenRect.height is not rounded:{0}"
+  },
+  {
+    "index": 1908,
+    "dataIndex": 63205,
+    "value": "Bitmap Rendering specified and screenRect.width is not rounded:{0}"
+  },
+  {
+    "index": 1909,
+    "dataIndex": 63271,
+    "value": "Bitmap Rendering specified and screenRect.x is not rounded:{0}"
+  },
+  {
+    "index": 1910,
+    "dataIndex": 63333,
+    "value": "Bitmap Rendering specified and screenRect.y is not rounded:{0}"
+  },
+  {
+    "index": 1929,
+    "dataIndex": 63661,
+    "value": "Blit Bloom Mipmaps"
+  },
+  {
+    "index": 1930,
+    "dataIndex": 63679,
+    "value": "Blit Bloom Mipmaps (Dual)"
+  },
+  {
+    "index": 1931,
+    "dataIndex": 63704,
+    "value": "Blit Bloom Mipmaps (Kawase)"
+  },
+  {
+    "index": 1938,
+    "dataIndex": 63856,
+    "value": "Blit Pass Utility w. Material"
+  },
+  {
+    "index": 1942,
+    "dataIndex": 63939,
+    "value": "BlitPass: "
+  },
+  {
+    "index": 1954,
+    "dataIndex": 64418,
+    "value": "BodyEvent: transform={0}, body={1}, fellAsleep={2}"
+  },
+  {
+    "index": 1957,
+    "dataIndex": 64489,
+    "value": "Bones mapped для меша #{0} ({1})"
+  },
+  {
+    "index": 1961,
+    "dataIndex": 64573,
+    "value": "Both spans passed to Transform.InverseTransformDirections() must be the same length"
+  },
+  {
+    "index": 1962,
+    "dataIndex": 64656,
+    "value": "Both spans passed to Transform.InverseTransformPoints() must be the same length"
+  },
+  {
+    "index": 1963,
+    "dataIndex": 64735,
+    "value": "Both spans passed to Transform.InverseTransformVectors() must be the same length"
+  },
+  {
+    "index": 1964,
+    "dataIndex": 64815,
+    "value": "Both spans passed to Transform.TransformDirections() must be the same length"
+  },
+  {
+    "index": 1965,
+    "dataIndex": 64891,
+    "value": "Both spans passed to Transform.TransformPoints() must be the same length"
+  },
+  {
+    "index": 1966,
+    "dataIndex": 64963,
+    "value": "Both spans passed to Transform.TransformVectors() must be the same length"
+  },
+  {
+    "index": 1971,
+    "dataIndex": 65098,
+    "value": "Box"
+  },
+  {
+    "index": 1972,
+    "dataIndex": 65101,
+    "value": "Box Big "
+  },
+  {
+    "index": 1973,
+    "dataIndex": 65109,
+    "value": "Box Mega "
+  },
+  {
+    "index": 1974,
+    "dataIndex": 65118,
+    "value": "Box Omega "
+  },
+  {
+    "index": 1975,
+    "dataIndex": 65128,
+    "value": "Box Ultra "
+  },
+  {
+    "index": 1979,
+    "dataIndex": 65165,
+    "value": "BrawlerPodium is missing"
+  },
+  {
+    "index": 1980,
+    "dataIndex": 65189,
+    "value": "BrawlerPodium is missing in Init scene"
+  },
+  {
+    "index": 2082,
+    "dataIndex": 66969,
+    "value": "Calling IsPointerOverGameObject() from within event processing (such as from InputAction callbacks) will not work as expected; it will query UI state from the last frame"
+  },
+  {
+    "index": 2093,
+    "dataIndex": 67611,
+    "value": "Can only unbox from an object or interface type to a value type."
+  },
+  {
+    "index": 2099,
+    "dataIndex": 67937,
+    "value": "Can't convert a AngleUnit to a Dimension.Unit because it does not contain a valid keyword. Expected 'deg', 'grad', 'rad' or 'turn', but was {0}"
+  },
+  {
+    "index": 2100,
+    "dataIndex": 68080,
+    "value": "Can't convert a Length to a Dimension because it contains the '{0}' keyword."
+  },
+  {
+    "index": 2101,
+    "dataIndex": 68156,
+    "value": "Can't convert a LengthUnit to a Dimension.Unit because it does not contain a valid keyword. Expected 'px' or '%', but was {0}"
+  },
+  {
+    "index": 2102,
+    "dataIndex": 68281,
+    "value": "Can't convert a Rotate to a Dimension because it contains the '{0}' keyword."
+  },
+  {
+    "index": 2103,
+    "dataIndex": 68357,
+    "value": "Can't convert a TimeUnit to a Dimension.Unit because it does not contain a valid keyword. Expected 's' or 'ms', but was {0}"
+  },
+  {
+    "index": 2109,
+    "dataIndex": 68628,
+    "value": "Can't seek back over pre-existing data in append mode"
+  },
+  {
+    "index": 2130,
+    "dataIndex": 69793,
+    "value": "Cannot access a closed registry key."
+  },
+  {
+    "index": 2140,
+    "dataIndex": 70266,
+    "value": "Cannot add map '{0}' to asset '{1}' as it has already been added to asset '{2}'"
+  },
+  {
+    "index": 2146,
+    "dataIndex": 70658,
+    "value": "Cannot add, remove, or change elements of InputActionMap {0} while one or more of its actions are enabled"
+  },
+  {
+    "index": 2148,
+    "dataIndex": 70830,
+    "value": "Cannot allocate more than provided size in UnsafeScratchAllocator. Requested: {0} Size: {1} Capacity: {2}"
+  },
+  {
+    "index": 2150,
+    "dataIndex": 71103,
+    "value": "Cannot apply override to binding at index {0} in map '{1}' with only {2} bindings"
+  },
+  {
+    "index": 2160,
+    "dataIndex": 71642,
+    "value": "Cannot cast event with type '{0}' into ActionEvent"
+  },
+  {
+    "index": 2161,
+    "dataIndex": 71692,
+    "value": "Cannot cast event with type '{0}' into DeltaStateEvent"
+  },
+  {
+    "index": 2162,
+    "dataIndex": 71746,
+    "value": "Cannot cast event with type '{0}' into StateEvent"
+  },
+  {
+    "index": 2163,
+    "dataIndex": 71795,
+    "value": "Cannot cast event with type '{0}' into TextEvent"
+  },
+  {
+    "index": 2183,
+    "dataIndex": 72881,
+    "value": "Cannot create boxed TypedReference, ArgIterator, or RuntimeArgumentHandle Objects."
+  },
+  {
+    "index": 2191,
+    "dataIndex": 73439,
+    "value": "Cannot delete a subkey tree because the subkey does not exist."
+  },
+  {
+    "index": 2195,
+    "dataIndex": 73673,
+    "value": "Cannot determine whether UnityWebRequest succeeded or not from result : {0}"
+  },
+  {
+    "index": 2201,
+    "dataIndex": 73970,
+    "value": "Cannot find action map '{0}' in '{1}'"
+  },
+  {
+    "index": 2202,
+    "dataIndex": 74007,
+    "value": "Cannot find action map '{0}' in actions '{1}'"
+  },
+  {
+    "index": 2211,
+    "dataIndex": 74425,
+    "value": "Cannot find device with ID {0} referenced by event"
+  },
+  {
+    "index": 2229,
+    "dataIndex": 75302,
+    "value": "Cannot initialize a LocalKeyword with a null ComputeShader."
+  },
+  {
+    "index": 2230,
+    "dataIndex": 75361,
+    "value": "Cannot initialize a LocalKeyword with a null Shader."
+  },
+  {
+    "index": 2240,
+    "dataIndex": 75864,
+    "value": "Cannot iterate over controls in event of type '{0}'"
+  },
+  {
+    "index": 2242,
+    "dataIndex": 75952,
+    "value": "Cannot jump to non-local label '{0}' with a value. Only jumps to labels defined in outer blocks can pass values."
+  },
+  {
+    "index": 2245,
+    "dataIndex": 76164,
+    "value": "Cannot modify request at this time"
+  },
+  {
+    "index": 2252,
+    "dataIndex": 76494,
+    "value": "Cannot process request because the process ({0}) has exited."
+  },
+  {
+    "index": 2253,
+    "dataIndex": 76554,
+    "value": "Cannot process request because the process has exited."
+  },
+  {
+    "index": 2255,
+    "dataIndex": 76639,
+    "value": "Cannot queue state event for control '{0}' on device '{1}' because device has not been added to system"
+  },
+  {
+    "index": 2256,
+    "dataIndex": 76741,
+    "value": "Cannot queue state event for device '{0}' because device has not been added to system"
+  },
+  {
+    "index": 2257,
+    "dataIndex": 76826,
+    "value": "Cannot read a value of type '{0}' with size {1} from event on action '{2}' with value size {3}"
+  },
+  {
+    "index": 2271,
+    "dataIndex": 77667,
+    "value": "Cannot rename '{0}' to '{1}' in map '{2}' as the map already contains an action with that name"
+  },
+  {
+    "index": 2276,
+    "dataIndex": 78087,
+    "value": "Cannot restore context flow when it is not suppressed."
+  },
+  {
+    "index": 2279,
+    "dataIndex": 78254,
+    "value": "Cannot send delta state events against bitfield controls: {0}"
+  },
+  {
+    "index": 2283,
+    "dataIndex": 78430,
+    "value": "Cannot set a Request Header with a null or empty name"
+  },
+  {
+    "index": 2284,
+    "dataIndex": 78483,
+    "value": "Cannot set a Request header with a null"
+  },
+  {
+    "index": 2285,
+    "dataIndex": 78522,
+    "value": "Cannot set a UnityWebRequest's method to an empty or null string"
+  },
+  {
+    "index": 2326,
+    "dataIndex": 80868,
+    "value": "Cannot write to the registry key."
+  },
+  {
+    "index": 2366,
+    "dataIndex": 81857,
+    "value": "ChainOperation property should not be accessed unless ShouldChainRequest is true."
+  },
+  {
+    "index": 2388,
+    "dataIndex": 82553,
+    "value": "Choose between modes that validate pixel on screen."
+  },
+  {
+    "index": 2417,
+    "dataIndex": 83321,
+    "value": "Clear Targets Pass"
+  },
+  {
+    "index": 2433,
+    "dataIndex": 83604,
+    "value": "Cloud Saves Partially Restored!"
+  },
+  {
+    "index": 2463,
+    "dataIndex": 84683,
+    "value": "Combining FileMode: {0} with FileAccess: {1} is invalid."
+  },
+  {
+    "index": 2479,
+    "dataIndex": 85377,
+    "value": "Compiler error: Generated a subpass pass but no pass is currently active."
+  },
+  {
+    "index": 2480,
+    "dataIndex": 85450,
+    "value": "Compiler error: Pass is marked as beginning a native sub pass but no pass is currently active."
+  },
+  {
+    "index": 2496,
+    "dataIndex": 85870,
+    "value": "Console key values must be between 0 and 255 inclusive."
+  },
+  {
+    "index": 2503,
+    "dataIndex": 86095,
+    "value": "ContactBeginEvent: shapeA={0}, shapeB={1}, Id={2}"
+  },
+  {
+    "index": 2504,
+    "dataIndex": 86144,
+    "value": "ContactEndEvent: shapeA={0}, shapeB={1}, Id={2}"
+  },
+  {
+    "index": 2505,
+    "dataIndex": 86191,
+    "value": "ContactFilterEvent: physicwWorld={0}, shapeA={1}, shapeB={2}"
+  },
+  {
+    "index": 2514,
+    "dataIndex": 86395,
+    "value": "Context Menu"
+  },
+  {
+    "index": 2554,
+    "dataIndex": 88018,
+    "value": "Copy Pass Utility"
+  },
+  {
+    "index": 2556,
+    "dataIndex": 88056,
+    "value": "CopyCameraSortingLayer Pass"
+  },
+  {
+    "index": 2558,
+    "dataIndex": 88096,
+    "value": "CopyPass only supported for native render pass. Please use the blit functions instead for non native render pass platforms."
+  },
+  {
+    "index": 2583,
+    "dataIndex": 89795,
+    "value": "Could not fetch graph pointer root game object."
+  },
+  {
+    "index": 2594,
+    "dataIndex": 90324,
+    "value": "Could not find graph instance mapping to remove:\n{0} => {1}"
+  },
+  {
+    "index": 2597,
+    "dataIndex": 90593,
+    "value": "Could not find parent instance mapping to remove:\n{0} => {1}"
+  },
+  {
+    "index": 2601,
+    "dataIndex": 90746,
+    "value": "Could not find the drive  '{0}'. The drive might not be ready or might not be mapped."
+  },
+  {
+    "index": 2602,
+    "dataIndex": 90831,
+    "value": "Could not find the drive '{0}'. The drive might not be ready or might not be mapped."
+  },
+  {
+    "index": 2603,
+    "dataIndex": 90915,
+    "value": "Could not find the drive. The drive might not be ready or might not be mapped."
+  },
+  {
+    "index": 2615,
+    "dataIndex": 91469,
+    "value": "Could not run instantiation events on "
+  },
+  {
+    "index": 2616,
+    "dataIndex": 91507,
+    "value": "Could not run uninstantiation events on "
+  },
+  {
+    "index": 2617,
+    "dataIndex": 91547,
+    "value": "Could not store preference value"
+  },
+  {
+    "index": 2640,
+    "dataIndex": 92896,
+    "value": "CreateKeyValueCollectionPropertyBag"
+  },
+  {
+    "index": 2641,
+    "dataIndex": 92931,
+    "value": "CreateKeyValuePairPropertyBag"
+  },
+  {
+    "index": 2652,
+    "dataIndex": 93273,
+    "value": "Crunched Cubemap is not supported for textures created from script."
+  },
+  {
+    "index": 2692,
+    "dataIndex": 94150,
+    "value": "DEBUG MODE INFO ► "
+  },
+  {
+    "index": 2697,
+    "dataIndex": 94224,
+    "value": "DIRLIGHTMAP_COMBINED"
+  },
+  {
+    "index": 2714,
+    "dataIndex": 94923,
+    "value": "DOTween initialization (useSafeMode: "
+  },
+  {
+    "index": 2715,
+    "dataIndex": 94960,
+    "value": "DOTween's safe mode captured {0} errors. This is usually ok (it's what safe mode is there for) but if your game is encountering issues you should set Log Behaviour to Default in DOTween Utility Panel in order to get detailed warnings when an error is captured (consider that these errors are always on the user side)."
+  },
+  {
+    "index": 2723,
+    "dataIndex": 95387,
+    "value": "DYNAMICLIGHTMAP_ON"
+  },
+  {
+    "index": 2754,
+    "dataIndex": 96088,
+    "value": "Debug Menu"
+  },
+  {
+    "index": 2784,
+    "dataIndex": 96853,
+    "value": "Decal Preview Pass"
+  },
+  {
+    "index": 2840,
+    "dataIndex": 98646,
+    "value": "Deferred Pass"
+  },
+  {
+    "index": 2865,
+    "dataIndex": 99014,
+    "value": "Depth format for source or destination texture is not supported. Use AddBlitPass instead."
+  },
+  {
+    "index": 2930,
+    "dataIndex": 100911,
+    "value": "Disable Pass Culling"
+  },
+  {
+    "index": 2931,
+    "dataIndex": 100931,
+    "value": "Disable Pass Merging"
+  },
+  {
+    "index": 2977,
+    "dataIndex": 101845,
+    "value": "Draw Additional Lights Shadowmap"
+  },
+  {
+    "index": 2987,
+    "dataIndex": 102075,
+    "value": "Draw Main Light Shadowmap"
+  },
+  {
+    "index": 3001,
+    "dataIndex": 102431,
+    "value": "DrawProcedural is required for the On-Tile post processing feature but it is not supported by the platform. Pass will not execute."
+  },
+  {
+    "index": 3051,
+    "dataIndex": 103441,
+    "value": "ENABLE_DEBUG_MODE"
+  },
+  {
+    "index": 3085,
+    "dataIndex": 104525,
+    "value": "EmbeddedSplineDataType {0} does not match requested SplineData collection: {1}"
+  },
+  {
+    "index": 3095,
+    "dataIndex": 104829,
+    "value": "Empty render pass"
+  },
+  {
+    "index": 3103,
+    "dataIndex": 105286,
+    "value": "Enable the checkbox to display stats for instance culling."
+  },
+  {
+    "index": 3105,
+    "dataIndex": 105399,
+    "value": "Enable to clear all render textures before any rendergraph passes to check if some clears are missing."
+  },
+  {
+    "index": 3107,
+    "dataIndex": 105611,
+    "value": "Enable to force render graph to execute all passes in the order you registered them."
+  },
+  {
+    "index": 3110,
+    "dataIndex": 105807,
+    "value": "Enable to temporarily disable culling to assess if a pass is culled."
+  },
+  {
+    "index": 3111,
+    "dataIndex": 105875,
+    "value": "Enable to temporarily disable pass merging to diagnose issues or analyze performance."
+  },
+  {
+    "index": 3134,
+    "dataIndex": 106629,
+    "value": "Enhanced Key Usage"
+  },
+  {
+    "index": 3156,
+    "dataIndex": 107149,
+    "value": "Enum underlying type and the object must be same type or object must be a String. Type passed in was '{0}'; the enum underlying type was '{1}'."
+  },
+  {
+    "index": 3204,
+    "dataIndex": 109298,
+    "value": "Event '{0}' is last event in given buffer with size {1}"
+  },
+  {
+    "index": 3205,
+    "dataIndex": 109353,
+    "value": "Event Type"
+  },
+  {
+    "index": 3206,
+    "dataIndex": 109363,
+    "value": "Event improperly released."
+  },
+  {
+    "index": 3207,
+    "dataIndex": 109389,
+    "value": "Event is being dispatched recursively."
+  },
+  {
+    "index": 3208,
+    "dataIndex": 109427,
+    "value": "Event is used but not stopped."
+  },
+  {
+    "index": 3209,
+    "dataIndex": 109457,
+    "value": "Event must be a DeltaStateEvent but is "
+  },
+  {
+    "index": 3210,
+    "dataIndex": 109496,
+    "value": "Event must be a StateEvent or DeltaStateEvent but is "
+  },
+  {
+    "index": 3211,
+    "dataIndex": 109549,
+    "value": "Event must be a StateEvent or DeltaStateEvent but is a {0} instead"
+  },
+  {
+    "index": 3212,
+    "dataIndex": 109615,
+    "value": "Event must be a state event but is '{0}' instead"
+  },
+  {
+    "index": 3213,
+    "dataIndex": 109663,
+    "value": "Event target not set. Event type {0} requires a target."
+  },
+  {
+    "index": 3214,
+    "dataIndex": 109718,
+    "value": "Event.Use() should not be called for events of type {0}"
+  },
+  {
+    "index": 3215,
+    "dataIndex": 109773,
+    "value": "Event:"
+  },
+  {
+    "index": 3216,
+    "dataIndex": 109779,
+    "value": "Event: {0}   Position: {1} Modifiers: {2}"
+  },
+  {
+    "index": 3217,
+    "dataIndex": 109820,
+    "value": "Event: {0}  \"{1}\""
+  },
+  {
+    "index": 3218,
+    "dataIndex": 109837,
+    "value": "Event:{0}   Character:\\0   Modifiers:{1}   KeyCode:{2}"
+  },
+  {
+    "index": 3219,
+    "dataIndex": 109891,
+    "value": "EventSystem"
+  },
+  {
+    "index": 3220,
+    "dataIndex": 109902,
+    "value": "EventSystemBase"
+  },
+  {
+    "index": 3221,
+    "dataIndex": 109917,
+    "value": "Events cannot be dispatched more than once."
+  },
+  {
+    "index": 3224,
+    "dataIndex": 109983,
+    "value": "Exceeded budget for maximum input event throughput per InputSystem.Update(). Discarding remaining events. Increase InputSystem.settings.maxEventBytesPerUpdate or set it to 0 to remove the limit.\n"
+  },
+  {
+    "index": 3244,
+    "dataIndex": 110772,
+    "value": "Expected : after key \""
+  },
+  {
+    "index": 3297,
+    "dataIndex": 113427,
+    "value": "Extended Key Usage"
+  },
+  {
+    "index": 3348,
+    "dataIndex": 114399,
+    "value": "Failed purchase - "
+  },
+  {
+    "index": 3349,
+    "dataIndex": 114417,
+    "value": "Failed setting EventSystem.current to unknown EventSystem "
+  },
+  {
+    "index": 3353,
+    "dataIndex": 114634,
+    "value": "Failed to allocate a render texture for the dynamic atlas. Current Size = {0}x{1}. Requested Size = {2}x{3}."
+  },
+  {
+    "index": 3363,
+    "dataIndex": 115344,
+    "value": "Failed to create cubemap array texture because of invalid parameters."
+  },
+  {
+    "index": 3374,
+    "dataIndex": 116020,
+    "value": "Failed to load brawler '{0}': {1}"
+  },
+  {
+    "index": 3387,
+    "dataIndex": 116530,
+    "value": "Failed to toggle ignoreMipmapLimit, Texture '{0}' is not readable. You can make the texture readable in the Texture Import Settings."
+  },
+  {
+    "index": 3503,
+    "dataIndex": 120380,
+    "value": "Found a game object with EventSystem component but no corresponding BaseInputModule component - Debug UI input might not work correctly."
+  },
+  {
+    "index": 3527,
+    "dataIndex": 120902,
+    "value": "From pass '{0}' to pass '{1}' when trying to store resource '{2}' of type {3} at index {4} - "
+  },
+  {
+    "index": 3536,
+    "dataIndex": 121224,
+    "value": "FunctionKey"
+  },
+  {
+    "index": 3562,
+    "dataIndex": 122208,
+    "value": "GPUResidentDrawer Drawer mode is disabled. Enable it on your current RenderPipelineAsset"
+  },
+  {
+    "index": 3564,
+    "dataIndex": 122402,
+    "value": "GPUResidentDrawer The current mode does not allow the resident drawer. Check setting Allow In Edit Mode"
+  },
+  {
+    "index": 3571,
+    "dataIndex": 122809,
+    "value": "Game object '"
+  },
+  {
+    "index": 3572,
+    "dataIndex": 122822,
+    "value": "GameObject"
+  },
+  {
+    "index": 3573,
+    "dataIndex": 122832,
+    "value": "GameObject argument cannot be null"
+  },
+  {
+    "index": 3574,
+    "dataIndex": 122866,
+    "value": "GameObject parameter is null"
+  },
+  {
+    "index": 3575,
+    "dataIndex": 122894,
+    "value": "Gamepad"
+  },
+  {
+    "index": 3576,
+    "dataIndex": 122901,
+    "value": "Gameplay"
+  },
+  {
+    "index": 3577,
+    "dataIndex": 122909,
+    "value": "Gameplay Start"
+  },
+  {
+    "index": 3578,
+    "dataIndex": 122923,
+    "value": "Gameplay Stop"
+  },
+  {
+    "index": 3596,
+    "dataIndex": 123685,
+    "value": "Get Brawler"
+  },
+  {
+    "index": 3597,
+    "dataIndex": 123696,
+    "value": "Get Leaderboard"
+  },
+  {
+    "index": 3599,
+    "dataIndex": 123737,
+    "value": "Get Skin"
+  },
+  {
+    "index": 3612,
+    "dataIndex": 124135,
+    "value": "GetRenderPassEventRange: invalid renderPassEvent value cannot be found in the RenderPassEvent enumeration"
+  },
+  {
+    "index": 3630,
+    "dataIndex": 124501,
+    "value": "Given event is not a StateEvent or a DeltaStateEvent"
+  },
+  {
+    "index": 3631,
+    "dataIndex": 124553,
+    "value": "Given event pointer must not be null"
+  },
+  {
+    "index": 3635,
+    "dataIndex": 124715,
+    "value": "Global keyword {0} doesn't exist."
+  },
+  {
+    "index": 3639,
+    "dataIndex": 124797,
+    "value": "Gradient.mode could not be "
+  },
+  {
+    "index": 3666,
+    "dataIndex": 125903,
+    "value": "GraphicsBuffer must be created with usage mode UsageFlage.LockBufferForWrite to use LockBufferForWrite"
+  },
+  {
+    "index": 3701,
+    "dataIndex": 126630,
+    "value": "HBox"
+  },
+  {
+    "index": 3703,
+    "dataIndex": 126637,
+    "value": "HDR Debug Mode"
+  },
+  {
+    "index": 3704,
+    "dataIndex": 126651,
+    "value": "HDR Mode Change Requested"
+  },
+  {
+    "index": 3736,
+    "dataIndex": 127378,
+    "value": "HandleEventBubbleUp"
+  },
+  {
+    "index": 3737,
+    "dataIndex": 127397,
+    "value": "HandleEventBubbleUpDisabled"
+  },
+  {
+    "index": 3738,
+    "dataIndex": 127424,
+    "value": "HandleEventTrickleDown"
+  },
+  {
+    "index": 3739,
+    "dataIndex": 127446,
+    "value": "HandleEventTrickleDownDisabled"
+  },
+  {
+    "index": 3750,
+    "dataIndex": 127811,
+    "value": "HashMap is full"
+  },
+  {
+    "index": 3753,
+    "dataIndex": 127862,
+    "value": "Hashtable insert failed. Load factor too high. The most common cause is multiple threads writing to the Hashtable simultaneously."
+  },
+  {
+    "index": 3797,
+    "dataIndex": 129281,
+    "value": "HierarchyViewModel was modified."
+  },
+  {
+    "index": 3822,
+    "dataIndex": 130159,
+    "value": "I18N, Version=4.0.0.0, Culture=neutral, PublicKeyToken=0738eb9f132ed756"
+  },
+  {
+    "index": 3878,
+    "dataIndex": 131034,
+    "value": "IMESelectedObsoleteKey"
+  },
+  {
+    "index": 3910,
+    "dataIndex": 131502,
+    "value": "Ignoring event {0}: too many events dispatched recurively"
+  },
+  {
+    "index": 3921,
+    "dataIndex": 131841,
+    "value": "Immediate Mode"
+  },
+  {
+    "index": 3925,
+    "dataIndex": 131949,
+    "value": "In pass "
+  },
+  {
+    "index": 3926,
+    "dataIndex": 131957,
+    "value": "In pass '"
+  },
+  {
+    "index": 3927,
+    "dataIndex": 131966,
+    "value": "In pass '{0}' when trying to call SetRandomAccessAttachment/UseBufferRandomAccess with resource of type {1} at index {2} - "
+  },
+  {
+    "index": 3928,
+    "dataIndex": 132089,
+    "value": "In pass '{0}' when trying to use resource '{1}' of type `{2}` at index `{3}` - "
+  },
+  {
+    "index": 3929,
+    "dataIndex": 132168,
+    "value": "In pass '{0}' when trying to use resource '{1}' of type {2} at index {3} - "
+  },
+  {
+    "index": 3962,
+    "dataIndex": 134043,
+    "value": "Index should range from 0 to DrawSettings.maxShaderPasses ({0}), was {1}"
+  },
+  {
+    "index": 3982,
+    "dataIndex": 135144,
+    "value": "Indices allocated != Indices requested"
+  },
+  {
+    "index": 3988,
+    "dataIndex": 135361,
+    "value": "Infinite loop detected within LoadSceneAsync.WaitForCompletion. For more information see the notes under the Scenes section of the \"Synchronous Addressables\" page of the Addressables documentation, or consider using asynchronous scene loading code."
+  },
+  {
+    "index": 3994,
+    "dataIndex": 135773,
+    "value": "Init Envir inGame"
+  },
+  {
+    "index": 3995,
+    "dataIndex": 135790,
+    "value": "Init Game Success"
+  },
+  {
+    "index": 3996,
+    "dataIndex": 135807,
+    "value": "InitImmutableBox"
+  },
+  {
+    "index": 3998,
+    "dataIndex": 135841,
+    "value": "InitMutableBox"
+  },
+  {
+    "index": 4001,
+    "dataIndex": 135884,
+    "value": "InitParameterBox"
+  },
+  {
+    "index": 4026,
+    "dataIndex": 136555,
+    "value": "InputActionMap.ResolveBindings"
+  },
+  {
+    "index": 4030,
+    "dataIndex": 136698,
+    "value": "InputEventTrace"
+  },
+  {
+    "index": 4031,
+    "dataIndex": 136713,
+    "value": "InputEventTrace.onEvent"
+  },
+  {
+    "index": 4038,
+    "dataIndex": 136858,
+    "value": "InputManager.RestoreDevicesAfterDomainReload"
+  },
+  {
+    "index": 4049,
+    "dataIndex": 137175,
+    "value": "InputSystem.onEvent"
+  },
+  {
+    "index": 4101,
+    "dataIndex": 139250,
+    "value": "Internal HashMap error"
+  },
+  {
+    "index": 4102,
+    "dataIndex": 139272,
+    "value": "Internal HashMap error. idx {0}"
+  },
+  {
+    "index": 4121,
+    "dataIndex": 140207,
+    "value": "Invalid CameraEvent value \"{0}\"."
+  },
+  {
+    "index": 4130,
+    "dataIndex": 140713,
+    "value": "Invalid Key: {0}"
+  },
+  {
+    "index": 4133,
+    "dataIndex": 140767,
+    "value": "Invalid PhysicsWorld Transform Write Mode."
+  },
+  {
+    "index": 4136,
+    "dataIndex": 140902,
+    "value": "Invalid PropertyPath: No matching end quote for key."
+  },
+  {
+    "index": 4159,
+    "dataIndex": 141823,
+    "value": "Invalid XR setup for single-pass, trying to add too many views! Max supported: {0}"
+  },
+  {
+    "index": 4160,
+    "dataIndex": 141905,
+    "value": "Invalid XR setup for single-pass, trying to render too many views! Max supported: {0}"
+  },
+  {
+    "index": 4196,
+    "dataIndex": 143951,
+    "value": "Invalid custom error mode: "
+  },
+  {
+    "index": 4217,
+    "dataIndex": 144711,
+    "value": "Invalid index in GetKeyframeAndClampEdge. This is likely a bug."
+  },
+  {
+    "index": 4222,
+    "dataIndex": 144905,
+    "value": "Invalid input update mode: "
+  },
+  {
+    "index": 4223,
+    "dataIndex": 144932,
+    "value": "Invalid iterator passed to HashMap remove"
+  },
+  {
+    "index": 4224,
+    "dataIndex": 144973,
+    "value": "Invalid keyword for font "
+  },
+  {
+    "index": 4225,
+    "dataIndex": 144998,
+    "value": "Invalid keyword for image source "
+  },
+  {
+    "index": 4244,
+    "dataIndex": 145593,
+    "value": "Invalid read type request '{0}'."
+  },
+  {
+    "index": 4247,
+    "dataIndex": 145699,
+    "value": "Invalid render pass properties. One or more properties are zero."
+  },
+  {
+    "index": 4261,
+    "dataIndex": 146291,
+    "value": "Invalid texture size requested."
+  },
+  {
+    "index": 4267,
+    "dataIndex": 146440,
+    "value": "Invalid type: {0} passed to event expecting {1}"
+  },
+  {
+    "index": 4273,
+    "dataIndex": 146620,
+    "value": "Invalid write type request '{0}'."
+  },
+  {
+    "index": 4307,
+    "dataIndex": 147251,
+    "value": "IsBoxDrawing"
+  },
+  {
+    "index": 4421,
+    "dataIndex": 149254,
+    "value": "Item has already been added. Key in dictionary: '{0}'  Key being added: '{1}'"
+  },
+  {
+    "index": 4451,
+    "dataIndex": 149517,
+    "value": "JointEvent: joint={0}"
+  },
+  {
+    "index": 4483,
+    "dataIndex": 149785,
+    "value": "Key"
+  },
+  {
+    "index": 4484,
+    "dataIndex": 149788,
+    "value": "Key "
+  },
+  {
+    "index": 4485,
+    "dataIndex": 149792,
+    "value": "Key Agreement"
+  },
+  {
+    "index": 4486,
+    "dataIndex": 149805,
+    "value": "Key Encipherment"
+  },
+  {
+    "index": 4487,
+    "dataIndex": 149821,
+    "value": "Key Usage"
+  },
+  {
+    "index": 4488,
+    "dataIndex": 149830,
+    "value": "Key already in the list"
+  },
+  {
+    "index": 4489,
+    "dataIndex": 149853,
+    "value": "Key cannot be null."
+  },
+  {
+    "index": 4490,
+    "dataIndex": 149872,
+    "value": "Key: {0} is not present in the NativeParallelHashMap."
+  },
+  {
+    "index": 4491,
+    "dataIndex": 149925,
+    "value": "Key: {0} is not present."
+  },
+  {
+    "index": 4492,
+    "dataIndex": 149949,
+    "value": "Key="
+  },
+  {
+    "index": 4493,
+    "dataIndex": 149953,
+    "value": "KeyComparer"
+  },
+  {
+    "index": 4494,
+    "dataIndex": 149964,
+    "value": "KeyEvent"
+  },
+  {
+    "index": 4495,
+    "dataIndex": 149972,
+    "value": "KeyValuePairs"
+  },
+  {
+    "index": 4496,
+    "dataIndex": 149985,
+    "value": "Keyboard"
+  },
+  {
+    "index": 4497,
+    "dataIndex": 149993,
+    "value": "Keyboard Input Values\nHorizontal: "
+  },
+  {
+    "index": 4498,
+    "dataIndex": 150027,
+    "value": "Keyboard&Mouse"
+  },
+  {
+    "index": 4499,
+    "dataIndex": 150041,
+    "value": "Keys"
+  },
+  {
+    "index": 4500,
+    "dataIndex": 150045,
+    "value": "Keys="
+  },
+  {
+    "index": 4527,
+    "dataIndex": 150446,
+    "value": "LIGHTMAP_BICUBIC_SAMPLING"
+  },
+  {
+    "index": 4528,
+    "dataIndex": 150471,
+    "value": "LIGHTMAP_ON"
+  },
+  {
+    "index": 4529,
+    "dataIndex": 150482,
+    "value": "LIGHTMAP_SHADOW_MIXING"
+  },
+  {
+    "index": 4562,
+    "dataIndex": 151795,
+    "value": "Layout.LayoutDataStore"
+  },
+  {
+    "index": 4564,
+    "dataIndex": 151834,
+    "value": "LayoutDataStore"
+  },
+  {
+    "index": 4565,
+    "dataIndex": 151849,
+    "value": "LayoutDataStore requires at least one component size."
+  },
+  {
+    "index": 4570,
+    "dataIndex": 152012,
+    "value": "LayoutUpdater.DispatchChangeEvents"
+  },
+  {
+    "index": 4573,
+    "dataIndex": 152101,
+    "value": "LeaderboardShows"
+  },
+  {
+    "index": 4610,
+    "dataIndex": 153021,
+    "value": "Lens Flare Data Driven Pass"
+  },
+  {
+    "index": 4615,
+    "dataIndex": 153116,
+    "value": "LensFlareSRPAsset contains too deep recursive asset (> 16). Be careful to not have recursive aggregation, A contains B, B contains A, ... which will produce an infinite loop."
+  },
+  {
+    "index": 4639,
+    "dataIndex": 153938,
+    "value": "Light2D Pass"
+  },
+  {
+    "index": 4640,
+    "dataIndex": 153950,
+    "value": "Light2D SRT Pass"
+  },
+  {
+    "index": 4641,
+    "dataIndex": 153966,
+    "value": "Light2D Volumetric Pass"
+  },
+  {
+    "index": 4643,
+    "dataIndex": 154000,
+    "value": "Lighting Debug Mode"
+  },
+  {
+    "index": 4644,
+    "dataIndex": 154019,
+    "value": "Lighting Debug Modes"
+  },
+  {
+    "index": 4654,
+    "dataIndex": 154243,
+    "value": "List<{0}> passed to RenderingCommandBuffer.SetBufferData(List<>) must be blittable.\n{1}"
+  },
+  {
+    "index": 4655,
+    "dataIndex": 154330,
+    "value": "List<{0}> passed to {1} must be blittable.\n{2}"
+  },
+  {
+    "index": 4661,
+    "dataIndex": 154395,
+    "value": "Load Cloud Broken! But we tried to restore and load cloud saves. Local saves are disabled."
+  },
+  {
+    "index": 4677,
+    "dataIndex": 154888,
+    "value": "LoadLocalBox"
+  },
+  {
+    "index": 4682,
+    "dataIndex": 155008,
+    "value": "LoadResourceLocationKeysOp"
+  },
+  {
+    "index": 4683,
+    "dataIndex": 155034,
+    "value": "LoadStaticField"
+  },
+  {
+    "index": 4689,
+    "dataIndex": 155148,
+    "value": "Local Saves Partially Restored!"
+  },
+  {
+    "index": 4690,
+    "dataIndex": 155179,
+    "value": "Local keyword {0} doesn't exist in the compute shader."
+  },
+  {
+    "index": 4691,
+    "dataIndex": 155233,
+    "value": "Local keyword {0} doesn't exist in the shader."
+  },
+  {
+    "index": 4692,
+    "dataIndex": 155279,
+    "value": "LocalDataStoreSlot storage has been freed."
+  },
+  {
+    "index": 4710,
+    "dataIndex": 155731,
+    "value": "Low level rendergraph error: Attachments in renderpass do not match."
+  },
+  {
+    "index": 4711,
+    "dataIndex": 155799,
+    "value": "Low level rendergraph error: Shading rate image attachment in renderpass does not match."
+  },
+  {
+    "index": 4712,
+    "dataIndex": 155887,
+    "value": "Low level rendergraph error: last subpass with shader resolve must have all input attachments as memoryless attachments."
+  },
+  {
+    "index": 4713,
+    "dataIndex": 156007,
+    "value": "Low level rendergraph error: last subpass with shader resolve must have one color attachment."
+  },
+  {
+    "index": 4768,
+    "dataIndex": 157217,
+    "value": "MainUploadScatterInstances"
+  },
+  {
+    "index": 4784,
+    "dataIndex": 157598,
+    "value": "Map Overlays"
+  },
+  {
+    "index": 4785,
+    "dataIndex": 157610,
+    "value": "Map Size"
+  },
+  {
+    "index": 4786,
+    "dataIndex": 157618,
+    "value": "Map count cannot exceed byte.MaxValue="
+  },
+  {
+    "index": 4787,
+    "dataIndex": 157656,
+    "value": "Map number {0} has no name"
+  },
+  {
+    "index": 4788,
+    "dataIndex": 157682,
+    "value": "Mapping for neutral culture "
+  },
+  {
+    "index": 4789,
+    "dataIndex": 157710,
+    "value": "Maps added to an input action asset must be named"
+  },
+  {
+    "index": 4808,
+    "dataIndex": 158136,
+    "value": "Material Validation Mode"
+  },
+  {
+    "index": 4816,
+    "dataIndex": 158480,
+    "value": "Max Full Frame Tone Map Luminance"
+  },
+  {
+    "index": 4822,
+    "dataIndex": 158800,
+    "value": "Max Tone Map Luminance"
+  },
+  {
+    "index": 4832,
+    "dataIndex": 159365,
+    "value": "MaxRequests must be 1 or greater."
+  },
+  {
+    "index": 4837,
+    "dataIndex": 159460,
+    "value": "Maximum event size is "
+  },
+  {
+    "index": 4838,
+    "dataIndex": 159482,
+    "value": "Maximum number of queued events exceeded. Set the 'maxQueuedEventsPerUpdate' setting to a higher value if you need to queue more events than this. "
+  },
+  {
+    "index": 4867,
+    "dataIndex": 160318,
+    "value": "MemberInfo requested for ISerializable type."
+  },
+  {
+    "index": 4874,
+    "dataIndex": 160549,
+    "value": "Menu"
+  },
+  {
+    "index": 4877,
+    "dataIndex": 160607,
+    "value": "Merging the passes would use more than {0} attachments."
+  },
+  {
+    "index": 4878,
+    "dataIndex": 160662,
+    "value": "Merging the passes would use more than {0} native subpasses."
+  },
+  {
+    "index": 4950,
+    "dataIndex": 162675,
+    "value": "Min Tone Map Luminance"
+  },
+  {
+    "index": 4954,
+    "dataIndex": 162731,
+    "value": "Mipmap Streaming"
+  },
+  {
+    "index": 4966,
+    "dataIndex": 163128,
+    "value": "Missing shader. ColorGradingLutPass render pass will not execute. Check for missing reference in the renderer resources."
+  },
+  {
+    "index": 4967,
+    "dataIndex": 163248,
+    "value": "Missing shader. PostProcessing render passes will not execute. Check for missing reference in the renderer resources."
+  },
+  {
+    "index": 4972,
+    "dataIndex": 163490,
+    "value": "Missing {0}. Copy Color render pass will not execute. Check for missing reference in the renderer resources."
+  },
+  {
+    "index": 4973,
+    "dataIndex": 163598,
+    "value": "Missing {0}. Copy Depth render pass will not execute. Check for missing reference in the renderer resources."
+  },
+  {
+    "index": 4974,
+    "dataIndex": 163706,
+    "value": "Missing {0}. {1} render pass will not execute. Check for missing reference in the renderer resources."
+  },
+  {
+    "index": 4980,
+    "dataIndex": 163833,
+    "value": "ModifierKeysChanged"
+  },
+  {
+    "index": 4983,
+    "dataIndex": 164037,
+    "value": "Modifying the parent of a VisualElement while it’s already being modified is not allowed and can cause undefined behavior. Did you change the hierarchy during an AttachToPanelEvent or DetachFromPanelEvent?"
+  },
+  {
+    "index": 4994,
+    "dataIndex": 164496,
+    "value": "More than byte.MaxValue InputActionMaps in a single InputActionState"
+  },
+  {
+    "index": 4997,
+    "dataIndex": 164652,
+    "value": "More than one EventSystem detected in scene. Destroying EventSystem owned by DebugUpdater."
+  },
+  {
+    "index": 5022,
+    "dataIndex": 165435,
+    "value": "Multiple PlayerInputManagers in the game. There should only be one PlayerInputManager"
+  },
+  {
+    "index": 5042,
+    "dataIndex": 166662,
+    "value": "Mutating a key collection derived from a dictionary is not allowed."
+  },
+  {
+    "index": 5050,
+    "dataIndex": 166824,
+    "value": "NYBoxBlingUltra"
+  },
+  {
+    "index": 5051,
+    "dataIndex": 166839,
+    "value": "NYBoxOmega"
+  },
+  {
+    "index": 5052,
+    "dataIndex": 166849,
+    "value": "NYStarrLegendary"
+  },
+  {
+    "index": 5087,
+    "dataIndex": 167663,
+    "value": "Neither Depth nor color render targets are correctly setup at pass "
+  },
+  {
+    "index": 5109,
+    "dataIndex": 168078,
+    "value": "NewKeyboardFocus"
+  },
+  {
+    "index": 5130,
+    "dataIndex": 168254,
+    "value": "No EventSystem available. Creating a new EventSystem to enable Rendering Debugger runtime UI."
+  },
+  {
+    "index": 5131,
+    "dataIndex": 168347,
+    "value": "No Masking Material exists for "
+  },
+  {
+    "index": 5140,
+    "dataIndex": 168605,
+    "value": "No action '{0}' in map '{1}' of asset '{2}'"
+  },
+  {
+    "index": 5141,
+    "dataIndex": 168648,
+    "value": "No action map '{0}' in '{1}'"
+  },
+  {
+    "index": 5156,
+    "dataIndex": 169327,
+    "value": "No compatible shadow map depth format with {0} or more depth bits has been found. Changing to a 16 bit depth buffer."
+  },
+  {
+    "index": 5167,
+    "dataIndex": 170102,
+    "value": "No map for object '{0}'."
+  },
+  {
+    "index": 5177,
+    "dataIndex": 170409,
+    "value": "No more events"
+  },
+  {
+    "index": 5189,
+    "dataIndex": 170763,
+    "value": "No sub-collection available for key '{0}'."
+  },
+  {
+    "index": 5223,
+    "dataIndex": 171686,
+    "value": "Normal2D Pass"
+  },
+  {
+    "index": 5246,
+    "dataIndex": 172250,
+    "value": "Not allowed character in STD3 mode, found at {0}"
+  },
+  {
+    "index": 5284,
+    "dataIndex": 173553,
+    "value": "Null key"
+  },
+  {
+    "index": 5299,
+    "dataIndex": 174231,
+    "value": "Number of passes declared: {0}\n"
+  },
+  {
+    "index": 5326,
+    "dataIndex": 174558,
+    "value": "OCCLUSION_FIRST_PASS"
+  },
+  {
+    "index": 5327,
+    "dataIndex": 174578,
+    "value": "OCCLUSION_SECOND_PASS"
+  },
+  {
+    "index": 5374,
+    "dataIndex": 175796,
+    "value": "Object must be the same type as the enum. The type passed in was '{0}'; the enum type was '{1}'."
+  },
+  {
+    "index": 5385,
+    "dataIndex": 176433,
+    "value": "ObjectId Render Request submitted without a depth stencil, which can produce results that are not depth tested correctly"
+  },
+  {
+    "index": 5403,
+    "dataIndex": 176923,
+    "value": "Occlusion Culling Events"
+  },
+  {
+    "index": 5407,
+    "dataIndex": 177019,
+    "value": "Occlusion test always passes."
+  },
+  {
+    "index": 5508,
+    "dataIndex": 179001,
+    "value": "One of the serialized keys is null."
+  },
+  {
+    "index": 5519,
+    "dataIndex": 179555,
+    "value": "Only compatible with the Native Render Pass Compiler."
+  },
+  {
+    "index": 5531,
+    "dataIndex": 180234,
+    "value": "Only single dimensional arrays are supported for the requested action."
+  },
+  {
+    "index": 5533,
+    "dataIndex": 180389,
+    "value": "Only system-provided types can be passed to the GetUninitializedObject method. '{0}' is not a valid instance of a type."
+  },
+  {
+    "index": 5539,
+    "dataIndex": 180764,
+    "value": "Opacity of texture mipmap streaming debug colors."
+  },
+  {
+    "index": 5575,
+    "dataIndex": 181747,
+    "value": "Original leaderboard data null!"
+  },
+  {
+    "index": 5589,
+    "dataIndex": 181927,
+    "value": "Overdraw Mode"
+  },
+  {
+    "index": 5592,
+    "dataIndex": 182046,
+    "value": "Override Occlusion Test To Always Pass"
+  },
+  {
+    "index": 5603,
+    "dataIndex": 182315,
+    "value": "POBox"
+  },
+  {
+    "index": 5615,
+    "dataIndex": 182512,
+    "value": "PackageManager"
+  },
+  {
+    "index": 5643,
+    "dataIndex": 183374,
+    "value": "Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues."
+  },
+  {
+    "index": 5654,
+    "dataIndex": 184229,
+    "value": "Pass"
+  },
+  {
+    "index": 5655,
+    "dataIndex": 184233,
+    "value": "Pass '"
+  },
+  {
+    "index": 5656,
+    "dataIndex": 184239,
+    "value": "Pass Culling Report:"
+  },
+  {
+    "index": 5657,
+    "dataIndex": 184259,
+    "value": "Pass merging is disabled so this pass was not merged"
+  },
+  {
+    "index": 5658,
+    "dataIndex": 184311,
+    "value": "Pass+"
+  },
+  {
+    "index": 5659,
+    "dataIndex": 184316,
+    "value": "PassReward"
+  },
+  {
+    "index": 5660,
+    "dataIndex": 184326,
+    "value": "Passed argument 'args' is invalid size. Expected size is 1"
+  },
+  {
+    "index": 5661,
+    "dataIndex": 184384,
+    "value": "Passed argument 'args[0]' is of the wrong type. Type:{0} Expected:{1}"
+  },
+  {
+    "index": 5662,
+    "dataIndex": 184453,
+    "value": "Passed in array to fill with cameras is to small to hold the number of cameras. Use Camera.allCamerasCount to get the needed size."
+  },
+  {
+    "index": 5663,
+    "dataIndex": 184583,
+    "value": "Passes are merged."
+  },
+  {
+    "index": 5664,
+    "dataIndex": 184601,
+    "value": "Passes can be merged but are not recorded consecutively."
+  },
+  {
+    "index": 5676,
+    "dataIndex": 184982,
+    "value": "Pause game: "
+  },
+  {
+    "index": 5678,
+    "dataIndex": 185005,
+    "value": "PauseGameYG"
+  },
+  {
+    "index": 5708,
+    "dataIndex": 185629,
+    "value": "Pixel Validation Mode"
+  },
+  {
+    "index": 5729,
+    "dataIndex": 186472,
+    "value": "Please exit play mode and enable the Highlight option on this Ultimate Joystick"
+  },
+  {
+    "index": 5730,
+    "dataIndex": 186551,
+    "value": "Please exit play mode and enable the Player Position Override option on the Ultimate Joystick component"
+  },
+  {
+    "index": 5731,
+    "dataIndex": 186654,
+    "value": "Please exit play mode and enable the Tension Accent option on this Ultimate Joystick"
+  },
+  {
+    "index": 5738,
+    "dataIndex": 186895,
+    "value": "Podium for brawler '{0}' is not configured"
+  },
+  {
+    "index": 5739,
+    "dataIndex": 186937,
+    "value": "Podium for loaded brawler '{0}' is missing"
+  },
+  {
+    "index": 5742,
+    "dataIndex": 186991,
+    "value": "Pointer event source not supported: "
+  },
+  {
+    "index": 5746,
+    "dataIndex": 187141,
+    "value": "PointerEvent from Mouse source is expected to be a primary pointer."
+  },
+  {
+    "index": 5747,
+    "dataIndex": 187208,
+    "value": "PointerEvent from Mouse source is expected to have mouse pointer id."
+  },
+  {
+    "index": 5748,
+    "dataIndex": 187276,
+    "value": "PointerEvent from Pen source is expected to have pen-based pointer id."
+  },
+  {
+    "index": 5749,
+    "dataIndex": 187346,
+    "value": "PointerEvent from Touch source is expected to have touch-based pointer id."
+  },
+  {
+    "index": 5750,
+    "dataIndex": 187420,
+    "value": "PointerEvent from TrackedDevice source is expected to have tracked-based pointer id."
+  },
+  {
+    "index": 5751,
+    "dataIndex": 187504,
+    "value": "PointerEvent of type ButtonPressed is expected to have button != -1."
+  },
+  {
+    "index": 5752,
+    "dataIndex": 187572,
+    "value": "PointerEvent of type ButtonReleased is expected to have button != -1."
+  },
+  {
+    "index": 5753,
+    "dataIndex": 187641,
+    "value": "PointerEvent of type other than ButtonPressed, ButtonReleased, or TouchCanceled is expected to have button set to none."
+  },
+  {
+    "index": 5768,
+    "dataIndex": 188083,
+    "value": "Postprocessing Final Blit Pass"
+  },
+  {
+    "index": 5769,
+    "dataIndex": 188113,
+    "value": "Postprocessing Final FSR Scale Pass"
+  },
+  {
+    "index": 5770,
+    "dataIndex": 188148,
+    "value": "Postprocessing Final Setup Pass"
+  },
+  {
+    "index": 5774,
+    "dataIndex": 188196,
+    "value": "PreSolveEvent: physicwWorld={0}, shapeA={1}, shapeB={2}, point={3}, normal={4}"
+  },
+  {
+    "index": 5780,
+    "dataIndex": 188435,
+    "value": "PrepassBase"
+  },
+  {
+    "index": 5830,
+    "dataIndex": 189519,
+    "value": "Probe Shading Mode"
+  },
+  {
+    "index": 5834,
+    "dataIndex": 189618,
+    "value": "Process Binding Requests"
+  },
+  {
+    "index": 5836,
+    "dataIndex": 189662,
+    "value": "Process has exited or is inaccessible, so the requested information is not available."
+  },
+  {
+    "index": 5837,
+    "dataIndex": 189747,
+    "value": "Process has exited, so the requested information is not available."
+  },
+  {
+    "index": 5838,
+    "dataIndex": 189813,
+    "value": "Process must exit before requested information can be determined."
+  },
+  {
+    "index": 5840,
+    "dataIndex": 189895,
+    "value": "Process was not started by this object, so requested information cannot be determined."
+  },
+  {
+    "index": 5867,
+    "dataIndex": 190924,
+    "value": "PropertyBagStore Type=[{0}] is not a valid container type. Type can not be abstract or interface."
+  },
+  {
+    "index": 5868,
+    "dataIndex": 191021,
+    "value": "PropertyBagStore Type=[{0}] is not a valid container type. Type can not be primitive, enum or string."
+  },
+  {
+    "index": 5876,
+    "dataIndex": 191330,
+    "value": "Provider of type {0} with id {1} has provided a result of type {2} which cannot be converted to requested type {3}. The operation will be marked as failed."
+  },
+  {
+    "index": 5880,
+    "dataIndex": 191517,
+    "value": "PublicKeyToken"
+  },
+  {
+    "index": 5887,
+    "dataIndex": 191580,
+    "value": "PurchaseID"
+  },
+  {
+    "index": 5915,
+    "dataIndex": 191993,
+    "value": "RSA_KEYX"
+  },
+  {
+    "index": 5921,
+    "dataIndex": 192474,
+    "value": "RUN_PLAYER_UPDATES_IN_EDIT_MODE"
+  },
+  {
+    "index": 5958,
+    "dataIndex": 193322,
+    "value": "Received a null event pointer"
+  },
+  {
+    "index": 5967,
+    "dataIndex": 193589,
+    "value": "Recursive read lock acquisitions not allowed in this mode."
+  },
+  {
+    "index": 5968,
+    "dataIndex": 193647,
+    "value": "Recursively dispatching event {0} from another event {1} (depth = {2})"
+  },
+  {
+    "index": 5971,
+    "dataIndex": 193741,
+    "value": "Reduced additional punctual light shadows resolution by {0} to make {1} shadow maps fit in the {2}x{3} shadow atlas. To avoid this, increase shadow atlas size, decrease big shadow resolutions, or reduce the number of shadow maps active in the same frame"
+  },
+  {
+    "index": 5987,
+    "dataIndex": 194682,
+    "value": "Registry key has subkeys and recursive removes are not supported by this method."
+  },
+  {
+    "index": 5988,
+    "dataIndex": 194762,
+    "value": "Registry key names should not be greater than 255 characters."
+  },
+  {
+    "index": 5989,
+    "dataIndex": 194823,
+    "value": "RegistryKey.SetValue does not allow a String[] that contains a null String reference."
+  },
+  {
+    "index": 5998,
+    "dataIndex": 195155,
+    "value": "Releasing unknown GameObject {0} to InstanceProvider."
+  },
+  {
+    "index": 6015,
+    "dataIndex": 195602,
+    "value": "Render Graph execution error at pass '{0}' ({1})"
+  },
+  {
+    "index": 6018,
+    "dataIndex": 195967,
+    "value": "Render the debug view showing probe positions. Use the shading mode to determine which type of lighting data to visualize."
+  },
+  {
+    "index": 6027,
+    "dataIndex": 196352,
+    "value": "RenderObjects pass is configured to override camera matrices. While rendering in stereo camera matrices cannot be overridden."
+  },
+  {
+    "index": 6029,
+    "dataIndex": 196497,
+    "value": "RenderPass "
+  },
+  {
+    "index": 6034,
+    "dataIndex": 196646,
+    "value": "RenderRequest cannot have destination texture of this format: "
+  },
+  {
+    "index": 6035,
+    "dataIndex": 196708,
+    "value": "RenderRequest has no destination texture, set one before sending request"
+  },
+  {
+    "index": 6036,
+    "dataIndex": 196780,
+    "value": "RenderRequest type: "
+  },
+  {
+    "index": 6038,
+    "dataIndex": 196873,
+    "value": "RenderSettings.customReflection is currently not referencing a cubemap."
+  },
+  {
+    "index": 6067,
+    "dataIndex": 197961,
+    "value": "Renderer2D Pass"
+  },
+  {
+    "index": 6075,
+    "dataIndex": 198227,
+    "value": "Request aborted"
+  },
+  {
+    "index": 6076,
+    "dataIndex": 198242,
+    "value": "Request already transmitted"
+  },
+  {
+    "index": 6077,
+    "dataIndex": 198269,
+    "value": "Request timeout"
+  },
+  {
+    "index": 6078,
+    "dataIndex": 198284,
+    "value": "Requested Vertex count is above the limit. Alloc will fail."
+  },
+  {
+    "index": 6079,
+    "dataIndex": 198343,
+    "value": "Requested registry access is not allowed."
+  },
+  {
+    "index": 6080,
+    "dataIndex": 198384,
+    "value": "Requested service not found"
+  },
+  {
+    "index": 6081,
+    "dataIndex": 198411,
+    "value": "Requested value '{0}' was not found."
+  },
+  {
+    "index": 6082,
+    "dataIndex": 198447,
+    "value": "Requested value outside bounds of UnsafeAppendOnlyBuffer. Remaining bytes: {0} Requested: {1}"
+  },
+  {
+    "index": 6103,
+    "dataIndex": 199201,
+    "value": "Reversible Tonemapped Input Color"
+  },
+  {
+    "index": 6106,
+    "dataIndex": 199248,
+    "value": "RewardAd"
+  },
+  {
+    "index": 6107,
+    "dataIndex": 199256,
+    "value": "Rewarded Ad Show"
+  },
+  {
+    "index": 6108,
+    "dataIndex": 199272,
+    "value": "Rewarded Ad completed"
+  },
+  {
+    "index": 6262,
+    "dataIndex": 201912,
+    "value": "ScriptableRenderer.AddRenderPasses"
+  },
+  {
+    "index": 6306,
+    "dataIndex": 202965,
+    "value": "Selected Shader does not support Stencil Masking. Please select the Distance Field or Mobile Distance Field Shader."
+  },
+  {
+    "index": 6337,
+    "dataIndex": 203756,
+    "value": "Set Leaderboard: "
+  },
+  {
+    "index": 6340,
+    "dataIndex": 203832,
+    "value": "Set Screen Space Shadow Keywords"
+  },
+  {
+    "index": 6381,
+    "dataIndex": 206005,
+    "value": "Setup Main Shadowmap"
+  },
+  {
+    "index": 6382,
+    "dataIndex": 206025,
+    "value": "Setup PostFX passes"
+  },
+  {
+    "index": 6404,
+    "dataIndex": 206853,
+    "value": "Shadow2D UnsafePass"
+  },
+  {
+    "index": 6405,
+    "dataIndex": 206872,
+    "value": "Shadow2D Volumetric UnsafePass"
+  },
+  {
+    "index": 6419,
+    "dataIndex": 207232,
+    "value": "Shows input color after conversion to reversible tonemaped space"
+  },
+  {
+    "index": 6422,
+    "dataIndex": 207363,
+    "value": "Shrinking a hash map is not supported"
+  },
+  {
+    "index": 6443,
+    "dataIndex": 207901,
+    "value": "SkinnedMeshRenderer под индексом {0} не установлен"
+  },
+  {
+    "index": 6469,
+    "dataIndex": 208443,
+    "value": "Sort Render Passes"
+  },
+  {
+    "index": 6471,
+    "dataIndex": 208522,
+    "value": "SortKey - "
+  },
+  {
+    "index": 6485,
+    "dataIndex": 208966,
+    "value": "Specified alignment must be non-zero positive power of two. Requested: {0}"
+  },
+  {
+    "index": 6524,
+    "dataIndex": 210754,
+    "value": "Starr Drop "
+  },
+  {
+    "index": 6525,
+    "dataIndex": 210765,
+    "value": "Starr Drop Legendary "
+  },
+  {
+    "index": 6526,
+    "dataIndex": 210786,
+    "value": "Starr Drop Mythic "
+  },
+  {
+    "index": 6527,
+    "dataIndex": 210804,
+    "value": "StarrNova"
+  },
+  {
+    "index": 6537,
+    "dataIndex": 211267,
+    "value": "State format {0} from event does not match state format {1} of device {2}"
+  },
+  {
+    "index": 6556,
+    "dataIndex": 211942,
+    "value": "StoreField"
+  },
+  {
+    "index": 6557,
+    "dataIndex": 211952,
+    "value": "StoreLocal"
+  },
+  {
+    "index": 6558,
+    "dataIndex": 211962,
+    "value": "StoreLocalBox"
+  },
+  {
+    "index": 6559,
+    "dataIndex": 211975,
+    "value": "StoreStaticField"
+  },
+  {
+    "index": 6569,
+    "dataIndex": 212089,
+    "value": "Stream does not appear to be an InputEventTrace (no '{0}' code)"
+  },
+  {
+    "index": 6576,
+    "dataIndex": 212331,
+    "value": "Stream is an InputEventTrace but a newer version (expected version {0} or below)"
+  },
+  {
+    "index": 6610,
+    "dataIndex": 213529,
+    "value": "SubPassFlag for merging cannot be determined if native pass doesn't have a depth attachment. Make sure your pass has a depth attachment."
+  },
+  {
+    "index": 6613,
+    "dataIndex": 213714,
+    "value": "Subject Key Identifier"
+  },
+  {
+    "index": 6617,
+    "dataIndex": 213841,
+    "value": "SubmitRenderRequest is invoked with invalid renderRequests"
+  },
+  {
+    "index": 6626,
+    "dataIndex": 213990,
+    "value": "Success purchase - "
+  },
+  {
+    "index": 6647,
+    "dataIndex": 214371,
+    "value": "System.Buffers.ArrayPoolEventSource"
+  },
+  {
+    "index": 6660,
+    "dataIndex": 214691,
+    "value": "TAA Debug Mode"
+  },
+  {
+    "index": 6679,
+    "dataIndex": 214945,
+    "value": "TKey is a reference type and item.Key is null."
+  },
+  {
+    "index": 6728,
+    "dataIndex": 216127,
+    "value": "Tag end pass the point where we should start parsing"
+  },
+  {
+    "index": 6740,
+    "dataIndex": 216413,
+    "value": "Target does not support MSAA for AddCopyPass. Please use the blit alternative or use non MSAA textures."
+  },
+  {
+    "index": 6777,
+    "dataIndex": 217507,
+    "value": "TextMeshPro/Mobile/Bitmap"
+  },
+  {
+    "index": 6787,
+    "dataIndex": 218199,
+    "value": "Texture using Explicit size mode was create with either width or height at zero."
+  },
+  {
+    "index": 6802,
+    "dataIndex": 218845,
+    "value": "The Built-In Render Pipeline does not support ObjectIdRequest outside of the editor."
+  },
+  {
+    "index": 6818,
+    "dataIndex": 219984,
+    "value": "The GameObject does not have a PlayerInput component"
+  },
+  {
+    "index": 6820,
+    "dataIndex": 220104,
+    "value": "The InputEventPtr is not valid."
+  },
+  {
+    "index": 6822,
+    "dataIndex": 220175,
+    "value": "The Keys for this Hashtable are missing."
+  },
+  {
+    "index": 6870,
+    "dataIndex": 223955,
+    "value": "The TryExecuteTaskInline call to the underlying scheduler succeeded, but the task body was not invoked."
+  },
+  {
+    "index": 6876,
+    "dataIndex": 224379,
+    "value": "The Ultimate Joystick is not placed within a Canvas GameObject. Disabling this component to avoid errors"
+  },
+  {
+    "index": 6880,
+    "dataIndex": 224840,
+    "value": "The Volume Manager will respect the GameObject's layer."
+  },
+  {
+    "index": 6883,
+    "dataIndex": 225017,
+    "value": "The alphabet size of compression models must be "
+  },
+  {
+    "index": 6911,
+    "dataIndex": 227428,
+    "value": "The current merged pass uses multisampled shader resolve and so can't have any more passes merged into it."
+  },
+  {
+    "index": 6912,
+    "dataIndex": 227534,
+    "value": "The current render pipeline does not support ObjectIdRequest, and the fallback implementation of the Built-In Render Pipeline is not available outside of the editor."
+  },
+  {
+    "index": 6921,
+    "dataIndex": 228085,
+    "value": "The dropdown template is not assigned. The template needs to be assigned and must have a child GameObject with a Toggle component serving as the item."
+  },
+  {
+    "index": 6922,
+    "dataIndex": 228235,
+    "value": "The dropdown template is not valid. The Item Image must be on the item GameObject or children of it."
+  },
+  {
+    "index": 6923,
+    "dataIndex": 228335,
+    "value": "The dropdown template is not valid. The Item Text must be on the item GameObject or children of it."
+  },
+  {
+    "index": 6924,
+    "dataIndex": 228434,
+    "value": "The dropdown template is not valid. The child GameObject with a Toggle component (the item) must have a RectTransform on its parent."
+  },
+  {
+    "index": 6925,
+    "dataIndex": 228566,
+    "value": "The dropdown template is not valid. The template must have a child GameObject with a Toggle component serving as the item."
+  },
+  {
+    "index": 6928,
+    "dataIndex": 228878,
+    "value": "The event handle and the type handle are incompatible."
+  },
+  {
+    "index": 6929,
+    "dataIndex": 228932,
+    "value": "The event has been disposed."
+  },
+  {
+    "index": 6937,
+    "dataIndex": 229276,
+    "value": "The fragment attachments of the passes have different sizes or sample counts.\n"
+  },
+  {
+    "index": 6938,
+    "dataIndex": 229354,
+    "value": "The full screen feature \"{0}\" will not execute - the pass index is out of bounds for the material."
+  },
+  {
+    "index": 6941,
+    "dataIndex": 229604,
+    "value": "The given key '{0}' was not present in the dictionary."
+  },
+  {
+    "index": 6942,
+    "dataIndex": 229658,
+    "value": "The given key was not present in the dictionary."
+  },
+  {
+    "index": 6964,
+    "dataIndex": 231360,
+    "value": "The key already existed in the dictionary."
+  },
+  {
+    "index": 6965,
+    "dataIndex": 231402,
+    "value": "The key was of an incorrect type for this dictionary."
+  },
+  {
+    "index": 6966,
+    "dataIndex": 231455,
+    "value": "The keys and values arrays have different sizes."
+  },
+  {
+    "index": 6967,
+    "dataIndex": 231503,
+    "value": "The keys for this dictionary are missing."
+  },
+  {
+    "index": 6970,
+    "dataIndex": 231669,
+    "value": "The limit of {0} native pass attachments would be exceeded when merging with the next pass."
+  },
+  {
+    "index": 6971,
+    "dataIndex": 231760,
+    "value": "The limit of {0} native subpasses would be exceeded when merging with the next pass."
+  },
+  {
+    "index": 6988,
+    "dataIndex": 232831,
+    "value": "The mode argument specifies an invalid value."
+  },
+  {
+    "index": 6990,
+    "dataIndex": 232930,
+    "value": "The native render pass optimizer never ran on this pass. Pass is standalone and not merged."
+  },
+  {
+    "index": 6991,
+    "dataIndex": 233021,
+    "value": "The next pass got merged into this pass."
+  },
+  {
+    "index": 6992,
+    "dataIndex": 233061,
+    "value": "The next pass is not a raster render pass."
+  },
+  {
+    "index": 6993,
+    "dataIndex": 233103,
+    "value": "The next pass reads data output by this pass as a regular texture."
+  },
+  {
+    "index": 6994,
+    "dataIndex": 233169,
+    "value": "The next pass uses a different depth buffer. All passes in the native render pass need to use the same depth buffer."
+  },
+  {
+    "index": 6995,
+    "dataIndex": 233285,
+    "value": "The next pass uses a different foveated rendering state"
+  },
+  {
+    "index": 6996,
+    "dataIndex": 233340,
+    "value": "The next pass uses a different shading rate image"
+  },
+  {
+    "index": 6997,
+    "dataIndex": 233389,
+    "value": "The next pass uses a different shading rate rendering state"
+  },
+  {
+    "index": 6998,
+    "dataIndex": 233448,
+    "value": "The next pass uses a texture sampled in this pass as a render target."
+  },
+  {
+    "index": 7002,
+    "dataIndex": 233777,
+    "value": "The number of bytes requested does not fit into BinaryReader's internal buffer."
+  },
+  {
+    "index": 7008,
+    "dataIndex": 234280,
+    "value": "The number of color store actions provided ({0}) does not match the number of color render targets ({1})"
+  },
+  {
+    "index": 7023,
+    "dataIndex": 235664,
+    "value": "The pass indicated it will rewrite the full resource contents. Existing contents are not loaded or cleared."
+  },
+  {
+    "index": 7024,
+    "dataIndex": 235771,
+    "value": "The pass is the last pass in the graph."
+  },
+  {
+    "index": 7025,
+    "dataIndex": 235810,
+    "value": "The pass merging is disabled."
+  },
+  {
+    "index": 7026,
+    "dataIndex": 235839,
+    "value": "The pass writes to a resource twice. You can only write the same resource once within a pass."
+  },
+  {
+    "index": 7027,
+    "dataIndex": 235932,
+    "value": "The pass writes to a versioned resource handle. You can only write to unversioned resource handles to avoid branches in the resource history."
+  },
+  {
+    "index": 7028,
+    "dataIndex": 236073,
+    "value": "The passed in buffer handle does not have a valid descriptor. (This is most commonly cause by importing the buffer.)"
+  },
+  {
+    "index": 7029,
+    "dataIndex": 236189,
+    "value": "The passed in miplevel "
+  },
+  {
+    "index": 7030,
+    "dataIndex": 236212,
+    "value": "The passed in texture handle does not have a valid descriptor. (This is most commonly cause by the handle referencing a built-in texture such as the system back buffer.)"
+  },
+  {
+    "index": 7031,
+    "dataIndex": 236381,
+    "value": "The passes are <b>compatible</b> to be merged.\n\n"
+  },
+  {
+    "index": 7032,
+    "dataIndex": 236429,
+    "value": "The passes are <b>incompatible</b> to be merged.\n\n"
+  },
+  {
+    "index": 7050,
+    "dataIndex": 237564,
+    "value": "The public key is not valid."
+  },
+  {
+    "index": 7054,
+    "dataIndex": 237761,
+    "value": "The render pass "
+  },
+  {
+    "index": 7055,
+    "dataIndex": 237777,
+    "value": "The render target sizes of the next pass do not match."
+  },
+  {
+    "index": 7056,
+    "dataIndex": 237831,
+    "value": "The requested address is not valid in this context"
+  },
+  {
+    "index": 7057,
+    "dataIndex": 237881,
+    "value": "The requested channel '{0}' does not match the return type {1}."
+  },
+  {
+    "index": 7058,
+    "dataIndex": 237944,
+    "value": "The requested channel '{0}' is unknown."
+  },
+  {
+    "index": 7059,
+    "dataIndex": 237983,
+    "value": "The requested operation is invalid in the ReflectionOnly context."
+  },
+  {
+    "index": 7060,
+    "dataIndex": 238048,
+    "value": "The requested type needs to inherit from ScriptableObject and implement IMarker"
+  },
+  {
+    "index": 7062,
+    "dataIndex": 238209,
+    "value": "The resource is created in this pass and cleared on first use."
+  },
+  {
+    "index": 7066,
+    "dataIndex": 238595,
+    "value": "The resource is imported in the graph. The data is stored so results are available outside the graph."
+  },
+  {
+    "index": 7067,
+    "dataIndex": 238696,
+    "value": "The resource is read by pass {pass} executed later in the graph. The data is stored."
+  },
+  {
+    "index": 7068,
+    "dataIndex": 238780,
+    "value": "The resource is written by this pass but no later passes are using the results. The data is discarded."
+  },
+  {
+    "index": 7069,
+    "dataIndex": 238882,
+    "value": "The resource is written by {pass} executed previously in the graph. The data is loaded."
+  },
+  {
+    "index": 7086,
+    "dataIndex": 239681,
+    "value": "The semaphore has been disposed."
+  },
+  {
+    "index": 7095,
+    "dataIndex": 240237,
+    "value": "The source argument contains duplicate keys."
+  },
+  {
+    "index": 7097,
+    "dataIndex": 240331,
+    "value": "The specified RegistryKeyPermissionCheck value is invalid."
+  },
+  {
+    "index": 7104,
+    "dataIndex": 240840,
+    "value": "The specified item does not exist in this KeyedCollection."
+  },
+  {
+    "index": 7119,
+    "dataIndex": 241834,
+    "value": "The string comparison type passed in is currently not supported."
+  },
+  {
+    "index": 7135,
+    "dataIndex": 243124,
+    "value": "The thread was created with a ThreadStart delegate that does not accept a parameter."
+  },
+  {
+    "index": 7148,
+    "dataIndex": 243904,
+    "value": "The type of arguments passed into generic comparer methods is invalid."
+  },
+  {
+    "index": 7164,
+    "dataIndex": 245412,
+    "value": "The value '{0}' passed for the UriKind parameter is invalid."
+  },
+  {
+    "index": 7169,
+    "dataIndex": 245774,
+    "value": "The value passed in must be an enum base or an underlying type for an enum, such as an Int32."
+  },
+  {
+    "index": 7172,
+    "dataIndex": 245965,
+    "value": "The values on the Rendering Debugger editor window might not be accurate. Please use the playmode debug UI (Ctrl+Backspace)."
+  },
+  {
+    "index": 7178,
+    "dataIndex": 246271,
+    "value": "The {0} key is reserved by the system"
+  },
+  {
+    "index": 7181,
+    "dataIndex": 246484,
+    "value": "There are too many shadowed additional punctual lights active at the same time, URP will not render all the shadows. To ensure all shadows are rendered, reduce the number of shadowed additional lights in the scene ; make sure they are not active at the same time ; or replace point lights by spot lights (spot lights use less shadow maps than point lights)."
+  },
+  {
+    "index": 7182,
+    "dataIndex": 246841,
+    "value": "There are too many threads currently waiting on the event. A maximum of {0} waiting threads are supported."
+  },
+  {
+    "index": 7183,
+    "dataIndex": 246947,
+    "value": "There can be only one active Event System."
+  },
+  {
+    "index": 7192,
+    "dataIndex": 247878,
+    "value": "This API cannot be called during the Render Graph high-level recording step. Call the API within AddUnsafePass()/AddComputePass()/AddRasterRenderPass() or outside of RecordRenderGraph()."
+  },
+  {
+    "index": 7194,
+    "dataIndex": 248163,
+    "value": "This API cannot be called when Render Graph records a pass or executes it. Call the API outside of AddUnsafePass()/AddComputePass()/AddRasterRenderPass()."
+  },
+  {
+    "index": 7195,
+    "dataIndex": 248317,
+    "value": "This API cannot be called when Render Graph records a pass. Call the API within SetRenderFunc() or outside of AddUnsafePass()/AddComputePass()/AddRasterRenderPass()."
+  },
+  {
+    "index": 7208,
+    "dataIndex": 249126,
+    "value": "This is the last pass in the graph, there are no other passes to merge."
+  },
+  {
+    "index": 7209,
+    "dataIndex": 249197,
+    "value": "This is the text inside the text box."
+  },
+  {
+    "index": 7223,
+    "dataIndex": 249921,
+    "value": "This pass is reading or writing a transient resource. Transient resources are always assumed to be both read and written using 'AccessFlags.ReadWrite'."
+  },
+  {
+    "index": 7224,
+    "dataIndex": 250072,
+    "value": "This pass is trying to read the global texture property {0} but no previous pass in the graph bound a value to this global."
+  },
+  {
+    "index": 7225,
+    "dataIndex": 250195,
+    "value": "This pass is using a transient resource from a different pass (pass index {0}). A transient resource should only be used in a single pass."
+  },
+  {
+    "index": 7226,
+    "dataIndex": 250333,
+    "value": "This pass reads a resource that is written to by the currently selected pass.\n\n"
+  },
+  {
+    "index": 7227,
+    "dataIndex": 250412,
+    "value": "This pass writes to a resource that is read by the currently selected pass.\n\n"
+  },
+  {
+    "index": 7238,
+    "dataIndex": 250850,
+    "value": "ThrowOnUnmappableChar"
+  },
+  {
+    "index": 7284,
+    "dataIndex": 251829,
+    "value": "Too many additional punctual lights shadows to look good, URP removed {0} shadow maps to make the others fit in the shadow atlas. To avoid this, increase shadow atlas size, remove some shadowed lights, replace soft shadows by hard shadows ; or replace point lights by spot lights"
+  },
+  {
+    "index": 7287,
+    "dataIndex": 252351,
+    "value": "Too many additional punctual lights shadows. URP tried reducing shadow resolutions by {0} but it was still too much. Increase shadow atlas size, decrease big shadow resolutions, or reduce the number of shadow maps active in the same frame (currently was {1})."
+  },
+  {
+    "index": 7308,
+    "dataIndex": 253543,
+    "value": "Total events processed by devices in last update call:\n"
+  },
+  {
+    "index": 7357,
+    "dataIndex": 254570,
+    "value": "TrackingEventHandler - Invalid EventType: "
+  },
+  {
+    "index": 7364,
+    "dataIndex": 254717,
+    "value": "TriggerBeginEvent: triggerShape={0}, visitorShape={1}"
+  },
+  {
+    "index": 7365,
+    "dataIndex": 254770,
+    "value": "TriggerEndEvent: triggerShape={0}, visitorShape={1}"
+  },
+  {
+    "index": 7392,
+    "dataIndex": 256527,
+    "value": "Trying to invoke 'SubmitRenderRequest' when no SRP is set. A scriptable render pipeline is needed for this function call"
+  },
+  {
+    "index": 7403,
+    "dataIndex": 257299,
+    "value": "Trying to read or write a transient resource at pass "
+  },
+  {
+    "index": 7405,
+    "dataIndex": 257418,
+    "value": "Trying to register Volume {0} on layer index {1}, when the GameObject {2} is on layer index {3}."
+  },
+  {
+    "index": 7419,
+    "dataIndex": 258854,
+    "value": "Trying to unregister Volume {0} on layer index {1}, when the GameObject {2} is on layer index {3}."
+  },
+  {
+    "index": 7421,
+    "dataIndex": 258985,
+    "value": "Trying to use a keyword that comes from a different shader."
+  },
+  {
+    "index": 7423,
+    "dataIndex": 259069,
+    "value": "Trying to use a transient texture (pass index {0}) in a different pass (pass index {1})."
+  },
+  {
+    "index": 7424,
+    "dataIndex": 259157,
+    "value": "Trying to use an invalid resource (pass "
+  },
+  {
+    "index": 7465,
+    "dataIndex": 260419,
+    "value": "Type must derive from EventBase<T>"
+  },
+  {
+    "index": 7470,
+    "dataIndex": 260583,
+    "value": "Type passed in must be derived from System.Attribute or System.Attribute itself."
+  },
+  {
+    "index": 7471,
+    "dataIndex": 260663,
+    "value": "Type passed to {0} can't capture the asset data. Data size is {1} which is not a multiple of type size {2}"
+  },
+  {
+    "index": 7472,
+    "dataIndex": 260769,
+    "value": "Type passed to {0} can't capture the index buffer. Mesh index buffer size is {1} which is not a multiple of type size {2}"
+  },
+  {
+    "index": 7473,
+    "dataIndex": 260890,
+    "value": "Type passed to {0} can't capture the vertex buffer. Mesh vertex buffer size is {1} which is not a multiple of type size {2}"
+  },
+  {
+    "index": 7512,
+    "dataIndex": 262142,
+    "value": "UI Toolkit is currently relying on the legacy Input Manager for its active input source, but the legacy Input Manager is not available using your current Project Settings. Some UI Toolkit functionality might be missing or not working properly as a result. To fix this problem, you can enable \"Input Manager (old)\" or \"Both\" in the Active Input Source setting of the Player section. UI Toolkit is using its internal default event system to process input. Alternatively, you may activate new Input System support with UI Toolkit by adding an EventSystem component to your active scene."
+  },
+  {
+    "index": 7532,
+    "dataIndex": 263095,
+    "value": "UIElementsUtility.DoDispatch(Non Repaint Event)"
+  },
+  {
+    "index": 7533,
+    "dataIndex": 263142,
+    "value": "UIElementsUtility.DoDispatch(Repaint Event)"
+  },
+  {
+    "index": 7556,
+    "dataIndex": 263734,
+    "value": "UIR.VectorImageManager.Register"
+  },
+  {
+    "index": 7557,
+    "dataIndex": 263765,
+    "value": "UIR.VectorImageManager.Unregister"
+  },
+  {
+    "index": 7583,
+    "dataIndex": 264405,
+    "value": "USE_LEGACY_LIGHTMAPS"
+  },
+  {
+    "index": 7584,
+    "dataIndex": 264425,
+    "value": "USE_NORMAL_MAP"
+  },
+  {
+    "index": 7588,
+    "dataIndex": 264506,
+    "value": "USE_SHADOW_MAP"
+  },
+  {
+    "index": 7615,
+    "dataIndex": 265193,
+    "value": "Unable to add the requested character to font asset ["
+  },
+  {
+    "index": 7616,
+    "dataIndex": 265246,
+    "value": "Unable to add the requested glyph to font asset ["
+  },
+  {
+    "index": 7619,
+    "dataIndex": 265464,
+    "value": "Unable to clear the cache.  AssetBundle's may still be loaded for the given key(s)."
+  },
+  {
+    "index": 7620,
+    "dataIndex": 265547,
+    "value": "Unable to clear the cache.  AssetBundle's may still be loaded for the given key."
+  },
+  {
+    "index": 7621,
+    "dataIndex": 265627,
+    "value": "Unable to create a SharedStatic for this key. This is most likely due to the size of the struct inside of the SharedStatic having changed or the same key being reused for differently sized values. To fix this the editor needs to be restarted."
+  },
+  {
+    "index": 7646,
+    "dataIndex": 266922,
+    "value": "Unable to show reward: brawler '{0}' was not loaded correctly"
+  },
+  {
+    "index": 7647,
+    "dataIndex": 266983,
+    "value": "Unable to show reward: skin {0} is not configured for '{1}'"
+  },
+  {
+    "index": 7651,
+    "dataIndex": 267431,
+    "value": "Unable to use a named GUIStyle without a current skin. Most likely you need to move your GUIStyle initialization code to OnGUI"
+  },
+  {
+    "index": 7654,
+    "dataIndex": 267588,
+    "value": "Unbox"
+  },
+  {
+    "index": 7655,
+    "dataIndex": 267593,
+    "value": "Unbox("
+  },
+  {
+    "index": 7660,
+    "dataIndex": 267699,
+    "value": "Unexpected StyleKeyword '"
+  },
+  {
+    "index": 7668,
+    "dataIndex": 268007,
+    "value": "Unexpected event type: "
+  },
+  {
+    "index": 7704,
+    "dataIndex": 269522,
+    "value": "Unicode surrogate characters must be written out as pairs together in the same call, not individually. Consider passing in a character array instead."
+  },
+  {
+    "index": 7719,
+    "dataIndex": 270073,
+    "value": "UnityEvent"
+  },
+  {
+    "index": 7721,
+    "dataIndex": 270092,
+    "value": "UnityWebRequest has already been sent and its URL cannot be altered"
+  },
+  {
+    "index": 7722,
+    "dataIndex": 270159,
+    "value": "UnityWebRequest has already been sent and its request headers cannot be altered"
+  },
+  {
+    "index": 7723,
+    "dataIndex": 270238,
+    "value": "UnityWebRequest has already been sent and its request method can no longer be altered"
+  },
+  {
+    "index": 7724,
+    "dataIndex": 270323,
+    "value": "UnityWebRequest has already been sent; cannot modify the certificate handler"
+  },
+  {
+    "index": 7725,
+    "dataIndex": 270399,
+    "value": "UnityWebRequest has already been sent; cannot modify the download handler"
+  },
+  {
+    "index": 7726,
+    "dataIndex": 270472,
+    "value": "UnityWebRequest has already been sent; cannot modify the timeout"
+  },
+  {
+    "index": 7727,
+    "dataIndex": 270536,
+    "value": "UnityWebRequest has already been sent; cannot modify the upload handler"
+  },
+  {
+    "index": 7764,
+    "dataIndex": 271888,
+    "value": "Unknown Key Usage ("
+  },
+  {
+    "index": 7765,
+    "dataIndex": 271907,
+    "value": "Unknown Key Usage ({0})"
+  },
+  {
+    "index": 7768,
+    "dataIndex": 271981,
+    "value": "Unknown StyleValueKeyword"
+  },
+  {
+    "index": 7810,
+    "dataIndex": 273174,
+    "value": "Unsupported EventSource for pointer event"
+  },
+  {
+    "index": 7815,
+    "dataIndex": 273322,
+    "value": "Unsupported event "
+  },
+  {
+    "index": 7816,
+    "dataIndex": 273340,
+    "value": "Unsupported event ("
+  },
+  {
+    "index": 7817,
+    "dataIndex": 273359,
+    "value": "Unsupported input event handling policy: {0}"
+  },
+  {
+    "index": 7837,
+    "dataIndex": 273791,
+    "value": "UpdateShaderGlobalPropertiesForFinalValidationPass"
+  },
+  {
+    "index": 7846,
+    "dataIndex": 274214,
+    "value": "Upscale2D Pass"
+  },
+  {
+    "index": 7852,
+    "dataIndex": 274418,
+    "value": "Use mouse scroll wheel or up/down keys to zoom"
+  },
+  {
+    "index": 7853,
+    "dataIndex": 274464,
+    "value": "Use of unassigned Unicode characer is prohibited in this IdnMapping, at {0}"
+  },
+  {
+    "index": 7854,
+    "dataIndex": 274539,
+    "value": "Use the checkbox to disable High Dynamic Range in the scene."
+  },
+  {
+    "index": 7855,
+    "dataIndex": 274599,
+    "value": "Use the checkbox to disable MSAA in the scene."
+  },
+  {
+    "index": 7856,
+    "dataIndex": 274645,
+    "value": "Use the drop-down to select a 3D GameObject attribute, like Texture Coordinates or Vertex Color, to visualize on screen."
+  },
+  {
+    "index": 7857,
+    "dataIndex": 274765,
+    "value": "Use the drop-down to select a Material property to visualize on every GameObject on screen."
+  },
+  {
+    "index": 7858,
+    "dataIndex": 274856,
+    "value": "Use the drop-down to select a mipmap property to debug."
+  },
+  {
+    "index": 7860,
+    "dataIndex": 275238,
+    "value": "Use the drop-down to select the terrain Texture to debug the mipmap for."
+  },
+  {
+    "index": 7876,
+    "dataIndex": 276244,
+    "value": "VBox"
+  },
+  {
+    "index": 7975,
+    "dataIndex": 279760,
+    "value": "Vertices allocated != Vertices requested"
+  },
+  {
+    "index": 8018,
+    "dataIndex": 280424,
+    "value": "VisualElement Generic Menu needs a target to find a root to attach to."
+  },
+  {
+    "index": 8049,
+    "dataIndex": 281798,
+    "value": "VolumeComponentMenu"
+  },
+  {
+    "index": 8050,
+    "dataIndex": 281817,
+    "value": "VolumeComponentMenuForRenderPipeline"
+  },
+  {
+    "index": 8066,
+    "dataIndex": 282686,
+    "value": "WasFirstGameSession_YG"
+  },
+  {
+    "index": 8068,
+    "dataIndex": 282710,
+    "value": "Web request failed, retrying ({0}/{1})...\n{2}"
+  },
+  {
+    "index": 8113,
+    "dataIndex": 284549,
+    "value": "X-Game-Key"
+  },
+  {
+    "index": 8133,
+    "dataIndex": 284794,
+    "value": "XR Motion Pass"
+  },
+  {
+    "index": 8135,
+    "dataIndex": 284825,
+    "value": "XR Pass {0} Cull {1} View {2} Slice {3} : {4} x {5}"
+  },
+  {
+    "index": 8138,
+    "dataIndex": 284903,
+    "value": "XRDepthMotionPass"
+  },
+  {
+    "index": 8139,
+    "dataIndex": 284920,
+    "value": "XRDepthMotionPass::Render is skipped because XR motion vector is not enabled for the current XRPass."
+  },
+  {
+    "index": 8140,
+    "dataIndex": 285020,
+    "value": "XRDepthMotionPass::Render is skipped because either XR is not enabled or singlepass rendering is not enabled."
+  },
+  {
+    "index": 8141,
+    "dataIndex": 285129,
+    "value": "XRDepthMotionPass::Update is skipped because either XR is not enabled or singlepass rendering is not enabled."
+  },
+  {
+    "index": 8148,
+    "dataIndex": 285341,
+    "value": "Xbox "
+  },
+  {
+    "index": 8157,
+    "dataIndex": 285482,
+    "value": "YG2_GameLabelDone"
+  },
+  {
+    "index": 8159,
+    "dataIndex": 285512,
+    "value": "YandexGame"
+  },
+  {
+    "index": 8176,
+    "dataIndex": 286599,
+    "value": "You can't pass a NULL string to DOText: an empty string will be used instead to avoid errors"
+  },
+  {
+    "index": 8224,
+    "dataIndex": 289494,
+    "value": "[CHAT CLIENT] Не удалось подключиться: "
+  },
+  {
+    "index": 8225,
+    "dataIndex": 289554,
+    "value": "[CHAT CLIENT] Отключено (code: {0})"
+  },
+  {
+    "index": 8226,
+    "dataIndex": 289598,
+    "value": "[CHAT CLIENT] Ошибка: "
+  },
+  {
+    "index": 8227,
+    "dataIndex": 289626,
+    "value": "[CHAT CLIENT] Переподключаемся..."
+  },
+  {
+    "index": 8228,
+    "dataIndex": 289675,
+    "value": "[CHAT CLIENT] Подключаемся → "
+  },
+  {
+    "index": 8229,
+    "dataIndex": 289718,
+    "value": "[CHAT CLIENT] Подключено к чату!"
+  },
+  {
+    "index": 8230,
+    "dataIndex": 289765,
+    "value": "[CHAT MSG] {0} ({1}): {2}"
+  },
+  {
+    "index": 8231,
+    "dataIndex": 289790,
+    "value": "[CHAT RAW MESSAGE] "
+  },
+  {
+    "index": 8232,
+    "dataIndex": 289809,
+    "value": "[CHAT RAW] "
+  },
+  {
+    "index": 8233,
+    "dataIndex": 289820,
+    "value": "[CHAT] Загружено {0} запрещённых фраз."
+  },
+  {
+    "index": 8234,
+    "dataIndex": 289882,
+    "value": "[CHAT] Загружено слово: '"
+  },
+  {
+    "index": 8235,
+    "dataIndex": 289921,
+    "value": "[CHAT] Заменено: '{0}' -> '{1}' в позиции {2}"
+  },
+  {
+    "index": 8236,
+    "dataIndex": 289982,
+    "value": "[CHAT] Исходный текст: '"
+  },
+  {
+    "index": 8237,
+    "dataIndex": 290019,
+    "value": "[CHAT] Не удалось создать паттерн для '"
+  },
+  {
+    "index": 8238,
+    "dataIndex": 290084,
+    "value": "[CHAT] Неизвестный тип: "
+  },
+  {
+    "index": 8239,
+    "dataIndex": 290122,
+    "value": "[CHAT] Отключено"
+  },
+  {
+    "index": 8240,
+    "dataIndex": 290147,
+    "value": "[CHAT] Отправка: "
+  },
+  {
+    "index": 8241,
+    "dataIndex": 290172,
+    "value": "[CHAT] Отфильтрованный текст: '"
+  },
+  {
+    "index": 8242,
+    "dataIndex": 290223,
+    "value": "[CHAT] Ошибка парсинга: "
+  },
+  {
+    "index": 8243,
+    "dataIndex": 290261,
+    "value": "[CHAT] Подключение: "
+  },
+  {
+    "index": 8244,
+    "dataIndex": 290292,
+    "value": "[CHAT] Подключено!"
+  },
+  {
+    "index": 8245,
+    "dataIndex": 290320,
+    "value": "[CHAT] Префаб не найден!"
+  },
+  {
+    "index": 8246,
+    "dataIndex": 290358,
+    "value": "[CHAT] Сделано {0} замен. Исходный: '{1}', результат: '{2}'"
+  },
+  {
+    "index": 8252,
+    "dataIndex": 290521,
+    "value": "[PROMO] Exception: {0}"
+  },
+  {
+    "index": 8253,
+    "dataIndex": 290543,
+    "value": "[PROMO] HTTP Error: "
+  },
+  {
+    "index": 8254,
+    "dataIndex": 290563,
+    "value": "[PROMO] Ошибка: "
+  },
+  {
+    "index": 8255,
+    "dataIndex": 290585,
+    "value": "[PROMO] Успех"
+  },
+  {
+    "index": 8257,
+    "dataIndex": 290643,
+    "value": "[TCP2 Demo] Can't find shader for keywords: \""
+  },
+  {
+    "index": 8267,
+    "dataIndex": 291246,
+    "value": "[UI Toolkit] Internal group box error. Expected a radio button element. Please report this using Help -> Report a bug..."
+  },
+  {
+    "index": 8317,
+    "dataIndex": 292054,
+    "value": "] because its AtlasPopulationMode is set to Static."
+  },
+  {
+    "index": 8322,
+    "dataIndex": 292235,
+    "value": "] is missing Units Per EM. Please select the 'Reset FaceInfo' menu item on Font Asset ["
+  },
+  {
+    "index": 8324,
+    "dataIndex": 292366,
+    "value": "] or any potential fallbacks. Switching Text Overflow mode to Truncate."
+  },
+  {
+    "index": 8340,
+    "dataIndex": 292957,
+    "value": "^(Oculus Rift)|^(Oculus Quest)|^(Oculus Go)"
+  },
+  {
+    "index": 8346,
+    "dataIndex": 293196,
+    "value": "^(OpenVR Headset)|^(Vive Pro)"
+  },
+  {
+    "index": 8391,
+    "dataIndex": 294093,
+    "value": "_AdditionalLightsShadowmapTexture"
+  },
+  {
+    "index": 8402,
+    "dataIndex": 294406,
+    "value": "_AdditionalShadowmapSize"
+  },
+  {
+    "index": 8442,
+    "dataIndex": 295039,
+    "value": "_CLEARCOATMAP"
+  },
+  {
+    "index": 8446,
+    "dataIndex": 295112,
+    "value": "_CameraColorFullScreenPass"
+  },
+  {
+    "index": 8496,
+    "dataIndex": 295970,
+    "value": "_CullMode"
+  },
+  {
+    "index": 8534,
+    "dataIndex": 296539,
+    "value": "_DebugColorInvalidMode"
+  },
+  {
+    "index": 8537,
+    "dataIndex": 296603,
+    "value": "_DebugEmptyProbeData"
+  },
+  {
+    "index": 8540,
+    "dataIndex": 296652,
+    "value": "_DebugFullScreenMode"
+  },
+  {
+    "index": 8541,
+    "dataIndex": 296672,
+    "value": "_DebugHDRMode"
+  },
+  {
+    "index": 8543,
+    "dataIndex": 296711,
+    "value": "_DebugLightingMode"
+  },
+  {
+    "index": 8546,
+    "dataIndex": 296769,
+    "value": "_DebugMaterialMode"
+  },
+  {
+    "index": 8547,
+    "dataIndex": 296787,
+    "value": "_DebugMaterialValidationMode"
+  },
+  {
+    "index": 8549,
+    "dataIndex": 296833,
+    "value": "_DebugMipInfoMode"
+  },
+  {
+    "index": 8550,
+    "dataIndex": 296850,
+    "value": "_DebugMipMapOpacity"
+  },
+  {
+    "index": 8551,
+    "dataIndex": 296869,
+    "value": "_DebugMipMapRecentlyUpdatedCooldown"
+  },
+  {
+    "index": 8552,
+    "dataIndex": 296904,
+    "value": "_DebugMipMapShowStatusCode"
+  },
+  {
+    "index": 8553,
+    "dataIndex": 296930,
+    "value": "_DebugMipMapStatusMode"
+  },
+  {
+    "index": 8554,
+    "dataIndex": 296952,
+    "value": "_DebugMipMapTerrainTextureMode"
+  },
+  {
+    "index": 8556,
+    "dataIndex": 297007,
+    "value": "_DebugRenderTargetRangeRemap"
+  },
+  {
+    "index": 8560,
+    "dataIndex": 297110,
+    "value": "_DebugSceneOverrideMode"
+  },
+  {
+    "index": 8575,
+    "dataIndex": 297524,
+    "value": "_DebugValidationMode"
+  },
+  {
+    "index": 8576,
+    "dataIndex": 297544,
+    "value": "_DebugVertexAttributeMode"
+  },
+  {
+    "index": 8592,
+    "dataIndex": 297844,
+    "value": "_DrawObjectPassData"
+  },
+  {
+    "index": 8630,
+    "dataIndex": 298376,
+    "value": "_FlareOcclusionRemapTex"
+  },
+  {
+    "index": 8659,
+    "dataIndex": 298792,
+    "value": "_GlossyEnvironmentCubeMap"
+  },
+  {
+    "index": 8660,
+    "dataIndex": 298817,
+    "value": "_GlossyEnvironmentCubeMap_HDR"
+  },
+  {
+    "index": 8718,
+    "dataIndex": 299822,
+    "value": "_KeyBuffer"
+  },
+  {
+    "index": 8784,
+    "dataIndex": 301140,
+    "value": "_MainLightShadowmapSize"
+  },
+  {
+    "index": 8785,
+    "dataIndex": 301163,
+    "value": "_MainLightShadowmapTexture"
+  },
+  {
+    "index": 8802,
+    "dataIndex": 301415,
+    "value": "_NORMALMAP"
+  },
+  {
+    "index": 8808,
+    "dataIndex": 301520,
+    "value": "_NormalMap"
+  },
+  {
+    "index": 8835,
+    "dataIndex": 301931,
+    "value": "_OutlineMode"
+  },
+  {
+    "index": 8877,
+    "dataIndex": 302659,
+    "value": "_PublicKey"
+  },
+  {
+    "index": 8878,
+    "dataIndex": 302669,
+    "value": "_PublicKeyToken"
+  },
+  {
+    "index": 8883,
+    "dataIndex": 302758,
+    "value": "_REFLECTION_PROBE_BOX_PROJECTION"
+  },
+  {
+    "index": 8884,
+    "dataIndex": 302790,
+    "value": "_RENDER_PASS_ENABLED"
+  },
+  {
+    "index": 8890,
+    "dataIndex": 302868,
+    "value": "_RangeMaximum"
+  },
+  {
+    "index": 8891,
+    "dataIndex": 302881,
+    "value": "_RangeMinimum"
+  },
+  {
+    "index": 8947,
+    "dataIndex": 303754,
+    "value": "_ScreenSpaceShadowmapTexture"
+  },
+  {
+    "index": 8955,
+    "dataIndex": 303902,
+    "value": "_ShadingMode"
+  },
+  {
+    "index": 8965,
+    "dataIndex": 304067,
+    "value": "_ShadowModelInvMatrix"
+  },
+  {
+    "index": 8966,
+    "dataIndex": 304088,
+    "value": "_ShadowModelMatrix"
+  },
+  {
+    "index": 8967,
+    "dataIndex": 304106,
+    "value": "_ShadowModelScale"
+  },
+  {
+    "index": 9073,
+    "dataIndex": 305983,
+    "value": "_StrongNameKeyPair"
+  },
+  {
+    "index": 9079,
+    "dataIndex": 306101,
+    "value": "_TONEMAP_ACES"
+  },
+  {
+    "index": 9080,
+    "dataIndex": 306114,
+    "value": "_TONEMAP_NEUTRAL"
+  },
+  {
+    "index": 9293,
+    "dataIndex": 309378,
+    "value": "__unity-binding-request"
+  },
+  {
+    "index": 9294,
+    "dataIndex": 309401,
+    "value": "__unity-binding-request-object"
+  },
+  {
+    "index": 9305,
+    "dataIndex": 309644,
+    "value": "_keyPairArray"
+  },
+  {
+    "index": 9306,
+    "dataIndex": 309657,
+    "value": "_keyPairContainer"
+  },
+  {
+    "index": 9307,
+    "dataIndex": 309674,
+    "value": "_keyPairExported"
+  },
+  {
+    "index": 9311,
+    "dataIndex": 309730,
+    "value": "_publicKey"
+  },
+  {
+    "index": 9329,
+    "dataIndex": 310222,
+    "value": "`AddRenderPass` is not compatible with the Native Render Pass Compiler. It is meant to be used with the HDRP Compiler. The APIs that are compatible with the Native Render Pass Compiler are AddUnsafePass, AddComputePass and AddRasterRenderPass."
+  },
+  {
+    "index": 9343,
+    "dataIndex": 310650,
+    "value": "actionMap"
+  },
+  {
+    "index": 9354,
+    "dataIndex": 310780,
+    "value": "ads"
+  },
+  {
+    "index": 9388,
+    "dataIndex": 311192,
+    "value": "alphaKeys"
+  },
+  {
+    "index": 9402,
+    "dataIndex": 311348,
+    "value": "anyKey"
+  },
+  {
+    "index": 9437,
+    "dataIndex": 311649,
+    "value": "array has less elements than passed count."
+  },
+  {
+    "index": 9523,
+    "dataIndex": 312732,
+    "value": "because MSAA is on. MSAA must be disabled globally for all cameras in XR mode."
+  },
+  {
+    "index": 9549,
+    "dataIndex": 313256,
+    "value": "binding-source-selection-mode"
+  },
+  {
+    "index": 9553,
+    "dataIndex": 313321,
+    "value": "bindingSourceSelectionMode"
+  },
+  {
+    "index": 9560,
+    "dataIndex": 313398,
+    "value": "bitmap"
+  },
+  {
+    "index": 9629,
+    "dataIndex": 314657,
+    "value": "box"
+  },
+  {
+    "index": 9630,
+    "dataIndex": 314660,
+    "value": "boxBlingUltra"
+  },
+  {
+    "index": 9631,
+    "dataIndex": 314673,
+    "value": "boxOmega"
+  },
+  {
+    "index": 9632,
+    "dataIndex": 314681,
+    "value": "boxed"
+  },
+  {
+    "index": 9650,
+    "dataIndex": 314917,
+    "value": "brgUsageEvent"
+  },
+  {
+    "index": 9658,
+    "dataIndex": 314976,
+    "value": "buffer has no data but eventCount is > 0"
+  },
+  {
+    "index": 9806,
+    "dataIndex": 317033,
+    "value": "coins"
+  },
+  {
+    "index": 9821,
+    "dataIndex": 317214,
+    "value": "colorKeys"
+  },
+  {
+    "index": 9853,
+    "dataIndex": 317728,
+    "value": "content-box"
+  },
+  {
+    "index": 9859,
+    "dataIndex": 317826,
+    "value": "contextMenu"
+  },
+  {
+    "index": 9861,
+    "dataIndex": 317848,
+    "value": "contextmenu"
+  },
+  {
+    "index": 9971,
+    "dataIndex": 318806,
+    "value": "cullingPassIndex"
+  },
+  {
+    "index": 9974,
+    "dataIndex": 318840,
+    "value": "cups"
+  },
+  {
+    "index": 10038,
+    "dataIndex": 319449,
+    "value": "debugMode"
+  },
+  {
+    "index": 10039,
+    "dataIndex": 319458,
+    "value": "debugPostProcessingMode"
+  },
+  {
+    "index": 10127,
+    "dataIndex": 320450,
+    "value": "disablePlayModeTint"
+  },
+  {
+    "index": 10337,
+    "dataIndex": 323690,
+    "value": "eventCount"
+  },
+  {
+    "index": 10338,
+    "dataIndex": 323700,
+    "value": "eventData"
+  },
+  {
+    "index": 10339,
+    "dataIndex": 323709,
+    "value": "eventPtr"
+  },
+  {
+    "index": 10340,
+    "dataIndex": 323717,
+    "value": "eventPtr is NULL but eventCount is != 0"
+  },
+  {
+    "index": 10341,
+    "dataIndex": 323756,
+    "value": "eventType"
+  },
+  {
+    "index": 10461,
+    "dataIndex": 324943,
+    "value": "float-mode="
+  },
+  {
+    "index": 10527,
+    "dataIndex": 326280,
+    "value": "fsVersionedType [ModelType="
+  },
+  {
+    "index": 10543,
+    "dataIndex": 326378,
+    "value": "gems"
+  },
+  {
+    "index": 10678,
+    "dataIndex": 328049,
+    "value": "https://brawl.dengame.ru/promo/redeem-promo"
+  },
+  {
+    "index": 10684,
+    "dataIndex": 328377,
+    "value": "https://t.me/BrawlStarsik3D"
+  },
+  {
+    "index": 10685,
+    "dataIndex": 328404,
+    "value": "https://vk.com/brawlstarsik3d"
+  },
+  {
+    "index": 10801,
+    "dataIndex": 330612,
+    "value": "is First Game Session = "
+  },
+  {
+    "index": 10803,
+    "dataIndex": 330652,
+    "value": "is Gameplaying = "
+  },
+  {
+    "index": 10804,
+    "dataIndex": 330669,
+    "value": "is Pause Game = "
+  },
+  {
+    "index": 10813,
+    "dataIndex": 330780,
+    "value": "isPassword"
+  },
+  {
+    "index": 10814,
+    "dataIndex": 330790,
+    "value": "isPasswordField"
+  },
+  {
+    "index": 10925,
+    "dataIndex": 331764,
+    "value": "key"
+  },
+  {
+    "index": 10926,
+    "dataIndex": 331767,
+    "value": "key = "
+  },
+  {
+    "index": 10927,
+    "dataIndex": 331773,
+    "value": "key was invalid"
+  },
+  {
+    "index": 10928,
+    "dataIndex": 331788,
+    "value": "keyBrawler"
+  },
+  {
+    "index": 10929,
+    "dataIndex": 331798,
+    "value": "keyResources"
+  },
+  {
+    "index": 10930,
+    "dataIndex": 331810,
+    "value": "keySelector"
+  },
+  {
+    "index": 10931,
+    "dataIndex": 331821,
+    "value": "keySkin"
+  },
+  {
+    "index": 10932,
+    "dataIndex": 331828,
+    "value": "keyValuePair"
+  },
+  {
+    "index": 10933,
+    "dataIndex": 331840,
+    "value": "keyboard-type"
+  },
+  {
+    "index": 10934,
+    "dataIndex": 331853,
+    "value": "keyboardType"
+  },
+  {
+    "index": 10935,
+    "dataIndex": 331865,
+    "value": "keys"
+  },
+  {
+    "index": 10936,
+    "dataIndex": 331869,
+    "value": "keyword"
+  },
+  {
+    "index": 11195,
+    "dataIndex": 334985,
+    "value": "m_UseBicubicLightmapSampling"
+  },
+  {
+    "index": 11223,
+    "dataIndex": 335359,
+    "value": "map"
+  },
+  {
+    "index": 11224,
+    "dataIndex": 335362,
+    "value": "mapFunc"
+  },
+  {
+    "index": 11225,
+    "dataIndex": 335369,
+    "value": "mapName"
+  },
+  {
+    "index": 11226,
+    "dataIndex": 335376,
+    "value": "mapping"
+  },
+  {
+    "index": 11227,
+    "dataIndex": 335383,
+    "value": "maps"
+  },
+  {
+    "index": 11268,
+    "dataIndex": 335805,
+    "value": "maxRequests"
+  },
+  {
+    "index": 11273,
+    "dataIndex": 335862,
+    "value": "maxVolume is not supported anymore. Use min-, maxDistance and rolloffMode instead."
+  },
+  {
+    "index": 11305,
+    "dataIndex": 336243,
+    "value": "menu"
+  },
+  {
+    "index": 11357,
+    "dataIndex": 336865,
+    "value": "minVolume is not supported anymore. Use min-, maxDistance and rolloffMode instead."
+  },
+  {
+    "index": 11376,
+    "dataIndex": 337077,
+    "value": "mode"
+  },
+  {
+    "index": 11377,
+    "dataIndex": 337081,
+    "value": "mode attribute is required"
+  },
+  {
+    "index": 11384,
+    "dataIndex": 337170,
+    "value": "mosaicUpdatedSig"
+  },
+  {
+    "index": 11418,
+    "dataIndex": 337616,
+    "value": "navigation_gamebuild_info"
+  },
+  {
+    "index": 11473,
+    "dataIndex": 338138,
+    "value": "noAds"
+  },
+  {
+    "index": 11521,
+    "dataIndex": 338966,
+    "value": "null texture passed to GUI.DrawTexture"
+  },
+  {
+    "index": 11676,
+    "dataIndex": 340741,
+    "value": "outEvent"
+  },
+  {
+    "index": 11681,
+    "dataIndex": 340781,
+    "value": "overflowMode"
+  },
+  {
+    "index": 11691,
+    "dataIndex": 340862,
+    "value": "packageManager"
+  },
+  {
+    "index": 11695,
+    "dataIndex": 340924,
+    "value": "padding-box"
+  },
+  {
+    "index": 11696,
+    "dataIndex": 340935,
+    "value": "padding-box | content-box"
+  },
+  {
+    "index": 11737,
+    "dataIndex": 341448,
+    "value": "passCreator"
+  },
+  {
+    "index": 11738,
+    "dataIndex": 341459,
+    "value": "passIndex"
+  },
+  {
+    "index": 11739,
+    "dataIndex": 341468,
+    "value": "passPremium"
+  },
+  {
+    "index": 11740,
+    "dataIndex": 341479,
+    "value": "passPremiumPlus"
+  },
+  {
+    "index": 11741,
+    "dataIndex": 341494,
+    "value": "passUpgrade"
+  },
+  {
+    "index": 11742,
+    "dataIndex": 341505,
+    "value": "password"
+  },
+  {
+    "index": 11763,
+    "dataIndex": 341652,
+    "value": "picking-mode"
+  },
+  {
+    "index": 11764,
+    "dataIndex": 341664,
+    "value": "pickingMode"
+  },
+  {
+    "index": 11779,
+    "dataIndex": 341930,
+    "value": "pointerEvent"
+  },
+  {
+    "index": 11792,
+    "dataIndex": 342072,
+    "value": "postWrapMode"
+  },
+  {
+    "index": 11799,
+    "dataIndex": 342135,
+    "value": "preWrapMode"
+  },
+  {
+    "index": 11807,
+    "dataIndex": 342213,
+    "value": "pressedKeys"
+  },
+  {
+    "index": 11919,
+    "dataIndex": 343301,
+    "value": "renderPassIndex"
+  },
+  {
+    "index": 11924,
+    "dataIndex": 343386,
+    "value": "reorder-mode"
+  },
+  {
+    "index": 11925,
+    "dataIndex": 343398,
+    "value": "reorderMode"
+  },
+  {
+    "index": 11996,
+    "dataIndex": 344266,
+    "value": "rolloffFactor is not supported anymore. Use min-, maxDistance and rolloffMode instead."
+  },
+  {
+    "index": 12044,
+    "dataIndex": 344658,
+    "value": "scaleMode"
+  },
+  {
+    "index": 12065,
+    "dataIndex": 344915,
+    "value": "sdf | bitmap"
+  },
+  {
+    "index": 12178,
+    "dataIndex": 346288,
+    "value": "sizeInBytes must be >= sizeof(InputEvent) == {0} (was {1})"
+  },
+  {
+    "index": 12217,
+    "dataIndex": 346665,
+    "value": "sorting-mode"
+  },
+  {
+    "index": 12218,
+    "dataIndex": 346677,
+    "value": "sortingMode"
+  },
+  {
+    "index": 12219,
+    "dataIndex": 346688,
+    "value": "sortkey1"
+  },
+  {
+    "index": 12220,
+    "dataIndex": 346696,
+    "value": "sortkey2"
+  },
+  {
+    "index": 12257,
+    "dataIndex": 347050,
+    "value": "starrLegendary"
+  },
+  {
+    "index": 12268,
+    "dataIndex": 347325,
+    "value": "startPackageManagerServer"
+  },
+  {
+    "index": 12297,
+    "dataIndex": 347594,
+    "value": "stretch-mode"
+  },
+  {
+    "index": 12301,
+    "dataIndex": 347681,
+    "value": "stretchMode"
+  },
+  {
+    "index": 12323,
+    "dataIndex": 347974,
+    "value": "subjectKeyIdentifier"
+  },
+  {
+    "index": 12356,
+    "dataIndex": 348275,
+    "value": "tangentMode"
+  },
+  {
+    "index": 12396,
+    "dataIndex": 348700,
+    "value": "textWrappingMode"
+  },
+  {
+    "index": 12575,
+    "dataIndex": 351344,
+    "value": "unity-box"
+  },
+  {
+    "index": 12596,
+    "dataIndex": 351717,
+    "value": "unity-group-box"
+  },
+  {
+    "index": 12599,
+    "dataIndex": 351769,
+    "value": "unity-help-box"
+  },
+  {
+    "index": 12669,
+    "dataIndex": 353262,
+    "value": "unityBackgroundScaleMode"
+  },
+  {
+    "index": 12670,
+    "dataIndex": 353286,
+    "value": "unityEditorTextRenderingMode"
+  },
+  {
+    "index": 12675,
+    "dataIndex": 353378,
+    "value": "unityOverflowClipBox"
+  },
+  {
+    "index": 12703,
+    "dataIndex": 353910,
+    "value": "unity_GUIZTestMode"
+  },
+  {
+    "index": 12705,
+    "dataIndex": 353943,
+    "value": "unity_LightmapST"
+  },
+  {
+    "index": 12756,
+    "dataIndex": 354905,
+    "value": "urp_ReflProbes_BoxMax"
+  },
+  {
+    "index": 12757,
+    "dataIndex": 354926,
+    "value": "urp_ReflProbes_BoxMin"
+  },
+  {
+    "index": 12847,
+    "dataIndex": 355923,
+    "value": "view-data-key"
+  },
+  {
+    "index": 12848,
+    "dataIndex": 355936,
+    "value": "viewDataKey"
+  },
+  {
+    "index": 12850,
+    "dataIndex": 355953,
+    "value": "viewModel"
+  },
+  {
+    "index": 12886,
+    "dataIndex": 356277,
+    "value": "wellknown object mode '"
+  },
+  {
+    "index": 12925,
+    "dataIndex": 356957,
+    "value": "wss://brawl.dengame.ru/?chat=1&playerId="
+  },
+  {
+    "index": 13053,
+    "dataIndex": 358111,
+    "value": "{\n    \"version\": 1,\n    \"name\": \"DefaultInputActions\",\n    \"maps\": [\n        {\n            \"name\": \"Player\",\n            \"id\": \"df70fa95-8a34-4494-b137-73ab6b9c7d37\",\n            \"actions\": [\n                {\n                    \"name\": \"Move\",\n                    \"type\": \"Value\",\n                    \"id\": \"351f2ccd-1f9f-44bf-9bec-d62ac5c5f408\",\n                    \"expectedControlType\": \"Vector2\",\n                    \"processors\": \"\",\n                    \"interactions\": \"\",\n                    \"initialStateCheck\": true\n                },\n                {\n                    \"name\": \"Look\",\n                    \"type\": \"Value\",\n                    \"id\": \"6b444451-8a00-4d00-a97e-f47457f736a8\",\n                    \"expectedControlType\": \"Vector2\",\n                    \"processors\": \"\",\n                    \"interactions\": \"\",\n                    \"initialStateCheck\": true\n                },\n                {\n                    \"name\": \"Fire\",\n                    \"type\": \"Button\",\n                    \"id\": \"6c2ab1b8-8984-453a-af3d-a3c78ae1679a\",\n                    \"expectedControlType\": \"Button\",\n                    \"processors\": \"\",\n                    \"interactions\": \"\",\n                    \"initialStateCheck\": false\n                }\n            ],\n            \"bindings\": [\n                {\n                    \"name\": \"\",\n                    \"id\": \"978bfe49-cc26-4a3d-ab7b-7d7a29327403\",\n                    \"path\": \"<Gamepad>/leftStick\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Gamepad\",\n                    \"action\": \"Move\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"WASD\",\n                    \"id\": \"00ca640b-d935-4593-8157-c05846ea39b3\",\n                    \"path\": \"Dpad\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"\",\n                    \"action\": \"Move\",\n                    \"isComposite\": true,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"up\",\n                    \"id\": \"e2062cb9-1b15-46a2-838c-2f8d72a0bdd9\",\n                    \"path\": \"<Keyboard>/w\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Keyboard&Mouse\",\n                    \"action\": \"Move\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"up\",\n                    \"id\": \"8180e8bd-4097-4f4e-ab88-4523101a6ce9\",\n                    \"path\": \"<Keyboard>/upArrow\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Keyboard&Mouse\",\n                    \"action\": \"Move\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"down\",\n                    \"id\": \"320bffee-a40b-4347-ac70-c210eb8bc73a\",\n                    \"path\": \"<Keyboard>/s\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Keyboard&Mouse\",\n                    \"action\": \"Move\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"down\",\n                    \"id\": \"1c5327b5-f71c-4f60-99c7-4e737386f1d1\",\n                    \"path\": \"<Keyboard>/downArrow\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Keyboard&Mouse\",\n                    \"action\": \"Move\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"left\",\n                    \"id\": \"d2581a9b-1d11-4566-b27d-b92aff5fabbc\",\n                    \"path\": \"<Keyboard>/a\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Keyboard&Mouse\",\n                    \"action\": \"Move\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"left\",\n                    \"id\": \"2e46982e-44cc-431b-9f0b-c11910bf467a\",\n                    \"path\": \"<Keyboard>/leftArrow\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Keyboard&Mouse\",\n                    \"action\": \"Move\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"right\",\n                    \"id\": \"fcfe95b8-67b9-4526-84b5-5d0bc98d6400\",\n                    \"path\": \"<Keyboard>/d\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Keyboard&Mouse\",\n                    \"action\": \"Move\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"right\",\n                    \"id\": \"77bff152-3580-4b21-b6de-dcd0c7e41164\",\n                    \"path\": \"<Keyboard>/rightArrow\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Keyboard&Mouse\",\n                    \"action\": \"Move\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"1635d3fe-58b6-4ba9-a4e2-f4b964f6b5c8\",\n                    \"path\": \"<XRController>/{Primary2DAxis}\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"XR\",\n                    \"action\": \"Move\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"3ea4d645-4504-4529-b061-ab81934c3752\",\n                    \"path\": \"<Joystick>/stick\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Joystick\",\n                    \"action\": \"Move\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"c1f7a91b-d0fd-4a62-997e-7fb9b69bf235\",\n                    \"path\": \"<Gamepad>/rightStick\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Gamepad\",\n                    \"action\": \"Look\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"8c8e490b-c610-4785-884f-f04217b23ca4\",\n                    \"path\": \"<Pointer>/delta\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Keyboard&Mouse;Touch\",\n                    \"action\": \"Look\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"3e5f5442-8668-4b27-a940-df99bad7e831\",\n                    \"path\": \"<Joystick>/{Hatswitch}\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Joystick\",\n                    \"action\": \"Look\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"143bb1cd-cc10-4eca-a2f0-a3664166fe91\",\n                    \"path\": \"<Gamepad>/rightTrigger\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Gamepad\",\n                    \"action\": \"Fire\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"05f6913d-c316-48b2-a6bb-e225f14c7960\",\n                    \"path\": \"<Mouse>/leftButton\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Keyboard&Mouse\",\n                    \"action\": \"Fire\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"886e731e-7071-4ae4-95c0-e61739dad6fd\",\n                    \"path\": \"<Touchscreen>/primaryTouch/tap\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Touch\",\n                    \"action\": \"Fire\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"ee3d0cd2-254e-47a7-a8cb-bc94d9658c54\",\n                    \"path\": \"<Joystick>/trigger\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Joystick\",\n                    \"action\": \"Fire\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"8255d333-5683-4943-a58a-ccb207ff1dce\",\n                    \"path\": \"<XRController>/{PrimaryAction}\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"XR\",\n                    \"action\": \"Fire\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                }\n            ]\n        },\n        {\n            \"name\": \"UI\",\n            \"id\": \"272f6d14-89ba-496f-b7ff-215263d3219f\",\n            \"actions\": [\n                {\n                    \"name\": \"Navigate\",\n                    \"type\": \"PassThrough\",\n                    \"id\": \"c95b2375-e6d9-4b88-9c4c-c5e76515df4b\",\n                    \"expectedControlType\": \"Vector2\",\n                    \"processors\": \"\",\n                    \"interactions\": \"\",\n                    \"initialStateCheck\": false\n                },\n                {\n                    \"name\": \"Submit\",\n                    \"type\": \"Button\",\n                    \"id\": \"7607c7b6-cd76-4816-beef-bd0341cfe950\",\n                    \"expectedControlType\": \"Button\",\n                    \"processors\": \"\",\n                    \"interactions\": \"\",\n                    \"initialStateCheck\": false\n                },\n                {\n                    \"name\": \"Cancel\",\n                    \"type\": \"Button\",\n                    \"id\": \"15cef263-9014-4fd5-94d9-4e4a6234a6ef\",\n                    \"expectedControlType\": \"Button\",\n                    \"processors\": \"\",\n                    \"interactions\": \"\",\n                    \"initialStateCheck\": false\n                },\n                {\n                    \"name\": \"Point\",\n                    \"type\": \"PassThrough\",\n                    \"id\": \"32b35790-4ed0-4e9a-aa41-69ac6d629449\",\n                    \"expectedControlType\": \"Vector2\",\n                    \"processors\": \"\",\n                    \"interactions\": \"\",\n                    \"initialStateCheck\": true\n                },\n                {\n                    \"name\": \"Click\",\n                    \"type\": \"PassThrough\",\n                    \"id\": \"3c7022bf-7922-4f7c-a998-c437916075ad\",\n                    \"expectedControlType\": \"Button\",\n                    \"processors\": \"\",\n                    \"interactions\": \"\",\n                    \"initialStateCheck\": true\n                },\n                {\n                    \"name\": \"ScrollWheel\",\n                    \"type\": \"PassThrough\",\n                    \"id\": \"0489e84a-4833-4c40-bfae-cea84b696689\",\n                    \"expectedControlType\": \"Vector2\",\n                    \"processors\": \"\",\n                    \"interactions\": \"\",\n                    \"initialStateCheck\": false\n                },\n                {\n                    \"name\": \"MiddleClick\",\n                    \"type\": \"PassThrough\",\n                    \"id\": \"dad70c86-b58c-4b17-88ad-f5e53adf419e\",\n                    \"expectedControlType\": \"Button\",\n                    \"processors\": \"\",\n                    \"interactions\": \"\",\n                    \"initialStateCheck\": false\n                },\n                {\n                    \"name\": \"RightClick\",\n                    \"type\": \"PassThrough\",\n                    \"id\": \"44b200b1-1557-4083-816c-b22cbdf77ddf\",\n                    \"expectedControlType\": \"Button\",\n                    \"processors\": \"\",\n                    \"interactions\": \"\",\n                    \"initialStateCheck\": false\n                },\n                {\n                    \"name\": \"TrackedDevicePosition\",\n                    \"type\": \"PassThrough\",\n                    \"id\": \"24908448-c609-4bc3-a128-ea258674378a\",\n                    \"expectedControlType\": \"Vector3\",\n                    \"processors\": \"\",\n                    \"interactions\": \"\",\n                    \"initialStateCheck\": false\n                },\n                {\n                    \"name\": \"TrackedDeviceOrientation\",\n                    \"type\": \"PassThrough\",\n                    \"id\": \"9caa3d8a-6b2f-4e8e-8bad-6ede561bd9be\",\n                    \"expectedControlType\": \"Quaternion\",\n                    \"processors\": \"\",\n                    \"interactions\": \"\",\n                    \"initialStateCheck\": false\n                }\n            ],\n            \"bindings\": [\n                {\n                    \"name\": \"Gamepad\",\n                    \"id\": \"809f371f-c5e2-4e7a-83a1-d867598f40dd\",\n                    \"path\": \"2DVector\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": true,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"up\",\n                    \"id\": \"14a5d6e8-4aaf-4119-a9ef-34b8c2c548bf\",\n                    \"path\": \"<Gamepad>/leftStick/up\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Gamepad\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"up\",\n                    \"id\": \"9144cbe6-05e1-4687-a6d7-24f99d23dd81\",\n                    \"path\": \"<Gamepad>/rightStick/up\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Gamepad\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"down\",\n                    \"id\": \"2db08d65-c5fb-421b-983f-c71163608d67\",\n                    \"path\": \"<Gamepad>/leftStick/down\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Gamepad\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"down\",\n                    \"id\": \"58748904-2ea9-4a80-8579-b500e6a76df8\",\n                    \"path\": \"<Gamepad>/rightStick/down\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Gamepad\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"left\",\n                    \"id\": \"8ba04515-75aa-45de-966d-393d9bbd1c14\",\n                    \"path\": \"<Gamepad>/leftStick/left\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Gamepad\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"left\",\n                    \"id\": \"712e721c-bdfb-4b23-a86c-a0d9fcfea921\",\n                    \"path\": \"<Gamepad>/rightStick/left\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Gamepad\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"right\",\n                    \"id\": \"fcd248ae-a788-4676-a12e-f4d81205600b\",\n                    \"path\": \"<Gamepad>/leftStick/right\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Gamepad\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"right\",\n                    \"id\": \"1f04d9bc-c50b-41a1-bfcc-afb75475ec20\",\n                    \"path\": \"<Gamepad>/rightStick/right\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Gamepad\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"fb8277d4-c5cd-4663-9dc7-ee3f0b506d90\",\n                    \"path\": \"<Gamepad>/dpad\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Gamepad\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"Joystick\",\n                    \"id\": \"e25d9774-381c-4a61-b47c-7b6b299ad9f9\",\n                    \"path\": \"2DVector\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": true,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"up\",\n                    \"id\": \"3db53b26-6601-41be-9887-63ac74e79d19\",\n                    \"path\": \"<Joystick>/stick/up\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Joystick\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"down\",\n                    \"id\": \"0cb3e13e-3d90-4178-8ae6-d9c5501d653f\",\n                    \"path\": \"<Joystick>/stick/down\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Joystick\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"left\",\n                    \"id\": \"0392d399-f6dd-4c82-8062-c1e9c0d34835\",\n                    \"path\": \"<Joystick>/stick/left\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Joystick\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"right\",\n                    \"id\": \"942a66d9-d42f-43d6-8d70-ecb4ba5363bc\",\n                    \"path\": \"<Joystick>/stick/right\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Joystick\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"Keyboard\",\n                    \"id\": \"ff527021-f211-4c02-933e-5976594c46ed\",\n                    \"path\": \"2DVector\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": true,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"up\",\n                    \"id\": \"563fbfdd-0f09-408d-aa75-8642c4f08ef0\",\n                    \"path\": \"<Keyboard>/w\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Keyboard&Mouse\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"up\",\n                    \"id\": \"eb480147-c587-4a33-85ed-eb0ab9942c43\",\n                    \"path\": \"<Keyboard>/upArrow\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Keyboard&Mouse\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"down\",\n                    \"id\": \"2bf42165-60bc-42ca-8072-8c13ab40239b\",\n                    \"path\": \"<Keyboard>/s\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Keyboard&Mouse\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"down\",\n                    \"id\": \"85d264ad-e0a0-4565-b7ff-1a37edde51ac\",\n                    \"path\": \"<Keyboard>/downArrow\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Keyboard&Mouse\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"left\",\n                    \"id\": \"74214943-c580-44e4-98eb-ad7eebe17902\",\n                    \"path\": \"<Keyboard>/a\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Keyboard&Mouse\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"left\",\n                    \"id\": \"cea9b045-a000-445b-95b8-0c171af70a3b\",\n                    \"path\": \"<Keyboard>/leftArrow\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Keyboard&Mouse\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"right\",\n                    \"id\": \"8607c725-d935-4808-84b1-8354e29bab63\",\n                    \"path\": \"<Keyboard>/d\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Keyboard&Mouse\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"right\",\n                    \"id\": \"4cda81dc-9edd-4e03-9d7c-a71a14345d0b\",\n                    \"path\": \"<Keyboard>/rightArrow\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Keyboard&Mouse\",\n                    \"action\": \"Navigate\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": true\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"9e92bb26-7e3b-4ec4-b06b-3c8f8e498ddc\",\n                    \"path\": \"*/{Submit}\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Keyboard&Mouse;Gamepad;Touch;Joystick;XR\",\n                    \"action\": \"Submit\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"82627dcc-3b13-4ba9-841d-e4b746d6553e\",\n                    \"path\": \"*/{Cancel}\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Keyboard&Mouse;Gamepad;Touch;Joystick;XR\",\n                    \"action\": \"Cancel\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"c52c8e0b-8179-41d3-b8a1-d149033bbe86\",\n                    \"path\": \"<Mouse>/position\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Keyboard&Mouse\",\n                    \"action\": \"Point\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"e1394cbc-336e-44ce-9ea8-6007ed6193f7\",\n                    \"path\": \"<Pen>/position\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Keyboard&Mouse\",\n                    \"action\": \"Point\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"5693e57a-238a-46ed-b5ae-e64e6e574302\",\n                    \"path\": \"<Touchscreen>/touch*/position\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Touch\",\n                    \"action\": \"Point\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"4faf7dc9-b979-4210-aa8c-e808e1ef89f5\",\n                    \"path\": \"<Mouse>/leftButton\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Keyboard&Mouse\",\n                    \"action\": \"Click\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"8d66d5ba-88d7-48e6-b1cd-198bbfef7ace\",\n                    \"path\": \"<Pen>/tip\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Keyboard&Mouse\",\n                    \"action\": \"Click\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"47c2a644-3ebc-4dae-a106-589b7ca75b59\",\n                    \"path\": \"<Touchscreen>/touch*/press\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"Touch\",\n                    \"action\": \"Click\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"bb9e6b34-44bf-4381-ac63-5aa15d19f677\",\n                    \"path\": \"<XRController>/trigger\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"XR\",\n                    \"action\": \"Click\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"38c99815-14ea-4617-8627-164d27641299\",\n                    \"path\": \"<Mouse>/scroll\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Keyboard&Mouse\",\n                    \"action\": \"ScrollWheel\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"24066f69-da47-44f3-a07e-0015fb02eb2e\",\n                    \"path\": \"<Mouse>/middleButton\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Keyboard&Mouse\",\n                    \"action\": \"MiddleClick\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"4c191405-5738-4d4b-a523-c6a301dbf754\",\n                    \"path\": \"<Mouse>/rightButton\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \";Keyboard&Mouse\",\n                    \"action\": \"RightClick\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"7236c0d9-6ca3-47cf-a6ee-a97f5b59ea77\",\n                    \"path\": \"<XRController>/devicePosition\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"XR\",\n                    \"action\": \"TrackedDevicePosition\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                },\n                {\n                    \"name\": \"\",\n                    \"id\": \"23e01e3a-f935-4948-8d8b-9bcac77714fb\",\n                    \"path\": \"<XRController>/deviceRotation\",\n                    \"interactions\": \"\",\n                    \"processors\": \"\",\n                    \"groups\": \"XR\",\n                    \"action\": \"TrackedDeviceOrientation\",\n                    \"isComposite\": false,\n                    \"isPartOfComposite\": false\n                }\n            ]\n        }\n    ],\n    \"controlSchemes\": [\n        {\n            \"name\": \"Keyboard&Mouse\",\n            \"bindingGroup\": \"Keyboard&Mouse\",\n            \"devices\": [\n                {\n                    \"devicePath\": \"<Keyboard>\",\n                    \"isOptional\": false,\n                    \"isOR\": false\n                },\n                {\n                    \"devicePath\": \"<Mouse>\",\n                    \"isOptional\": false,\n                    \"isOR\": false\n                }\n            ]\n        },\n        {\n            \"name\": \"Gamepad\",\n            \"bindingGroup\": \"Gamepad\",\n            \"devices\": [\n                {\n                    \"devicePath\": \"<Gamepad>\",\n                    \"isOptional\": false,\n                    \"isOR\": false\n                }\n            ]\n        },\n        {\n            \"name\": \"Touch\",\n            \"bindingGroup\": \"Touch\",\n            \"devices\": [\n                {\n                    \"devicePath\": \"<Touchscreen>\",\n                    \"isOptional\": false,\n                    \"isOR\": false\n                }\n            ]\n        },\n        {\n            \"name\": \"Joystick\",\n            \"bindingGroup\": \"Joystick\",\n            \"devices\": [\n                {\n                    \"devicePath\": \"<Joystick>\",\n                    \"isOptional\": false,\n                    \"isOR\": false\n                }\n            ]\n        },\n        {\n            \"name\": \"XR\",\n            \"bindingGroup\": \"XR\",\n            \"devices\": [\n                {\n                    \"devicePath\": \"<XRController>\",\n                    \"isOptional\": false,\n                    \"isOR\": false\n                }\n            ]\n        }\n    ]\n}"
+  },
+  {
+    "index": 13085,
+    "dataIndex": 390877,
+    "value": "{0} : {1}\nUnityWebRequest result : {2}\n{3}"
+  },
+  {
+    "index": 13090,
+    "dataIndex": 390957,
+    "value": "{0} Enumerable key contains multiple Types. {1}, all Keys are expected to be strings"
+  },
+  {
+    "index": 13096,
+    "dataIndex": 391073,
+    "value": "{0} No Asset found for Key={1} with Type={2}. Key exists as Type={3}, which is not assignable from the requested Type={2}"
+  },
+  {
+    "index": 13097,
+    "dataIndex": 391194,
+    "value": "{0} No Asset found for Key={1} with Type={2}. Key exists as multiple Types={3}, which is not assignable from the requested Type={2}"
+  },
+  {
+    "index": 13098,
+    "dataIndex": 391325,
+    "value": "{0} No Location found for Key={1}"
+  },
+  {
+    "index": 13099,
+    "dataIndex": 391358,
+    "value": "{0} No MergeMode is set to merge the multiple keys requested. {1}, Type={2}"
+  },
+  {
+    "index": 13102,
+    "dataIndex": 391494,
+    "value": "{0} RenderTexture requested without a depth buffer. Changing to a 16 bit depth buffer. To resolve this warning, please specify the desired number of depth bits when creating the render texture."
+  },
+  {
+    "index": 13105,
+    "dataIndex": 391754,
+    "value": "{0} animation alignment mode is not supported!"
+  },
+  {
+    "index": 13106,
+    "dataIndex": 391800,
+    "value": "{0} animation easing mode is not supported!"
+  },
+  {
+    "index": 13107,
+    "dataIndex": 391843,
+    "value": "{0} animation loop mode is not supported!"
+  },
+  {
+    "index": 13112,
+    "dataIndex": 392162,
+    "value": "{0} during event processing of {1} update; resetting event buffer"
+  },
+  {
+    "index": 13113,
+    "dataIndex": 392227,
+    "value": "{0} event with state format {1} cannot be used with device '{2}'"
+  },
+  {
+    "index": 13123,
+    "dataIndex": 392762,
+    "value": "{0} is type {1}. Only Raster passes can be merged."
+  },
+  {
+    "index": 13135,
+    "dataIndex": 393325,
+    "value": "{0} remove empty key \"{1}\""
+  },
+  {
+    "index": 13137,
+    "dataIndex": 393402,
+    "value": "{0} resource '{1}' in asynchronous pass '{2}' is missing synchronization on the graphics pipeline."
+  },
+  {
+    "index": 13142,
+    "dataIndex": 393734,
+    "value": "{0} while resolving binding '{1}' in action map '{2}'"
+  },
+  {
+    "index": 13155,
+    "dataIndex": 394041,
+    "value": "{0}, Key={1}, Type={2}"
+  },
+  {
+    "index": 13156,
+    "dataIndex": 394063,
+    "value": "{0}, Version={1}, Culture={2}, PublicKeyToken={3}"
+  },
+  {
+    "index": 13169,
+    "dataIndex": 394477,
+    "value": "{0}.AddRenderPasses(): Missing material. {1} render pass will not be added. Check for missing reference in the renderer resources."
+  },
+  {
+    "index": 13170,
+    "dataIndex": 394607,
+    "value": "{0}.Execute(): Missing material. ScreenSpaceShadows pass will not execute. Check for missing reference in the renderer resources."
+  },
+  {
+    "index": 13227,
+    "dataIndex": 396476,
+    "value": "{pass}"
+  }
+]

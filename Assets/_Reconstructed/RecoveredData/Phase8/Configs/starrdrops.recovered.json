@@ -1,0 +1,129 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 5137965915983609130
+  },
+  "m_Name": "StarrDropConfig",
+  "starrDrops": [
+    {
+      "chance": 83.25,
+      "rewards": [
+        {
+          "reward": 0,
+          "countReward": 50,
+          "chance": 50.0
+        },
+        {
+          "reward": 2,
+          "countReward": 30,
+          "chance": 50.0
+        }
+      ]
+    },
+    {
+      "chance": 9.34000015258789,
+      "rewards": [
+        {
+          "reward": 0,
+          "countReward": 100,
+          "chance": 50.0
+        },
+        {
+          "reward": 2,
+          "countReward": 70,
+          "chance": 50.0
+        }
+      ]
+    },
+    {
+      "chance": 5.03000020980835,
+      "rewards": [
+        {
+          "reward": 0,
+          "countReward": 200,
+          "chance": 40.0
+        },
+        {
+          "reward": 2,
+          "countReward": 150,
+          "chance": 40.0
+        },
+        {
+          "reward": 1,
+          "countReward": 5,
+          "chance": 13.0
+        },
+        {
+          "reward": 20,
+          "countReward": 1,
+          "chance": 5.0
+        },
+        {
+          "reward": 7,
+          "countReward": 1,
+          "chance": 1.0
+        },
+        {
+          "reward": 8,
+          "countReward": 1,
+          "chance": 1.0
+        }
+      ]
+    },
+    {
+      "chance": 1.6799999475479126,
+      "rewards": [
+        {
+          "reward": 0,
+          "countReward": 400,
+          "chance": 25.0
+        },
+        {
+          "reward": 2,
+          "countReward": 300,
+          "chance": 25.0
+        },
+        {
+          "reward": 1,
+          "countReward": 10,
+          "chance": 30.0
+        },
+        {
+          "reward": 20,
+          "countReward": 1,
+          "chance": 10.0
+        },
+        {
+          "reward": 7,
+          "countReward": 1,
+          "chance": 5.0
+        },
+        {
+          "reward": 8,
+          "countReward": 1,
+          "chance": 5.0
+        }
+      ]
+    },
+    {
+      "chance": 0.699999988079071,
+      "rewards": [
+        {
+          "reward": 7,
+          "countReward": 1,
+          "chance": 40.0
+        },
+        {
+          "reward": 8,
+          "countReward": 1,
+          "chance": 60.0
+        }
+      ]
+    }
+  ]
+}

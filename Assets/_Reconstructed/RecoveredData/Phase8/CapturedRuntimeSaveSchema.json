@@ -1,0 +1,863 @@
+{
+  "metadataDeclaredFieldCount": 138,
+  "runtimeFieldCount": 138,
+  "declaredFields": [
+    "stringKeys",
+    "stringValues",
+    "floatKeys",
+    "floatValues",
+    "intKeys",
+    "intValues",
+    "intExample",
+    "strExample",
+    "boolExample",
+    "idSave",
+    "gettedGift",
+    "savedLanguage",
+    "languageChanged",
+    "music",
+    "sounds",
+    "cups",
+    "levelsWorldIndex",
+    "levelsLevelIndex",
+    "selectedBrawler",
+    "characterUpgradeLevel",
+    "tutorialIsActive",
+    "tutorialIsFinished",
+    "tutorialProgress",
+    "selectedWeaponIndex",
+    "currencyAmount",
+    "unlockBrawlers",
+    "noVisibleBrawlers",
+    "expBrawlers",
+    "cupsBrawlers",
+    "gettedCupRewards",
+    "allGameTimeSaved",
+    "allGameTimeStart",
+    "gameTime",
+    "startGameTime",
+    "allGameTime",
+    "getted5MinReward",
+    "getted15MinReward",
+    "getted30MinReward",
+    "getted1HReward",
+    "getted2HReward",
+    "getted3HReward",
+    "isBrawlerAvatar",
+    "currentAvatar",
+    "openedBrawlerAvatars",
+    "openedOtherAvatars",
+    "countWins3vs3",
+    "countTop1",
+    "countStarrDrops",
+    "countBoxes",
+    "countBlingBoxes",
+    "countSkins",
+    "countAds",
+    "countCoins",
+    "countGems",
+    "skinKey",
+    "brawlerKey",
+    "resKey",
+    "maxCoins",
+    "maxGems",
+    "name",
+    "idColor",
+    "startWait",
+    "currentDay",
+    "secondWeek",
+    "startWaitRewardInShop",
+    "numAdsForGems",
+    "numAdsForCoins",
+    "numAdsForSkin",
+    "currentDayForDailyAds",
+    "brawlPassCurrentLevel",
+    "brawlPassCurrentExperiencePoints",
+    "hasPremium",
+    "hasPremiumPlus",
+    "gettedRegularRewards",
+    "gettedPremiumRewards",
+    "gettedPremiumPlusRewards",
+    "getBrawlers",
+    "renderScale",
+    "renderScaleDesktop",
+    "selectedLocation",
+    "selectedGameMode",
+    "gamemodeMaps",
+    "recievedXP",
+    "recievedCups",
+    "selectedSkin",
+    "selectedSkins",
+    "openedSkins",
+    "activeDailyQuests",
+    "activeSeasonQuests",
+    "activeSpecialQuests",
+    "playAgainPressed",
+    "currentDayEver",
+    "currentSeasonEver",
+    "currentSeasonEverForBP",
+    "gettedRandomRewards",
+    "currentRandomRewardId",
+    "unclaimedRewardsType",
+    "unclaimedRewardsNum",
+    "winsToday",
+    "get1RewardForWins",
+    "get2RewardForWins",
+    "get3RewardForWins",
+    "currentDayEverForRewardsFoeWins",
+    "currentDayForGameTime",
+    "noAds",
+    "getStartSpecialQuest",
+    "greenGarands",
+    "greenGarandTreshold",
+    "starterPack",
+    "starterPack2",
+    "starterPack3",
+    "chaosDrop1",
+    "chaosDrop2",
+    "gems5000",
+    "gameModesExp",
+    "currentDayEverForRewardsForGameModes",
+    "winStreak",
+    "whatsNew1",
+    "whatsNew2",
+    "whatsNew3",
+    "whatsNew4",
+    "whatsNew5",
+    "whatsNew6",
+    "whatsNew7",
+    "whatsNew8",
+    "whatsNew9",
+    "whatsNew10",
+    "firstBounty",
+    "usedPromocodes",
+    "valentinesBalls",
+    "valentinesTrees",
+    "valentinesWins",
+    "valentinesTimeFreeBall",
+    "valentinesClaimedBalls",
+    "eventStars",
+    "gettedEventStars",
+    "randomRewardS",
+    "hasReviewReward"
+  ],
+  "runtimeFields": [
+    {
+      "field": "stringKeys",
+      "jsonType": "array",
+      "length": 0,
+      "elementTypes": []
+    },
+    {
+      "field": "stringValues",
+      "jsonType": "array",
+      "length": 0,
+      "elementTypes": []
+    },
+    {
+      "field": "floatKeys",
+      "jsonType": "array",
+      "length": 0,
+      "elementTypes": []
+    },
+    {
+      "field": "floatValues",
+      "jsonType": "array",
+      "length": 0,
+      "elementTypes": []
+    },
+    {
+      "field": "intKeys",
+      "jsonType": "array",
+      "length": 0,
+      "elementTypes": []
+    },
+    {
+      "field": "intValues",
+      "jsonType": "array",
+      "length": 0,
+      "elementTypes": []
+    },
+    {
+      "field": "intExample",
+      "jsonType": "int"
+    },
+    {
+      "field": "strExample",
+      "jsonType": "string"
+    },
+    {
+      "field": "boolExample",
+      "jsonType": "array",
+      "length": 4,
+      "elementTypes": [
+        "bool"
+      ]
+    },
+    {
+      "field": "idSave",
+      "jsonType": "int"
+    },
+    {
+      "field": "gettedGift",
+      "jsonType": "bool"
+    },
+    {
+      "field": "savedLanguage",
+      "jsonType": "string"
+    },
+    {
+      "field": "languageChanged",
+      "jsonType": "bool"
+    },
+    {
+      "field": "music",
+      "jsonType": "bool"
+    },
+    {
+      "field": "sounds",
+      "jsonType": "bool"
+    },
+    {
+      "field": "cups",
+      "jsonType": "int"
+    },
+    {
+      "field": "levelsWorldIndex",
+      "jsonType": "int"
+    },
+    {
+      "field": "levelsLevelIndex",
+      "jsonType": "int"
+    },
+    {
+      "field": "selectedBrawler",
+      "jsonType": "int"
+    },
+    {
+      "field": "characterUpgradeLevel",
+      "jsonType": "array",
+      "length": 100,
+      "elementTypes": [
+        "int"
+      ]
+    },
+    {
+      "field": "tutorialIsActive",
+      "jsonType": "array",
+      "length": 15,
+      "elementTypes": [
+        "bool"
+      ]
+    },
+    {
+      "field": "tutorialIsFinished",
+      "jsonType": "array",
+      "length": 15,
+      "elementTypes": [
+        "bool"
+      ]
+    },
+    {
+      "field": "tutorialProgress",
+      "jsonType": "array",
+      "length": 15,
+      "elementTypes": [
+        "int"
+      ]
+    },
+    {
+      "field": "selectedWeaponIndex",
+      "jsonType": "int"
+    },
+    {
+      "field": "currencyAmount",
+      "jsonType": "array",
+      "length": 3,
+      "elementTypes": [
+        "int"
+      ]
+    },
+    {
+      "field": "unlockBrawlers",
+      "jsonType": "array",
+      "length": 100,
+      "elementTypes": [
+        "bool"
+      ]
+    },
+    {
+      "field": "noVisibleBrawlers",
+      "jsonType": "array",
+      "length": 100,
+      "elementTypes": [
+        "bool"
+      ]
+    },
+    {
+      "field": "expBrawlers",
+      "jsonType": "array",
+      "length": 100,
+      "elementTypes": [
+        "int"
+      ]
+    },
+    {
+      "field": "cupsBrawlers",
+      "jsonType": "array",
+      "length": 100,
+      "elementTypes": [
+        "int"
+      ]
+    },
+    {
+      "field": "gettedCupRewards",
+      "jsonType": "array",
+      "length": 231,
+      "elementTypes": [
+        "bool"
+      ]
+    },
+    {
+      "field": "allGameTimeSaved",
+      "jsonType": "float"
+    },
+    {
+      "field": "allGameTimeStart",
+      "jsonType": "float"
+    },
+    {
+      "field": "gameTime",
+      "jsonType": "float"
+    },
+    {
+      "field": "startGameTime",
+      "jsonType": "float"
+    },
+    {
+      "field": "allGameTime",
+      "jsonType": "float"
+    },
+    {
+      "field": "getted5MinReward",
+      "jsonType": "bool"
+    },
+    {
+      "field": "getted15MinReward",
+      "jsonType": "bool"
+    },
+    {
+      "field": "getted30MinReward",
+      "jsonType": "bool"
+    },
+    {
+      "field": "getted1HReward",
+      "jsonType": "bool"
+    },
+    {
+      "field": "getted2HReward",
+      "jsonType": "bool"
+    },
+    {
+      "field": "getted3HReward",
+      "jsonType": "bool"
+    },
+    {
+      "field": "isBrawlerAvatar",
+      "jsonType": "bool"
+    },
+    {
+      "field": "currentAvatar",
+      "jsonType": "int"
+    },
+    {
+      "field": "openedBrawlerAvatars",
+      "jsonType": "array",
+      "length": 100,
+      "elementTypes": [
+        "bool"
+      ]
+    },
+    {
+      "field": "openedOtherAvatars",
+      "jsonType": "array",
+      "length": 100,
+      "elementTypes": [
+        "bool"
+      ]
+    },
+    {
+      "field": "countWins3vs3",
+      "jsonType": "int"
+    },
+    {
+      "field": "countTop1",
+      "jsonType": "int"
+    },
+    {
+      "field": "countStarrDrops",
+      "jsonType": "int"
+    },
+    {
+      "field": "countBoxes",
+      "jsonType": "int"
+    },
+    {
+      "field": "countBlingBoxes",
+      "jsonType": "int"
+    },
+    {
+      "field": "countSkins",
+      "jsonType": "int"
+    },
+    {
+      "field": "countAds",
+      "jsonType": "int"
+    },
+    {
+      "field": "countCoins",
+      "jsonType": "int"
+    },
+    {
+      "field": "countGems",
+      "jsonType": "int"
+    },
+    {
+      "field": "skinKey",
+      "jsonType": "int"
+    },
+    {
+      "field": "brawlerKey",
+      "jsonType": "int"
+    },
+    {
+      "field": "resKey",
+      "jsonType": "int"
+    },
+    {
+      "field": "maxCoins",
+      "jsonType": "int"
+    },
+    {
+      "field": "maxGems",
+      "jsonType": "int"
+    },
+    {
+      "field": "name",
+      "jsonType": "string"
+    },
+    {
+      "field": "idColor",
+      "jsonType": "int"
+    },
+    {
+      "field": "startWait",
+      "jsonType": "int"
+    },
+    {
+      "field": "currentDay",
+      "jsonType": "int"
+    },
+    {
+      "field": "secondWeek",
+      "jsonType": "bool"
+    },
+    {
+      "field": "startWaitRewardInShop",
+      "jsonType": "int"
+    },
+    {
+      "field": "numAdsForGems",
+      "jsonType": "int"
+    },
+    {
+      "field": "numAdsForCoins",
+      "jsonType": "int"
+    },
+    {
+      "field": "numAdsForSkin",
+      "jsonType": "int"
+    },
+    {
+      "field": "currentDayForDailyAds",
+      "jsonType": "int"
+    },
+    {
+      "field": "brawlPassCurrentLevel",
+      "jsonType": "int"
+    },
+    {
+      "field": "brawlPassCurrentExperiencePoints",
+      "jsonType": "int"
+    },
+    {
+      "field": "hasPremium",
+      "jsonType": "bool"
+    },
+    {
+      "field": "hasPremiumPlus",
+      "jsonType": "bool"
+    },
+    {
+      "field": "gettedRegularRewards",
+      "jsonType": "array",
+      "length": 125,
+      "elementTypes": [
+        "bool"
+      ]
+    },
+    {
+      "field": "gettedPremiumRewards",
+      "jsonType": "array",
+      "length": 125,
+      "elementTypes": [
+        "bool"
+      ]
+    },
+    {
+      "field": "gettedPremiumPlusRewards",
+      "jsonType": "array",
+      "length": 125,
+      "elementTypes": [
+        "bool"
+      ]
+    },
+    {
+      "field": "getBrawlers",
+      "jsonType": "int"
+    },
+    {
+      "field": "renderScale",
+      "jsonType": "float"
+    },
+    {
+      "field": "renderScaleDesktop",
+      "jsonType": "float"
+    },
+    {
+      "field": "selectedLocation",
+      "jsonType": "int"
+    },
+    {
+      "field": "selectedGameMode",
+      "jsonType": "int"
+    },
+    {
+      "field": "gamemodeMaps",
+      "jsonType": "array",
+      "length": 10,
+      "elementTypes": [
+        "int"
+      ]
+    },
+    {
+      "field": "recievedXP",
+      "jsonType": "int"
+    },
+    {
+      "field": "recievedCups",
+      "jsonType": "int"
+    },
+    {
+      "field": "selectedSkin",
+      "jsonType": "int"
+    },
+    {
+      "field": "selectedSkins",
+      "jsonType": "array",
+      "length": 100,
+      "elementTypes": [
+        "int"
+      ]
+    },
+    {
+      "field": "openedSkins",
+      "jsonType": "array",
+      "length": 110,
+      "elementTypes": [
+        "string"
+      ]
+    },
+    {
+      "field": "activeDailyQuests",
+      "jsonType": "array",
+      "length": 2,
+      "elementTypes": [
+        "object"
+      ],
+      "objectKeys": [
+        "brawler",
+        "currentProgress",
+        "expReward",
+        "gameMode",
+        "hasBrawlerCondition",
+        "hasGameModeCondition",
+        "increaseProgress",
+        "name",
+        "newPanel",
+        "progressFrom0To1",
+        "questAim",
+        "questType",
+        "special"
+      ]
+    },
+    {
+      "field": "activeSeasonQuests",
+      "jsonType": "array",
+      "length": 7,
+      "elementTypes": [
+        "object"
+      ],
+      "objectKeys": [
+        "brawler",
+        "currentProgress",
+        "expReward",
+        "gameMode",
+        "hasBrawlerCondition",
+        "hasGameModeCondition",
+        "increaseProgress",
+        "name",
+        "newPanel",
+        "progressFrom0To1",
+        "questAim",
+        "questType",
+        "special"
+      ]
+    },
+    {
+      "field": "activeSpecialQuests",
+      "jsonType": "array",
+      "length": 1,
+      "elementTypes": [
+        "object"
+      ],
+      "objectKeys": [
+        "brawler",
+        "currentProgress",
+        "expReward",
+        "gameMode",
+        "hasBrawlerCondition",
+        "hasGameModeCondition",
+        "increaseProgress",
+        "name",
+        "newPanel",
+        "progressFrom0To1",
+        "questAim",
+        "questType",
+        "special"
+      ]
+    },
+    {
+      "field": "playAgainPressed",
+      "jsonType": "bool"
+    },
+    {
+      "field": "currentDayEver",
+      "jsonType": "int"
+    },
+    {
+      "field": "currentSeasonEver",
+      "jsonType": "int"
+    },
+    {
+      "field": "currentSeasonEverForBP",
+      "jsonType": "int"
+    },
+    {
+      "field": "gettedRandomRewards",
+      "jsonType": "int"
+    },
+    {
+      "field": "currentRandomRewardId",
+      "jsonType": "int"
+    },
+    {
+      "field": "unclaimedRewardsType",
+      "jsonType": "array",
+      "length": 0,
+      "elementTypes": []
+    },
+    {
+      "field": "unclaimedRewardsNum",
+      "jsonType": "array",
+      "length": 0,
+      "elementTypes": []
+    },
+    {
+      "field": "winsToday",
+      "jsonType": "int"
+    },
+    {
+      "field": "get1RewardForWins",
+      "jsonType": "bool"
+    },
+    {
+      "field": "get2RewardForWins",
+      "jsonType": "bool"
+    },
+    {
+      "field": "get3RewardForWins",
+      "jsonType": "bool"
+    },
+    {
+      "field": "currentDayEverForRewardsFoeWins",
+      "jsonType": "int"
+    },
+    {
+      "field": "currentDayForGameTime",
+      "jsonType": "int"
+    },
+    {
+      "field": "noAds",
+      "jsonType": "bool"
+    },
+    {
+      "field": "getStartSpecialQuest",
+      "jsonType": "bool"
+    },
+    {
+      "field": "greenGarands",
+      "jsonType": "float"
+    },
+    {
+      "field": "greenGarandTreshold",
+      "jsonType": "int"
+    },
+    {
+      "field": "starterPack",
+      "jsonType": "bool"
+    },
+    {
+      "field": "starterPack2",
+      "jsonType": "bool"
+    },
+    {
+      "field": "starterPack3",
+      "jsonType": "bool"
+    },
+    {
+      "field": "chaosDrop1",
+      "jsonType": "bool"
+    },
+    {
+      "field": "chaosDrop2",
+      "jsonType": "bool"
+    },
+    {
+      "field": "gems5000",
+      "jsonType": "bool"
+    },
+    {
+      "field": "gameModesExp",
+      "jsonType": "array",
+      "length": 8,
+      "elementTypes": [
+        "int"
+      ]
+    },
+    {
+      "field": "currentDayEverForRewardsForGameModes",
+      "jsonType": "int"
+    },
+    {
+      "field": "winStreak",
+      "jsonType": "int"
+    },
+    {
+      "field": "whatsNew1",
+      "jsonType": "bool"
+    },
+    {
+      "field": "whatsNew2",
+      "jsonType": "bool"
+    },
+    {
+      "field": "whatsNew3",
+      "jsonType": "bool"
+    },
+    {
+      "field": "whatsNew4",
+      "jsonType": "bool"
+    },
+    {
+      "field": "whatsNew5",
+      "jsonType": "bool"
+    },
+    {
+      "field": "whatsNew6",
+      "jsonType": "bool"
+    },
+    {
+      "field": "whatsNew7",
+      "jsonType": "bool"
+    },
+    {
+      "field": "whatsNew8",
+      "jsonType": "bool"
+    },
+    {
+      "field": "whatsNew9",
+      "jsonType": "bool"
+    },
+    {
+      "field": "whatsNew10",
+      "jsonType": "bool"
+    },
+    {
+      "field": "firstBounty",
+      "jsonType": "bool"
+    },
+    {
+      "field": "usedPromocodes",
+      "jsonType": "array",
+      "length": 0,
+      "elementTypes": []
+    },
+    {
+      "field": "valentinesBalls",
+      "jsonType": "int"
+    },
+    {
+      "field": "valentinesTrees",
+      "jsonType": "int"
+    },
+    {
+      "field": "valentinesWins",
+      "jsonType": "int"
+    },
+    {
+      "field": "valentinesTimeFreeBall",
+      "jsonType": "int"
+    },
+    {
+      "field": "valentinesClaimedBalls",
+      "jsonType": "array",
+      "length": 10,
+      "elementTypes": [
+        "bool"
+      ]
+    },
+    {
+      "field": "eventStars",
+      "jsonType": "int"
+    },
+    {
+      "field": "gettedEventStars",
+      "jsonType": "array",
+      "length": 55,
+      "elementTypes": [
+        "bool"
+      ]
+    },
+    {
+      "field": "randomRewardS",
+      "jsonType": "int"
+    },
+    {
+      "field": "hasReviewReward",
+      "jsonType": "bool"
+    }
+  ],
+  "missingAtRuntime": [],
+  "extraAtRuntime": []
+}

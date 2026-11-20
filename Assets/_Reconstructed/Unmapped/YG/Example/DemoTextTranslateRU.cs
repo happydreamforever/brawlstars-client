@@ -1,0 +1,1 @@
+using UnityEngine; namespace YG.Example { public partial class DemoTextTranslateRU:MonoBehaviour { public string textRU; private void Start(){if(RecoveredPlatformRuntime.Language=="ru")RecoveredCompatibilityPrimitives.SetText(GetComponent<UnityEngine.UI.Text>(),textRU);} }}

@@ -1,0 +1,1397 @@
+[
+  {
+    "pathId": 535,
+    "className": "BallController",
+    "gameObject": 107,
+    "enabled": 1,
+    "fields": {
+      "rb": {
+        "fileId": 0,
+        "pathId": 44
+      },
+      "col": {
+        "fileId": 0,
+        "pathId": 91
+      },
+      "aim": {
+        "fileId": 0,
+        "pathId": 83
+      },
+      "animator": {
+        "fileId": 0,
+        "pathId": 120
+      },
+      "state": 0,
+      "lastThrower": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "visualTransform": {
+        "fileId": 0,
+        "pathId": 82
+      },
+      "rotationSpeed": 0.699999988079071,
+      "radius": 0.4000000059604645,
+      "conffeti": {
+        "fileId": 0,
+        "pathId": 109
+      }
+    },
+    "gameObjectName": "Ball",
+    "serializedFile": "CAB-6e571167c8bb9ffcf6b5d5ad1cae114b.sharedAssets"
+  },
+  {
+    "pathId": 5774,
+    "className": "BountyController",
+    "gameObject": 29,
+    "enabled": 1,
+    "fields": {
+      "redProgressText": {
+        "fileId": 0,
+        "pathId": 5665
+      },
+      "redFirstStar": {
+        "fileId": 0,
+        "pathId": 117
+      },
+      "blueProgressText": {
+        "fileId": 0,
+        "pathId": 5615
+      },
+      "blueFirstStar": {
+        "fileId": 0,
+        "pathId": 235
+      },
+      "timerText": {
+        "fileId": 0,
+        "pathId": 5633
+      },
+      "countdown": {
+        "fileId": 0,
+        "pathId": 5694
+      },
+      "end": {
+        "fileId": 0,
+        "pathId": 97
+      }
+    },
+    "gameObjectName": "Bounty ",
+    "serializedFile": "CAB-6e571167c8bb9ffcf6b5d5ad1cae114b"
+  },
+  {
+    "pathId": 5780,
+    "className": "GrassHolder",
+    "gameObject": 42,
+    "enabled": 1,
+    "fields": {
+      "grasses": [],
+      "revealRadius": 2.9000000953674316
+    },
+    "gameObjectName": "GrassHolder",
+    "serializedFile": "CAB-6e571167c8bb9ffcf6b5d5ad1cae114b"
+  },
+  {
+    "pathId": 5823,
+    "className": "HeistController",
+    "gameObject": 109,
+    "enabled": 1,
+    "fields": {
+      "redProgressText": {
+        "fileId": 0,
+        "pathId": 5624
+      },
+      "redFillText": {
+        "fileId": 0,
+        "pathId": 5105
+      },
+      "blueProgressText": {
+        "fileId": 0,
+        "pathId": 5666
+      },
+      "blueFillText": {
+        "fileId": 0,
+        "pathId": 5036
+      },
+      "timerText": {
+        "fileId": 0,
+        "pathId": 5643
+      },
+      "countdown": {
+        "fileId": 0,
+        "pathId": 5640
+      },
+      "end": {
+        "fileId": 0,
+        "pathId": 195
+      }
+    },
+    "gameObjectName": "Heist",
+    "serializedFile": "CAB-6e571167c8bb9ffcf6b5d5ad1cae114b"
+  },
+  {
+    "pathId": 5841,
+    "className": "PlayersHolder",
+    "gameObject": 132,
+    "enabled": 1,
+    "fields": {
+      "enemies": [],
+      "friends": [],
+      "nonStaticObjects": []
+    },
+    "gameObjectName": "ScriptHolder",
+    "serializedFile": "CAB-6e571167c8bb9ffcf6b5d5ad1cae114b"
+  },
+  {
+    "pathId": 5852,
+    "className": "HotZoneController",
+    "gameObject": 152,
+    "enabled": 1,
+    "fields": {
+      "redProgressText": {
+        "fileId": 0,
+        "pathId": 5627
+      },
+      "redFillText": {
+        "fileId": 0,
+        "pathId": 5135
+      },
+      "blueProgressText": {
+        "fileId": 0,
+        "pathId": 5646
+      },
+      "blueFillText": {
+        "fileId": 0,
+        "pathId": 5228
+      },
+      "timerText": {
+        "fileId": 0,
+        "pathId": 5676
+      },
+      "countdown": {
+        "fileId": 0,
+        "pathId": 5690
+      },
+      "end": {
+        "fileId": 0,
+        "pathId": 87
+      },
+      "redProgress": 0,
+      "blueProgress": 0,
+      "hotZones": []
+    },
+    "gameObjectName": "HotZone",
+    "serializedFile": "CAB-6e571167c8bb9ffcf6b5d5ad1cae114b"
+  },
+  {
+    "pathId": 5868,
+    "className": "ShowdownController",
+    "gameObject": 181,
+    "enabled": 1,
+    "fields": {
+      "playersLeftText": {
+        "fileId": 0,
+        "pathId": 5621
+      },
+      "lastPair": {
+        "fileId": 0,
+        "pathId": 141
+      },
+      "showdownBoosts": [
+        {
+          "fileId": 0,
+          "pathId": 1702
+        },
+        {
+          "fileId": 0,
+          "pathId": 1698
+        },
+        {
+          "fileId": 0,
+          "pathId": 1704
+        },
+        {
+          "fileId": 0,
+          "pathId": 1694
+        },
+        {
+          "fileId": 0,
+          "pathId": 1693
+        },
+        {
+          "fileId": 0,
+          "pathId": 1706
+        },
+        {
+          "fileId": 0,
+          "pathId": 1699
+        },
+        {
+          "fileId": 0,
+          "pathId": 1692
+        },
+        {
+          "fileId": 0,
+          "pathId": 1690
+        },
+        {
+          "fileId": 0,
+          "pathId": 1697
+        },
+        {
+          "fileId": 0,
+          "pathId": 1695
+        },
+        {
+          "fileId": 0,
+          "pathId": 1700
+        },
+        {
+          "fileId": 0,
+          "pathId": 1703
+        },
+        {
+          "fileId": 0,
+          "pathId": 1708
+        },
+        {
+          "fileId": 0,
+          "pathId": 1705
+        },
+        {
+          "fileId": 0,
+          "pathId": 1701
+        },
+        {
+          "fileId": 0,
+          "pathId": 1689
+        },
+        {
+          "fileId": 0,
+          "pathId": 1691
+        },
+        {
+          "fileId": 0,
+          "pathId": 1696
+        },
+        {
+          "fileId": 0,
+          "pathId": 1707
+        }
+      ]
+    },
+    "gameObjectName": "Showdown",
+    "serializedFile": "CAB-6e571167c8bb9ffcf6b5d5ad1cae114b"
+  },
+  {
+    "pathId": 5880,
+    "className": "QuestSizeAdapter",
+    "gameObject": 200,
+    "enabled": 1,
+    "fields": {
+      "screenCoef": 2.0,
+      "screenCoefMax": 2.5,
+      "screenCoefMaxScale": 0.7799999713897705
+    },
+    "gameObjectName": "Quests",
+    "serializedFile": "CAB-6e571167c8bb9ffcf6b5d5ad1cae114b"
+  },
+  {
+    "pathId": 5885,
+    "className": "BrawlBallController",
+    "gameObject": 208,
+    "enabled": 1,
+    "fields": {
+      "arrowRect": {
+        "fileId": 0,
+        "pathId": 5009
+      },
+      "arrowColor": {
+        "fileId": 0,
+        "pathId": 5968
+      },
+      "borderOffset": 35.0,
+      "canvasRect": {
+        "fileId": 0,
+        "pathId": 5243
+      },
+      "timerText": {
+        "fileId": 0,
+        "pathId": 5664
+      },
+      "countdown": {
+        "fileId": 0,
+        "pathId": 5654
+      },
+      "end": {
+        "fileId": 0,
+        "pathId": 140
+      },
+      "blueScoreText": {
+        "fileId": 0,
+        "pathId": 5669
+      },
+      "redScoreText": {
+        "fileId": 0,
+        "pathId": 5662
+      },
+      "getBallGlow": {
+        "fileId": 0,
+        "pathId": 346
+      },
+      "somebodyScoreText": {
+        "fileId": 0,
+        "pathId": 5623
+      },
+      "postfix": {
+        "fileId": 0,
+        "pathId": 5644
+      },
+      "enemyGate": {
+        "fileId": 0,
+        "pathId": 20
+      },
+      "friendGate": {
+        "fileId": 0,
+        "pathId": 349
+      }
+    },
+    "gameObjectName": "BrawlBall",
+    "serializedFile": "CAB-6e571167c8bb9ffcf6b5d5ad1cae114b"
+  },
+  {
+    "pathId": 5906,
+    "className": "GemGrabController",
+    "gameObject": 240,
+    "enabled": 1,
+    "fields": {
+      "friendFill": {
+        "fileId": 0,
+        "pathId": 5299
+      },
+      "friendGemCount": {
+        "fileId": 0,
+        "pathId": 5619
+      },
+      "friendFinishLight": {
+        "fileId": 0,
+        "pathId": 180
+      },
+      "enemyFill": {
+        "fileId": 0,
+        "pathId": 5239
+      },
+      "enemyGemCount": {
+        "fileId": 0,
+        "pathId": 5674
+      },
+      "enemyFinishLight": {
+        "fileId": 0,
+        "pathId": 226
+      },
+      "friendGems": 0,
+      "enemyGems": 0,
+      "gemSpawner": {
+        "fileId": 0,
+        "pathId": 701
+      },
+      "gemSpawnerLight": {
+        "fileId": 0,
+        "pathId": 2804
+      },
+      "gems": [
+        {
+          "fileId": 0,
+          "pathId": 551
+        },
+        {
+          "fileId": 0,
+          "pathId": 566
+        },
+        {
+          "fileId": 0,
+          "pathId": 569
+        },
+        {
+          "fileId": 0,
+          "pathId": 574
+        },
+        {
+          "fileId": 0,
+          "pathId": 546
+        },
+        {
+          "fileId": 0,
+          "pathId": 568
+        },
+        {
+          "fileId": 0,
+          "pathId": 555
+        },
+        {
+          "fileId": 0,
+          "pathId": 562
+        },
+        {
+          "fileId": 0,
+          "pathId": 547
+        },
+        {
+          "fileId": 0,
+          "pathId": 571
+        },
+        {
+          "fileId": 0,
+          "pathId": 573
+        },
+        {
+          "fileId": 0,
+          "pathId": 552
+        },
+        {
+          "fileId": 0,
+          "pathId": 550
+        },
+        {
+          "fileId": 0,
+          "pathId": 564
+        },
+        {
+          "fileId": 0,
+          "pathId": 549
+        },
+        {
+          "fileId": 0,
+          "pathId": 559
+        },
+        {
+          "fileId": 0,
+          "pathId": 558
+        },
+        {
+          "fileId": 0,
+          "pathId": 567
+        },
+        {
+          "fileId": 0,
+          "pathId": 560
+        },
+        {
+          "fileId": 0,
+          "pathId": 548
+        },
+        {
+          "fileId": 0,
+          "pathId": 554
+        },
+        {
+          "fileId": 0,
+          "pathId": 570
+        },
+        {
+          "fileId": 0,
+          "pathId": 565
+        },
+        {
+          "fileId": 0,
+          "pathId": 556
+        },
+        {
+          "fileId": 0,
+          "pathId": 572
+        },
+        {
+          "fileId": 0,
+          "pathId": 557
+        },
+        {
+          "fileId": 0,
+          "pathId": 563
+        },
+        {
+          "fileId": 0,
+          "pathId": 561
+        },
+        {
+          "fileId": 0,
+          "pathId": 553
+        }
+      ],
+      "blueTeam": {
+        "fileId": 0,
+        "pathId": 220
+      },
+      "redTeam": {
+        "fileId": 0,
+        "pathId": 43
+      },
+      "countdownStart": {
+        "fileId": 0,
+        "pathId": 199
+      },
+      "countdown": {
+        "fileId": 0,
+        "pathId": 5681
+      },
+      "end": {
+        "fileId": 0,
+        "pathId": 14
+      },
+      "gemAim": 10
+    },
+    "gameObjectName": "Gem Grab",
+    "serializedFile": "CAB-6e571167c8bb9ffcf6b5d5ad1cae114b"
+  },
+  {
+    "pathId": 5938,
+    "className": "GameplayUIController",
+    "gameObject": 285,
+    "enabled": 1,
+    "fields": {
+      "spawnScreen": {
+        "fileId": 0,
+        "pathId": 154
+      },
+      "spawnTimer": {
+        "fileId": 0,
+        "pathId": 5670
+      },
+      "killTeamPanels": [
+        {
+          "gameObject": {
+            "fileId": 0,
+            "pathId": 920
+          },
+          "killerAvatar": {
+            "fileId": 0,
+            "pathId": 6132
+          },
+          "killerAvatarRectTransform": {
+            "fileId": 0,
+            "pathId": 5431
+          },
+          "killerName": {
+            "fileId": 0,
+            "pathId": 5714
+          },
+          "deadPlayerAvatar": {
+            "fileId": 0,
+            "pathId": 6046
+          },
+          "deadPlayerAvatarRectTransform": {
+            "fileId": 0,
+            "pathId": 5555
+          },
+          "deadPlayerName": {
+            "fileId": 0,
+            "pathId": 5749
+          }
+        },
+        {
+          "gameObject": {
+            "fileId": 0,
+            "pathId": 1747
+          },
+          "killerAvatar": {
+            "fileId": 0,
+            "pathId": 6293
+          },
+          "killerAvatarRectTransform": {
+            "fileId": 0,
+            "pathId": 5604
+          },
+          "killerName": {
+            "fileId": 0,
+            "pathId": 5748
+          },
+          "deadPlayerAvatar": {
+            "fileId": 0,
+            "pathId": 6230
+          },
+          "deadPlayerAvatarRectTransform": {
+            "fileId": 0,
+            "pathId": 5386
+          },
+          "deadPlayerName": {
+            "fileId": 0,
+            "pathId": 5712
+          }
+        },
+        {
+          "gameObject": {
+            "fileId": 0,
+            "pathId": 1748
+          },
+          "killerAvatar": {
+            "fileId": 0,
+            "pathId": 6292
+          },
+          "killerAvatarRectTransform": {
+            "fileId": 0,
+            "pathId": 5603
+          },
+          "killerName": {
+            "fileId": 0,
+            "pathId": 5747
+          },
+          "deadPlayerAvatar": {
+            "fileId": 0,
+            "pathId": 6229
+          },
+          "deadPlayerAvatarRectTransform": {
+            "fileId": 0,
+            "pathId": 5385
+          },
+          "deadPlayerName": {
+            "fileId": 0,
+            "pathId": 5711
+          }
+        }
+      ],
+      "killEnemyPanels": [
+        {
+          "gameObject": {
+            "fileId": 0,
+            "pathId": 1492
+          },
+          "killerAvatar": {
+            "fileId": 0,
+            "pathId": 6271
+          },
+          "killerAvatarRectTransform": {
+            "fileId": 0,
+            "pathId": 5351
+          },
+          "killerName": {
+            "fileId": 0,
+            "pathId": 5719
+          },
+          "deadPlayerAvatar": {
+            "fileId": 0,
+            "pathId": 6239
+          },
+          "deadPlayerAvatarRectTransform": {
+            "fileId": 0,
+            "pathId": 5407
+          },
+          "deadPlayerName": {
+            "fileId": 0,
+            "pathId": 5702
+          }
+        },
+        {
+          "gameObject": {
+            "fileId": 0,
+            "pathId": 685
+          },
+          "killerAvatar": {
+            "fileId": 0,
+            "pathId": 6051
+          },
+          "killerAvatarRectTransform": {
+            "fileId": 0,
+            "pathId": 5539
+          },
+          "killerName": {
+            "fileId": 0,
+            "pathId": 5724
+          },
+          "deadPlayerAvatar": {
+            "fileId": 0,
+            "pathId": 6121
+          },
+          "deadPlayerAvatarRectTransform": {
+            "fileId": 0,
+            "pathId": 5532
+          },
+          "deadPlayerName": {
+            "fileId": 0,
+            "pathId": 5745
+          }
+        },
+        {
+          "gameObject": {
+            "fileId": 0,
+            "pathId": 684
+          },
+          "killerAvatar": {
+            "fileId": 0,
+            "pathId": 6052
+          },
+          "killerAvatarRectTransform": {
+            "fileId": 0,
+            "pathId": 5538
+          },
+          "killerName": {
+            "fileId": 0,
+            "pathId": 5723
+          },
+          "deadPlayerAvatar": {
+            "fileId": 0,
+            "pathId": 6120
+          },
+          "deadPlayerAvatarRectTransform": {
+            "fileId": 0,
+            "pathId": 5531
+          },
+          "deadPlayerName": {
+            "fileId": 0,
+            "pathId": 5746
+          }
+        }
+      ]
+    },
+    "gameObjectName": "UI",
+    "serializedFile": "CAB-6e571167c8bb9ffcf6b5d5ad1cae114b"
+  },
+  {
+    "pathId": 5943,
+    "className": "WipeoutController",
+    "gameObject": 290,
+    "enabled": 1,
+    "fields": {
+      "redProgressText": {
+        "fileId": 0,
+        "pathId": 5668
+      },
+      "redFillText": {
+        "fileId": 0,
+        "pathId": 5225
+      },
+      "blueProgressText": {
+        "fileId": 0,
+        "pathId": 5616
+      },
+      "blueFillText": {
+        "fileId": 0,
+        "pathId": 5061
+      },
+      "timerText": {
+        "fileId": 0,
+        "pathId": 5637
+      },
+      "countdown": {
+        "fileId": 0,
+        "pathId": 5689
+      },
+      "end": {
+        "fileId": 0,
+        "pathId": 90
+      }
+    },
+    "gameObjectName": "Wipeout",
+    "serializedFile": "CAB-6e571167c8bb9ffcf6b5d5ad1cae114b"
+  },
+  {
+    "pathId": 6172,
+    "className": "PlayerController",
+    "gameObject": 737,
+    "enabled": 1,
+    "fields": {
+      "visual": {
+        "fileId": 0,
+        "pathId": 2157
+      },
+      "rb": {
+        "fileId": 0,
+        "pathId": 4154
+      },
+      "attackController": {
+        "fileId": 0,
+        "pathId": 6283
+      },
+      "healEffect": {
+        "fileId": 0,
+        "pathId": 1590
+      },
+      "startHP": 0,
+      "speed": 0.0,
+      "hp": 0,
+      "death": 0,
+      "inGrass": 0,
+      "superChargeFromHit": 0.0,
+      "superChargeFromSuperHit": 0.0,
+      "shieldGameObject": {
+        "fileId": 0,
+        "pathId": 1008
+      },
+      "showdownBoostCount": 0,
+      "superReadyRing": {
+        "fileId": 0,
+        "pathId": 790
+      },
+      "superActiveRing": {
+        "fileId": 0,
+        "pathId": 1158
+      },
+      "readyDoubleDash": 0,
+      "poisonEffect": {
+        "fileId": 0,
+        "pathId": 658
+      },
+      "bountyStars": 2,
+      "hintAttack": {
+        "fileId": 0,
+        "pathId": 131
+      },
+      "hintAttackMouseReverse": {
+        "fileId": 0,
+        "pathId": 303
+      },
+      "hintDeactiveSuper": {
+        "fileId": 0,
+        "pathId": 238
+      },
+      "hintSuper": {
+        "fileId": 0,
+        "pathId": 165
+      },
+      "hintSuperMouseReverse": {
+        "fileId": 0,
+        "pathId": 37
+      },
+      "hintWASD": {
+        "fileId": 0,
+        "pathId": 111
+      },
+      "moveJoystick": {
+        "fileId": 0,
+        "pathId": 5996
+      },
+      "attackJoystick": {
+        "fileId": 0,
+        "pathId": 5994
+      },
+      "deactiveSuper": {
+        "fileId": 0,
+        "pathId": 114
+      },
+      "superFill": {
+        "fileId": 0,
+        "pathId": 5927
+      },
+      "superDesktop": {
+        "fileId": 0,
+        "pathId": 5941
+      },
+      "superJoystick": {
+        "fileId": 0,
+        "pathId": 5995
+      }
+    },
+    "gameObjectName": "Player",
+    "serializedFile": "CAB-6e571167c8bb9ffcf6b5d5ad1cae114b"
+  },
+  {
+    "pathId": 6283,
+    "className": "AttackController",
+    "gameObject": 737,
+    "enabled": 1,
+    "fields": {},
+    "gameObjectName": "Player",
+    "serializedFile": "CAB-6e571167c8bb9ffcf6b5d5ad1cae114b"
+  },
+  {
+    "pathId": 6431,
+    "className": "KnockoutController",
+    "gameObject": 249,
+    "enabled": 1,
+    "fields": {
+      "roundWin": {
+        "fileId": 0,
+        "pathId": 280
+      },
+      "roundLose": {
+        "fileId": 0,
+        "pathId": 86
+      },
+      "gameEnd": {
+        "fileId": 0,
+        "pathId": 201
+      },
+      "friends": [
+        {
+          "portrait": {
+            "fileId": 0,
+            "pathId": 6042
+          },
+          "portraitRectTransform": {
+            "fileId": 0,
+            "pathId": 5347
+          },
+          "killed": {
+            "fileId": 0,
+            "pathId": 575
+          }
+        },
+        {
+          "portrait": {
+            "fileId": 0,
+            "pathId": 6304
+          },
+          "portraitRectTransform": {
+            "fileId": 0,
+            "pathId": 5595
+          },
+          "killed": {
+            "fileId": 0,
+            "pathId": 1712
+          }
+        },
+        {
+          "portrait": {
+            "fileId": 0,
+            "pathId": 6306
+          },
+          "portraitRectTransform": {
+            "fileId": 0,
+            "pathId": 5596
+          },
+          "killed": {
+            "fileId": 0,
+            "pathId": 1716
+          }
+        }
+      ],
+      "enemies": [
+        {
+          "portrait": {
+            "fileId": 0,
+            "pathId": 6307
+          },
+          "portraitRectTransform": {
+            "fileId": 0,
+            "pathId": 5597
+          },
+          "killed": {
+            "fileId": 0,
+            "pathId": 1715
+          }
+        },
+        {
+          "portrait": {
+            "fileId": 0,
+            "pathId": 6303
+          },
+          "portraitRectTransform": {
+            "fileId": 0,
+            "pathId": 5594
+          },
+          "killed": {
+            "fileId": 0,
+            "pathId": 1713
+          }
+        },
+        {
+          "portrait": {
+            "fileId": 0,
+            "pathId": 6305
+          },
+          "portraitRectTransform": {
+            "fileId": 0,
+            "pathId": 5598
+          },
+          "killed": {
+            "fileId": 0,
+            "pathId": 1714
+          }
+        }
+      ],
+      "rounds": [
+        {
+          "current": {
+            "fileId": 0,
+            "pathId": 331
+          },
+          "nonCurrent": {
+            "fileId": 0,
+            "pathId": 124
+          },
+          "win": {
+            "fileId": 0,
+            "pathId": 270
+          },
+          "lose": {
+            "fileId": 0,
+            "pathId": 7
+          }
+        },
+        {
+          "current": {
+            "fileId": 0,
+            "pathId": 100
+          },
+          "nonCurrent": {
+            "fileId": 0,
+            "pathId": 272
+          },
+          "win": {
+            "fileId": 0,
+            "pathId": 169
+          },
+          "lose": {
+            "fileId": 0,
+            "pathId": 230
+          }
+        },
+        {
+          "current": {
+            "fileId": 0,
+            "pathId": 1
+          },
+          "nonCurrent": {
+            "fileId": 0,
+            "pathId": 69
+          },
+          "win": {
+            "fileId": 0,
+            "pathId": 218
+          },
+          "lose": {
+            "fileId": 0,
+            "pathId": 101
+          }
+        }
+      ]
+    },
+    "gameObjectName": "Knockout",
+    "serializedFile": "CAB-6e571167c8bb9ffcf6b5d5ad1cae114b"
+  },
+  {
+    "pathId": 6435,
+    "className": "MapBuilder",
+    "gameObject": 336,
+    "enabled": 1,
+    "fields": {
+      "config": {
+        "fileId": 3,
+        "pathId": 5592654254955501779
+      },
+      "navMeshSurface": {
+        "fileId": 0,
+        "pathId": 5612
+      },
+      "navMeshSurfaceBig": {
+        "fileId": 0,
+        "pathId": 5611
+      },
+      "walls": {
+        "fileId": 0,
+        "pathId": 145
+      },
+      "wallsBig": {
+        "fileId": 0,
+        "pathId": 30
+      },
+      "wallsBrawlBall": {
+        "fileId": 0,
+        "pathId": 32
+      },
+      "meshCombiner": {
+        "fileId": 0,
+        "pathId": 5975
+      },
+      "playerController": {
+        "fileId": 0,
+        "pathId": 6172
+      },
+      "playerSpawnPositions": [],
+      "enemySpawnPositions": [],
+      "centerPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "weightField": 0,
+      "lengthField": 0,
+      "locationCanyon": {
+        "fileId": 0,
+        "pathId": 1649
+      },
+      "locationMine": {
+        "fileId": 0,
+        "pathId": 801
+      },
+      "mineGemSpawn": {
+        "fileId": 0,
+        "pathId": 701
+      },
+      "locationCanyonShowdown": {
+        "fileId": 0,
+        "pathId": 18
+      },
+      "locationFootball": {
+        "fileId": 0,
+        "pathId": 96
+      },
+      "ballPrefab": {
+        "fileId": 2,
+        "pathId": 107
+      },
+      "blueStarBounty": {
+        "fileId": 0,
+        "pathId": 298
+      },
+      "playerSpawnPositionsAfterDie": [],
+      "enemySpawnPositionsAfterDie": [],
+      "mapCenter": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    "gameObjectName": "MapBuilder",
+    "serializedFile": "CAB-6e571167c8bb9ffcf6b5d5ad1cae114b"
+  },
+  {
+    "pathId": 6436,
+    "className": "GameplayManager",
+    "gameObject": 132,
+    "enabled": 1,
+    "fields": {
+      "startCanvases": [
+        {
+          "mode": 0,
+          "canvas": {
+            "fileId": 0,
+            "pathId": 310
+          }
+        },
+        {
+          "mode": 1,
+          "canvas": {
+            "fileId": 0,
+            "pathId": 70
+          }
+        },
+        {
+          "mode": 2,
+          "canvas": {
+            "fileId": 0,
+            "pathId": 40
+          }
+        },
+        {
+          "mode": 3,
+          "canvas": {
+            "fileId": 0,
+            "pathId": 214
+          }
+        },
+        {
+          "mode": 4,
+          "canvas": {
+            "fileId": 0,
+            "pathId": 250
+          }
+        },
+        {
+          "mode": 5,
+          "canvas": {
+            "fileId": 0,
+            "pathId": 246
+          }
+        },
+        {
+          "mode": 6,
+          "canvas": {
+            "fileId": 0,
+            "pathId": 49
+          }
+        },
+        {
+          "mode": 7,
+          "canvas": {
+            "fileId": 0,
+            "pathId": 47
+          }
+        }
+      ],
+      "brawlLogoCanvas": {
+        "fileId": 0,
+        "pathId": 172
+      },
+      "ruLogo": {
+        "fileId": 0,
+        "pathId": 105
+      },
+      "enLogo": {
+        "fileId": 0,
+        "pathId": 161
+      },
+      "inputCanvas": {
+        "fileId": 0,
+        "pathId": 316
+      },
+      "gameplayCanvas": {
+        "fileId": 0,
+        "pathId": 225
+      },
+      "endCanvas": {
+        "fileId": 0,
+        "pathId": 153
+      },
+      "fadeCanvas": {
+        "fileId": 0,
+        "pathId": 314
+      },
+      "camStart": {
+        "fileId": 0,
+        "pathId": 5909
+      },
+      "camStartBigMap": {
+        "fileId": 0,
+        "pathId": 5768
+      },
+      "camGameplay": {
+        "fileId": 0,
+        "pathId": 5982
+      },
+      "camGameplayFollow": {
+        "fileId": 0,
+        "pathId": 5983
+      },
+      "camEnd": {
+        "fileId": 0,
+        "pathId": 5848
+      },
+      "loseTitle": {
+        "fileId": 0,
+        "pathId": 5679
+      },
+      "winTitle": {
+        "fileId": 0,
+        "pathId": 5626
+      },
+      "startRound": 0,
+      "endGame": 0,
+      "winShine": {
+        "fileId": 0,
+        "pathId": 103
+      },
+      "winState": {
+        "fileId": 0,
+        "pathId": 335
+      },
+      "loseState": {
+        "fileId": 0,
+        "pathId": 252
+      },
+      "cupsText": {
+        "fileId": 0,
+        "pathId": 5655
+      },
+      "xpPanel": {
+        "fileId": 0,
+        "pathId": 88
+      },
+      "xpText": {
+        "fileId": 0,
+        "pathId": 5645
+      },
+      "playAgainButton": {
+        "fileId": 0,
+        "pathId": 4
+      },
+      "exitButton": {
+        "fileId": 0,
+        "pathId": 338
+      },
+      "questHolder": {
+        "fileId": 0,
+        "pathId": 200
+      },
+      "questPanels": [
+        {
+          "fileId": 0,
+          "pathId": 6432
+        },
+        {
+          "fileId": 0,
+          "pathId": 6433
+        },
+        {
+          "fileId": 0,
+          "pathId": 6434
+        }
+      ],
+      "previousButton": {
+        "fileId": 0,
+        "pathId": 58
+      },
+      "nextButton": {
+        "fileId": 0,
+        "pathId": 12
+      },
+      "progressText": {
+        "fileId": 0,
+        "pathId": 5693
+      },
+      "questsProgressedText": {
+        "fileId": 0,
+        "pathId": 5660
+      },
+      "questsCompletedText": {
+        "fileId": 0,
+        "pathId": 5642
+      },
+      "knockout": {
+        "fileId": 0,
+        "pathId": 6431
+      },
+      "gemGrab": {
+        "fileId": 0,
+        "pathId": 5906
+      },
+      "wipeout": {
+        "fileId": 0,
+        "pathId": 5943
+      },
+      "showdown": {
+        "fileId": 0,
+        "pathId": 5868
+      },
+      "heist": {
+        "fileId": 0,
+        "pathId": 5823
+      },
+      "hotZone": {
+        "fileId": 0,
+        "pathId": 5852
+      },
+      "brawlBall": {
+        "fileId": 0,
+        "pathId": 5885
+      },
+      "bountyController": {
+        "fileId": 0,
+        "pathId": 5774
+      },
+      "winStreak": {
+        "fileId": 0,
+        "pathId": 28
+      },
+      "winStreakText": {
+        "fileId": 0,
+        "pathId": 5680
+      },
+      "cupsWinStreakText": {
+        "fileId": 0,
+        "pathId": 5641
+      },
+      "horGamePopUp": {
+        "fileId": 0,
+        "pathId": 924
+      },
+      "addressableGameplaySceneLoader": {
+        "fileId": 0,
+        "pathId": 5886
+      },
+      "addressableMenuSceneLoader": {
+        "fileId": 0,
+        "pathId": 5863
+      }
+    },
+    "gameObjectName": "ScriptHolder",
+    "serializedFile": "CAB-6e571167c8bb9ffcf6b5d5ad1cae114b"
+  }
+]

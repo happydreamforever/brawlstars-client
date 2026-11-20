@@ -1,0 +1,1 @@
+using UnityEngine; public partial class ScreenSpacePlacement:MonoBehaviour { public Camera m_Cam; public Transform m_FlareObject; private void OnGUI(){if(!m_Cam)m_Cam=Camera.main;if(!m_Cam||!m_FlareObject)return;Vector3 s=m_Cam.WorldToScreenPoint(m_FlareObject.position);if(s.z<=0)return;GUI.depth=1000;} }

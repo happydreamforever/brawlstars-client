@@ -1,0 +1,1446 @@
+{
+  "music": [
+    {
+      "music": 0,
+      "clip": {
+        "pathId": 7803634681477393764,
+        "clipName": "windstock_menu_music_0102"
+      }
+    },
+    {
+      "music": 1,
+      "clip": {
+        "pathId": -7090304487234981265,
+        "clipName": "brawl_battle"
+      }
+    }
+  ],
+  "sounds": [
+    {
+      "sound": 0,
+      "clip": {
+        "pathId": 4052150641286806929,
+        "clipName": "button_click"
+      },
+      "volume": 0.699999988079071
+    },
+    {
+      "sound": 1,
+      "clip": {
+        "pathId": -7149062362573955533,
+        "clipName": "open"
+      },
+      "volume": 1.0
+    },
+    {
+      "sound": 2,
+      "clip": {
+        "pathId": 3701188402011686071,
+        "clipName": "get_character"
+      },
+      "volume": 2.0
+    },
+    {
+      "sound": 3,
+      "clip": {
+        "pathId": 7792544567025975856,
+        "clipName": "box_drop"
+      },
+      "volume": 2.0
+    },
+    {
+      "sound": 4,
+      "clip": {
+        "pathId": -51948879674013198,
+        "clipName": "get_coin"
+      },
+      "volume": 1.0
+    },
+    {
+      "sound": 5,
+      "clip": {
+        "pathId": -6129621429924036260,
+        "clipName": "get_gems"
+      },
+      "volume": 1.0
+    },
+    {
+      "sound": 6,
+      "clip": {
+        "pathId": 840451663198187209,
+        "clipName": "Get_powerpoints"
+      },
+      "volume": 1.0
+    },
+    {
+      "sound": 7,
+      "clip": {
+        "pathId": 840451663198187209,
+        "clipName": "Get_powerpoints"
+      },
+      "volume": 1.0
+    },
+    {
+      "sound": 8,
+      "clip": {
+        "pathId": 3601697071698530084,
+        "clipName": "get_star_points_01"
+      },
+      "volume": 1.0
+    },
+    {
+      "sound": 9,
+      "clip": {
+        "pathId": -5268297963584405031,
+        "clipName": "sfx_tap_meta_star_explode_01"
+      },
+      "volume": 1.0
+    },
+    {
+      "sound": 10,
+      "clip": {
+        "pathId": -5201251156980763793,
+        "clipName": "sfx_tap_meta_star_no_upgrade_01"
+      },
+      "volume": 1.0
+    },
+    {
+      "sound": 11,
+      "clip": {
+        "pathId": 772362633581082762,
+        "clipName": "sfx_tap_meta_star_upgrade_01"
+      },
+      "volume": 1.0
+    },
+    {
+      "sound": 12,
+      "clip": {
+        "pathId": -5713361360110379938,
+        "clipName": "brawl_intro_01"
+      },
+      "volume": 0.699999988079071
+    },
+    {
+      "sound": 13,
+      "clip": {
+        "pathId": -2695961237611455763,
+        "clipName": "brawl_go_01"
+      },
+      "volume": 0.6890000104904175
+    },
+    {
+      "sound": 14,
+      "clip": {
+        "pathId": 3482455885169364630,
+        "clipName": "brawl_button_01"
+      },
+      "volume": 1.0
+    },
+    {
+      "sound": 15,
+      "clip": {
+        "pathId": -7826370594315318602,
+        "clipName": "post_match_win_cheer_01"
+      },
+      "volume": 0.5
+    },
+    {
+      "sound": 16,
+      "clip": {
+        "pathId": 4814078082793258846,
+        "clipName": "post_match_lose_cheer_01"
+      },
+      "volume": 0.5
+    },
+    {
+      "sound": 17,
+      "clip": {
+        "pathId": -8121881969735333901,
+        "clipName": "rose_rocket_explo_01"
+      },
+      "volume": 0.14499999582767487
+    },
+    {
+      "sound": 18,
+      "clip": {
+        "pathId": 7050085183566233160,
+        "clipName": "pickup_spawn_03"
+      },
+      "volume": 0.14499999582767487
+    },
+    {
+      "sound": 19,
+      "clip": {
+        "pathId": 2351054370396269030,
+        "clipName": "countdown_01"
+      },
+      "volume": 0.17900000512599945
+    },
+    {
+      "sound": 20,
+      "clip": {
+        "pathId": 5221606842971540792,
+        "clipName": "announcer_vo_goal_01"
+      },
+      "volume": 0.30000001192092896
+    },
+    {
+      "sound": 21,
+      "clip": {
+        "pathId": -1063338499841730719,
+        "clipName": "cd_tap_ultra_01"
+      },
+      "volume": 0.29100000858306885
+    },
+    {
+      "sound": 22,
+      "clip": {
+        "pathId": 978721181212516287,
+        "clipName": "cd_rare_01"
+      },
+      "volume": 0.5
+    },
+    {
+      "sound": 23,
+      "clip": {
+        "pathId": 7109176924627615899,
+        "clipName": "cd_super_rare_01"
+      },
+      "volume": 0.5
+    },
+    {
+      "sound": 24,
+      "clip": {
+        "pathId": 1868285724855579277,
+        "clipName": "cd_epic_01"
+      },
+      "volume": 0.5
+    },
+    {
+      "sound": 25,
+      "clip": {
+        "pathId": 4174980424686213103,
+        "clipName": "cd_mythic_01"
+      },
+      "volume": 0.5
+    },
+    {
+      "sound": 26,
+      "clip": {
+        "pathId": -457729917572641174,
+        "clipName": "cd_legendary_01"
+      },
+      "volume": 0.5
+    },
+    {
+      "sound": 27,
+      "clip": {
+        "pathId": 3538966524719667803,
+        "clipName": "cd_ultra_01"
+      },
+      "volume": 0.5
+    },
+    {
+      "sound": 28,
+      "clip": {
+        "pathId": -8147747363774639440,
+        "clipName": "cd_rare_vo_01"
+      },
+      "volume": 0.699999988079071
+    },
+    {
+      "sound": 29,
+      "clip": {
+        "pathId": -7901211871614914489,
+        "clipName": "cd_super_rare_vo_01"
+      },
+      "volume": 0.699999988079071
+    },
+    {
+      "sound": 30,
+      "clip": {
+        "pathId": 931130968272894392,
+        "clipName": "cd_epic_vo_01"
+      },
+      "volume": 0.699999988079071
+    },
+    {
+      "sound": 31,
+      "clip": {
+        "pathId": -3920673370938917174,
+        "clipName": "cd_mythic_vo_01"
+      },
+      "volume": 0.699999988079071
+    },
+    {
+      "sound": 32,
+      "clip": {
+        "pathId": -612047909716207420,
+        "clipName": "cd_legendary_vo_01"
+      },
+      "volume": 0.699999988079071
+    },
+    {
+      "sound": 33,
+      "clip": {
+        "pathId": 799445134177714304,
+        "clipName": "cd_ultra_vo_01"
+      },
+      "volume": 0.699999988079071
+    },
+    {
+      "sound": 34,
+      "clip": {
+        "pathId": -4568186369419649441,
+        "clipName": "cd_2_vo_01"
+      },
+      "volume": 0.699999988079071
+    },
+    {
+      "sound": 35,
+      "clip": {
+        "pathId": -178849188590579859,
+        "clipName": "cd_4_vo_01"
+      },
+      "volume": 0.699999988079071
+    },
+    {
+      "sound": 36,
+      "clip": {
+        "pathId": 1516887147454551085,
+        "clipName": "cd_8_vo_01"
+      },
+      "volume": 0.699999988079071
+    },
+    {
+      "sound": 37,
+      "clip": {
+        "pathId": -8674341265741740617,
+        "clipName": "vault_key_get_01"
+      },
+      "volume": 1.0
+    },
+    {
+      "sound": 38,
+      "clip": {
+        "pathId": 8825696647347968221,
+        "clipName": "maisie_ulti_01"
+      },
+      "volume": 0.4790000021457672
+    },
+    {
+      "sound": 39,
+      "clip": {
+        "pathId": -8779353110377389793,
+        "clipName": "jackie_ulti_vo_01"
+      },
+      "volume": 0.32600000500679016
+    }
+  ],
+  "brawlerSounds": [
+    {
+      "brawler": 0,
+      "clipShot": {
+        "pathId": 4432497691291106120,
+        "clipName": "shotgun_fire_01"
+      },
+      "volumeShot": 0.3019999861717224,
+      "clipReload": {
+        "pathId": -8732584445278576077,
+        "clipName": "tap_guns_02"
+      },
+      "volumeReload": 0.30000001192092896,
+      "clipHit": {
+        "pathId": 5998577427299475090,
+        "clipName": "bounce_fire_01"
+      },
+      "volumeHit": 0.10000000149011612,
+      "clipDie": {
+        "pathId": 8177170851736382653,
+        "clipName": "shelly_die_03"
+      },
+      "volumeDie": 0.20000000298023224
+    },
+    {
+      "brawler": 1,
+      "clipShot": {
+        "pathId": -2566197721180939999,
+        "clipName": "nita_atk_01"
+      },
+      "volumeShot": 0.21299999952316284,
+      "clipReload": {
+        "pathId": -8732584445278576077,
+        "clipName": "tap_guns_02"
+      },
+      "volumeReload": 0.0,
+      "clipHit": {
+        "pathId": 5998577427299475090,
+        "clipName": "bounce_fire_01"
+      },
+      "volumeHit": 0.10000000149011612,
+      "clipDie": {
+        "pathId": -5233176451625363890,
+        "clipName": "nita_die_02"
+      },
+      "volumeDie": 0.10000000149011612
+    },
+    {
+      "brawler": 2,
+      "clipShot": {
+        "pathId": 4629184009317554814,
+        "clipName": "pistol_fire_01"
+      },
+      "volumeShot": 0.289000004529953,
+      "clipReload": {
+        "pathId": -3171081240249961143,
+        "clipName": "bandit_reload_01"
+      },
+      "volumeReload": 0.30000001192092896,
+      "clipHit": {
+        "pathId": 5998577427299475090,
+        "clipName": "bounce_fire_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -7771877325961726185,
+        "clipName": "hotshot_die_04"
+      },
+      "volumeDie": 0.10000000149011612
+    },
+    {
+      "brawler": 3,
+      "clipShot": {
+        "pathId": 4432497691291106120,
+        "clipName": "shotgun_fire_01"
+      },
+      "volumeShot": 0.5,
+      "clipReload": {
+        "pathId": -8732584445278576077,
+        "clipName": "tap_guns_02"
+      },
+      "volumeReload": 0.30000001192092896,
+      "clipHit": {
+        "pathId": 5998577427299475090,
+        "clipName": "bounce_fire_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -5711537440333160828,
+        "clipName": "bull_die_vo_03"
+      },
+      "volumeDie": 0.20000000298023224
+    },
+    {
+      "brawler": 4,
+      "clipShot": {
+        "pathId": -8244724091813864185,
+        "clipName": "brock_dryfire_01"
+      },
+      "volumeShot": 0.5,
+      "clipReload": {
+        "pathId": -6967300227190359872,
+        "clipName": "brock_reload_01"
+      },
+      "volumeReload": 0.30000001192092896,
+      "clipHit": {
+        "pathId": 5998577427299475090,
+        "clipName": "bounce_fire_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 5879415355313173206,
+        "clipName": "brock_death_04"
+      },
+      "volumeDie": 0.20000000298023224
+    },
+    {
+      "brawler": 5,
+      "clipShot": {
+        "pathId": -1385041817456593524,
+        "clipName": "jess_shoot_01"
+      },
+      "volumeShot": 0.5,
+      "clipReload": {
+        "pathId": 1152777869860925172,
+        "clipName": "jess_reload_02"
+      },
+      "volumeReload": 0.20000000298023224,
+      "clipHit": {
+        "pathId": 5998577427299475090,
+        "clipName": "bounce_fire_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -971043744338475680,
+        "clipName": "jess_die_02"
+      },
+      "volumeDie": 0.20000000298023224
+    },
+    {
+      "brawler": 6,
+      "clipShot": {
+        "pathId": 4432497691291106120,
+        "clipName": "shotgun_fire_01"
+      },
+      "volumeShot": 0.0,
+      "clipReload": {
+        "pathId": -2973747690429162801,
+        "clipName": "tnt_reload_03"
+      },
+      "volumeReload": 0.20000000298023224,
+      "clipHit": {
+        "pathId": 5998577427299475090,
+        "clipName": "bounce_fire_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -4351563043123123448,
+        "clipName": "tnt_guy_die_02"
+      },
+      "volumeDie": 0.20000000298023224
+    },
+    {
+      "brawler": 7,
+      "clipShot": {
+        "pathId": -1093707848720688109,
+        "clipName": "bow_fire_01"
+      },
+      "volumeShot": 0.5,
+      "clipReload": {
+        "pathId": -6922912129305868089,
+        "clipName": "bow_reload_01"
+      },
+      "volumeReload": 0.30000001192092896,
+      "clipHit": {
+        "pathId": 5998577427299475090,
+        "clipName": "bounce_fire_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -5919363088153470390,
+        "clipName": "bo_die_05"
+      },
+      "volumeDie": 0.15000000596046448
+    },
+    {
+      "brawler": 8,
+      "clipShot": {
+        "pathId": -2243533465905470241,
+        "clipName": "el_primo_atk_04"
+      },
+      "volumeShot": 0.5,
+      "clipReload": {
+        "pathId": -8732584445278576077,
+        "clipName": "tap_guns_02"
+      },
+      "volumeReload": 0.0,
+      "clipHit": {
+        "pathId": 5998577427299475090,
+        "clipName": "bounce_fire_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 8354945729779429140,
+        "clipName": "el_primo_death_04"
+      },
+      "volumeDie": 0.20000000298023224
+    },
+    {
+      "brawler": 9,
+      "clipShot": {
+        "pathId": -5845941738147474025,
+        "clipName": "barley_throw_02"
+      },
+      "volumeShot": 0.11100000143051147,
+      "clipReload": {
+        "pathId": -7383110821188697229,
+        "clipName": "barley_hurt_02"
+      },
+      "volumeReload": 0.0,
+      "clipHit": {
+        "pathId": -7383110821188697229,
+        "clipName": "barley_hurt_02"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 7557287954712340968,
+        "clipName": "barley_die_02"
+      },
+      "volumeDie": 0.20000000298023224
+    },
+    {
+      "brawler": 10,
+      "clipShot": {
+        "pathId": 8677948060786099730,
+        "clipName": "poco_new_atk_01"
+      },
+      "volumeShot": 0.20000000298023224,
+      "clipReload": {
+        "pathId": 6389128942331733164,
+        "clipName": "poco_new_reload_02"
+      },
+      "volumeReload": 0.30000001192092896,
+      "clipHit": {
+        "pathId": 5998577427299475090,
+        "clipName": "bounce_fire_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 8210748514306517932,
+        "clipName": "poco_hurt_01"
+      },
+      "volumeDie": 0.20000000298023224
+    },
+    {
+      "brawler": 11,
+      "clipShot": {
+        "pathId": 1619156999131788974,
+        "clipName": "rosa_punch_01_rename"
+      },
+      "volumeShot": 0.0689999982714653,
+      "clipReload": {
+        "pathId": 7064248356279790105,
+        "clipName": "rosa_reload_01_rename"
+      },
+      "volumeReload": 0.30000001192092896,
+      "clipHit": {
+        "pathId": 5998577427299475090,
+        "clipName": "bounce_fire_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 9034912728982145421,
+        "clipName": "rosa_death_02"
+      },
+      "volumeDie": 0.20000000298023224
+    },
+    {
+      "brawler": 12,
+      "clipShot": {
+        "pathId": 4460839066869385255,
+        "clipName": "rick_bullet_01"
+      },
+      "volumeShot": 0.5,
+      "clipReload": {
+        "pathId": -8732584445278576077,
+        "clipName": "tap_guns_02"
+      },
+      "volumeReload": 0.30000001192092896,
+      "clipHit": {
+        "pathId": 5998577427299475090,
+        "clipName": "bounce_fire_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -9142176905815097809,
+        "clipName": "rick_die_03"
+      },
+      "volumeDie": 0.20000000298023224
+    },
+    {
+      "brawler": 13,
+      "clipShot": {
+        "pathId": 4432497691291106120,
+        "clipName": "shotgun_fire_01"
+      },
+      "volumeShot": 0.2680000066757202,
+      "clipReload": {
+        "pathId": -8732584445278576077,
+        "clipName": "tap_guns_02"
+      },
+      "volumeReload": 0.30000001192092896,
+      "clipHit": {
+        "pathId": 5998577427299475090,
+        "clipName": "bounce_fire_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -6302769636869713125,
+        "clipName": "darryl_die_vo_02"
+      },
+      "volumeDie": 0.20000000298023224
+    },
+    {
+      "brawler": 14,
+      "clipShot": {
+        "pathId": 4629184009317554814,
+        "clipName": "pistol_fire_01"
+      },
+      "volumeShot": 0.5,
+      "clipReload": {
+        "pathId": 1129127371175498475,
+        "clipName": "sniper_reload_01"
+      },
+      "volumeReload": 0.20000000298023224,
+      "clipHit": {
+        "pathId": 5998577427299475090,
+        "clipName": "bounce_fire_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -2931774541581024652,
+        "clipName": "piper_hurt_02"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 15,
+      "clipShot": {
+        "pathId": 7290461270557148071,
+        "clipName": "leon_reload_01"
+      },
+      "volumeShot": 0.20000000298023224,
+      "clipReload": {
+        "pathId": 7290461270557148071,
+        "clipName": "leon_reload_01"
+      },
+      "volumeReload": 0.0,
+      "clipHit": {
+        "pathId": -7268933847570017791,
+        "clipName": "leon_hurt_vo_02"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -7268933847570017791,
+        "clipName": "leon_hurt_vo_02"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 17,
+      "clipShot": {
+        "pathId": -1922224944267745691,
+        "clipName": "8bit_atk_02"
+      },
+      "volumeShot": 0.20000000298023224,
+      "clipReload": {
+        "pathId": -2293918587257593908,
+        "clipName": "8bit_reload_01"
+      },
+      "volumeReload": 0.12999999523162842,
+      "clipHit": {
+        "pathId": -1922224944267745691,
+        "clipName": "8bit_atk_02"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -4882633077454626139,
+        "clipName": "8bit_hurt_vo_01"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 16,
+      "clipShot": {
+        "pathId": 2999981127823303201,
+        "clipName": "spike_atk_01"
+      },
+      "volumeShot": 0.20000000298023224,
+      "clipReload": {
+        "pathId": -3575394464884559230,
+        "clipName": "spike_reload_03"
+      },
+      "volumeReload": 0.15000000596046448,
+      "clipHit": {
+        "pathId": -1922224944267745691,
+        "clipName": "8bit_atk_02"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 1619156999131788974,
+        "clipName": "rosa_punch_01_rename"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 18,
+      "clipShot": {
+        "pathId": 6442435791739139669,
+        "clipName": "edgar_punch_impact_01"
+      },
+      "volumeShot": 0.20000000298023224,
+      "clipReload": {
+        "pathId": 5830270374029665347,
+        "clipName": "edgar_reload_01"
+      },
+      "volumeReload": 0.15000000596046448,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.09799999743700027,
+      "clipDie": {
+        "pathId": 5383191842950381838,
+        "clipName": "edgar_die_vo_01"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 19,
+      "clipShot": {
+        "pathId": -1752696681806663172,
+        "clipName": "crow_throw_01"
+      },
+      "volumeShot": 0.20000000298023224,
+      "clipReload": {
+        "pathId": 9000645022576503087,
+        "clipName": "crow_reload_01"
+      },
+      "volumeReload": 0.15000000596046448,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -4821301744159690790,
+        "clipName": "crow_get_hit_01"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 20,
+      "clipShot": {
+        "pathId": 7470867852925162333,
+        "clipName": "mortis_atk_01"
+      },
+      "volumeShot": 0.2460000067949295,
+      "clipReload": {
+        "pathId": 8775936139428976496,
+        "clipName": "mortis_reload_02"
+      },
+      "volumeReload": 0.15000000596046448,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 5529242479027163815,
+        "clipName": "mortis_hurt_02"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 21,
+      "clipShot": {
+        "pathId": -7465465433126825933,
+        "clipName": "kit_atk_01"
+      },
+      "volumeShot": 0.20000000298023224,
+      "clipReload": {
+        "pathId": -7465465433126825933,
+        "clipName": "kit_atk_01"
+      },
+      "volumeReload": 0.0,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 4468729741345618101,
+        "clipName": "kit_atk_vo_01"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 22,
+      "clipShot": {
+        "pathId": 2837156680434972970,
+        "clipName": "surge_atk_01"
+      },
+      "volumeShot": 0.20000000298023224,
+      "clipReload": {
+        "pathId": -2323011839850552052,
+        "clipName": "surge_reload_01"
+      },
+      "volumeReload": 0.15000000596046448,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 6712291244839141750,
+        "clipName": "surge_die_vo_01"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 23,
+      "clipShot": {
+        "pathId": 4220389125566402776,
+        "clipName": "kenji_atk_sfx_01"
+      },
+      "volumeShot": 0.20000000298023224,
+      "clipReload": {
+        "pathId": 9000645022576503087,
+        "clipName": "crow_reload_01"
+      },
+      "volumeReload": 0.0,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 3793917316438222622,
+        "clipName": "kenji_dies_vo_02"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 24,
+      "clipShot": {
+        "pathId": -9075173739059981434,
+        "clipName": "buzz_atk_01"
+      },
+      "volumeShot": 0.20000000298023224,
+      "clipReload": {
+        "pathId": 9000645022576503087,
+        "clipName": "crow_reload_01"
+      },
+      "volumeReload": 0.0,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -4222454749260842666,
+        "clipName": "buzz_die_vo_03"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 25,
+      "clipShot": {
+        "pathId": -3610952911912449897,
+        "clipName": "ruff_atk_01"
+      },
+      "volumeShot": 0.10199999809265137,
+      "clipReload": {
+        "pathId": -1393972511000073196,
+        "clipName": "ruff_reload_01"
+      },
+      "volumeReload": 0.15000000596046448,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 2780823573140565242,
+        "clipName": "ruff_hurt_vo_02"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 26,
+      "clipShot": {
+        "pathId": -1366698158671023180,
+        "clipName": "berry_atk_sfx_01"
+      },
+      "volumeShot": 0.20000000298023224,
+      "clipReload": {
+        "pathId": 9000645022576503087,
+        "clipName": "crow_reload_01"
+      },
+      "volumeReload": 0.0,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 5014687157905104196,
+        "clipName": "berry_die_vo_03"
+      },
+      "volumeDie": 0.2150000035762787
+    },
+    {
+      "brawler": 27,
+      "clipShot": {
+        "pathId": 4629184009317554814,
+        "clipName": "pistol_fire_01"
+      },
+      "volumeShot": 0.3959999978542328,
+      "clipReload": {
+        "pathId": 9000645022576503087,
+        "clipName": "crow_reload_01"
+      },
+      "volumeReload": 0.0,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 4975579742160923006,
+        "clipName": "penny_die_vo_02"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 28,
+      "clipShot": {
+        "pathId": -6334879990221737996,
+        "clipName": "grom_atk_sfx_02"
+      },
+      "volumeShot": 0.20000000298023224,
+      "clipReload": {
+        "pathId": 2923681994467246290,
+        "clipName": "grom_reload_01"
+      },
+      "volumeReload": 0.15000000596046448,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 2679875510237770489,
+        "clipName": "grom_die_vo_02"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 29,
+      "clipShot": {
+        "pathId": 4629184009317554814,
+        "clipName": "pistol_fire_01"
+      },
+      "volumeShot": 0.08699999749660492,
+      "clipReload": {
+        "pathId": 9000645022576503087,
+        "clipName": "crow_reload_01"
+      },
+      "volumeReload": 0.0,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 4656632782868817499,
+        "clipName": "pam_die_vo_02"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 30,
+      "clipShot": {
+        "pathId": 2039050403163546137,
+        "clipName": "gene_hit_01"
+      },
+      "volumeShot": 0.2709999978542328,
+      "clipReload": {
+        "pathId": 9000645022576503087,
+        "clipName": "crow_reload_01"
+      },
+      "volumeReload": 0.0,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 2033713717735413511,
+        "clipName": "gene_vo_01"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 31,
+      "clipShot": {
+        "pathId": -4808575815918118720,
+        "clipName": "gray_dryfire_01"
+      },
+      "volumeShot": 0.1420000046491623,
+      "clipReload": {
+        "pathId": 2118998012954244613,
+        "clipName": "gray_reload_01"
+      },
+      "volumeReload": 0.37400001287460327,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 4656632782868817499,
+        "clipName": "pam_die_vo_02"
+      },
+      "volumeDie": 0.0
+    },
+    {
+      "brawler": 32,
+      "clipShot": {
+        "pathId": 2009170610964488064,
+        "clipName": "mandy_atk_01"
+      },
+      "volumeShot": 0.23899999260902405,
+      "clipReload": {
+        "pathId": 9000645022576503087,
+        "clipName": "crow_reload_01"
+      },
+      "volumeReload": 0.0,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -1021746126219715279,
+        "clipName": "mandy_die_vo_07"
+      },
+      "volumeDie": 0.30300000309944153
+    },
+    {
+      "brawler": 33,
+      "clipShot": {
+        "pathId": 8768740483521968866,
+        "clipName": "gale_atk_01"
+      },
+      "volumeShot": 0.21299999952316284,
+      "clipReload": {
+        "pathId": 712246833894621504,
+        "clipName": "gale_reload_01"
+      },
+      "volumeReload": 0.3100000023841858,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -9119343365444455516,
+        "clipName": "gale_die_vo_02"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 34,
+      "clipShot": {
+        "pathId": 3005494415561830605,
+        "clipName": "diva_atk_01"
+      },
+      "volumeShot": 0.21299999952316284,
+      "clipReload": {
+        "pathId": 2849601573314581363,
+        "clipName": "diva_reload_01"
+      },
+      "volumeReload": 0.3100000023841858,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -8085153110185017536,
+        "clipName": "diva_die_vo_06"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 35,
+      "clipShot": {
+        "pathId": 388569389530003967,
+        "clipName": "colette_atk_01"
+      },
+      "volumeShot": 0.32600000500679016,
+      "clipReload": {
+        "pathId": -3527677307087234329,
+        "clipName": "colette_reload_01"
+      },
+      "volumeReload": 0.05900000035762787,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -6074935154381651619,
+        "clipName": "colette_die_vo_01"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 36,
+      "clipShot": {
+        "pathId": 1844573410635970408,
+        "clipName": "griff_atk_01"
+      },
+      "volumeShot": 0.04100000113248825,
+      "clipReload": {
+        "pathId": 9163202803563073755,
+        "clipName": "griff_reload_01"
+      },
+      "volumeReload": 0.08100000023841858,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -8579326661919136278,
+        "clipName": "griff_die_vo_01"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 37,
+      "clipShot": {
+        "pathId": 3842960739133505468,
+        "clipName": "willow_atk_01"
+      },
+      "volumeShot": 0.3190000057220459,
+      "clipReload": {
+        "pathId": 8028980055306796155,
+        "clipName": "willow_reload_01"
+      },
+      "volumeReload": 0.08900000154972076,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 2227229606628356033,
+        "clipName": "willow_die_vo_01"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 38,
+      "clipShot": {
+        "pathId": -1315140822034747942,
+        "clipName": "starr_attack_001_001"
+      },
+      "volumeShot": 0.2070000022649765,
+      "clipReload": {
+        "pathId": 8028980055306796155,
+        "clipName": "willow_reload_01"
+      },
+      "volumeReload": 0.0,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 4395506622660689886,
+        "clipName": "starr_nova_dies_001_005"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 39,
+      "clipShot": {
+        "pathId": 4301313381504011997,
+        "clipName": "otis_atk_01"
+      },
+      "volumeShot": 0.21299999952316284,
+      "clipReload": {
+        "pathId": 3208613615779670799,
+        "clipName": "otis_reload_01"
+      },
+      "volumeReload": 0.13300000131130219,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -6767857152301309825,
+        "clipName": "otis_die_vo_01"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 40,
+      "clipShot": {
+        "pathId": 627002176612050531,
+        "clipName": "flea_atk_01"
+      },
+      "volumeShot": 0.21299999952316284,
+      "clipReload": {
+        "pathId": 1387019946726163340,
+        "clipName": "flea_reload_01"
+      },
+      "volumeReload": 0.11100000143051147,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -6696767044875741109,
+        "clipName": "flea_die_vo_05"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 41,
+      "clipShot": {
+        "pathId": 7201965003955188669,
+        "clipName": "sandy_atk_01"
+      },
+      "volumeShot": 0.21299999952316284,
+      "clipReload": {
+        "pathId": -1144631002201156705,
+        "clipName": "sandy_reload_01"
+      },
+      "volumeReload": 0.15000000596046448,
+      "clipHit": {
+        "pathId": -5753535113437938246,
+        "clipName": "edgar_punch_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 2647432631166296695,
+        "clipName": "sandy_die_vo_02"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 42,
+      "clipShot": {
+        "pathId": 2940463606069639333,
+        "clipName": "stu_atk_01"
+      },
+      "volumeShot": 0.25699999928474426,
+      "clipReload": {
+        "pathId": 7872452914550108838,
+        "clipName": "stu_reload_01"
+      },
+      "volumeReload": 0.10000000149011612,
+      "clipHit": {
+        "pathId": -3442352672343833444,
+        "clipName": "stu_hurt_vo_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": 3528510123845436449,
+        "clipName": "stu_die_vo_01"
+      },
+      "volumeDie": 0.30000001192092896
+    },
+    {
+      "brawler": 43,
+      "clipShot": {
+        "pathId": 3865017666583849584,
+        "clipName": "mystic_atk_01"
+      },
+      "volumeShot": 0.20000000298023224,
+      "clipReload": {
+        "pathId": 6389069127557424837,
+        "clipName": "mystic_reload_01"
+      },
+      "volumeReload": 0.10000000149011612,
+      "clipHit": {
+        "pathId": -602941644982354215,
+        "clipName": "tara_hurt_vo_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -6800014092306830349,
+        "clipName": "tara_die_vo_01"
+      },
+      "volumeDie": 0.2639999985694885
+    },
+    {
+      "brawler": 44,
+      "clipShot": {
+        "pathId": -5588762043315418960,
+        "clipName": "maisie_atk_01"
+      },
+      "volumeShot": 0.20000000298023224,
+      "clipReload": {
+        "pathId": -7821521084596639994,
+        "clipName": "maisie_reload_01"
+      },
+      "volumeReload": 0.10000000149011612,
+      "clipHit": {
+        "pathId": -602941644982354215,
+        "clipName": "tara_hurt_vo_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -6752059248448918181,
+        "clipName": "maisie_die_vo_01"
+      },
+      "volumeDie": 0.16699999570846558
+    },
+    {
+      "brawler": 45,
+      "clipShot": {
+        "pathId": 2266132390860411743,
+        "clipName": "meg_fire_01"
+      },
+      "volumeShot": 0.33799999952316284,
+      "clipReload": {
+        "pathId": 5394193087904388127,
+        "clipName": "meg_reload_01"
+      },
+      "volumeReload": 0.14300000667572021,
+      "clipHit": {
+        "pathId": 0,
+        "clipName": null
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -4712405130683368541,
+        "clipName": "meg_die_vo_01"
+      },
+      "volumeDie": 0.2150000035762787
+    },
+    {
+      "brawler": 46,
+      "clipShot": {
+        "pathId": -5454591014170323912,
+        "clipName": "jackie_atk_02"
+      },
+      "volumeShot": 0.2290000021457672,
+      "clipReload": {
+        "pathId": -5418238113943509862,
+        "clipName": "jackie_reload_01"
+      },
+      "volumeReload": 0.13300000131130219,
+      "clipHit": {
+        "pathId": -3945626797077046683,
+        "clipName": "jackie_hurt_vo_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -6685575230498044505,
+        "clipName": "jackie_die_vo_01"
+      },
+      "volumeDie": 0.1940000057220459
+    },
+    {
+      "brawler": 47,
+      "clipShot": {
+        "pathId": 7669909921917950017,
+        "clipName": "doug_atk_sfx_01"
+      },
+      "volumeShot": 0.2849999964237213,
+      "clipReload": {
+        "pathId": 8006124342042135786,
+        "clipName": "doug_reload_01"
+      },
+      "volumeReload": 0.11800000071525574,
+      "clipHit": {
+        "pathId": -1716930849333817707,
+        "clipName": "doug_hurt_vo_01"
+      },
+      "volumeHit": 0.0,
+      "clipDie": {
+        "pathId": -2328184764907380603,
+        "clipName": "doug_die_vo_01"
+      },
+      "volumeDie": 0.1940000057220459
+    }
+  ]
+}

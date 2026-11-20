@@ -1,0 +1,1492 @@
+{
+  "rewardTypes": {
+    "Coins": 0,
+    "Gems": 1,
+    "Exp": 2,
+    "BoxBrawl": 3,
+    "BoxBig": 4,
+    "BoxMega": 5,
+    "Icon": 6,
+    "Brawler": 7,
+    "Skin": 8,
+    "StarrDrop": 9,
+    "StarrDropSuperRare": 10,
+    "StarrDropEpic": 11,
+    "StarrDropMythic": 12,
+    "StarrDropLegendary": 13,
+    "BoxOmega": 14,
+    "BlingBox1": 15,
+    "BlingBox2": 16,
+    "BlingBox3": 17,
+    "BlingBox4": 18,
+    "BlingBox5": 19,
+    "AvatarAchivable": 20,
+    "AvatarBrawler": 21,
+    "Random": 22,
+    "ChaosDrop": 23,
+    "KeyResources": 24,
+    "KeySkin": 25,
+    "KeyBrawler": 26,
+    "PremiumPassPlus": 27,
+    "PremiumPass": 28
+  },
+  "brawlPass": {
+    "requiredExp": [
+      0,
+      50,
+      250,
+      450,
+      650,
+      850,
+      1050,
+      1250,
+      1450,
+      1800,
+      2750,
+      3700,
+      4650,
+      5600,
+      6550,
+      7500,
+      8450,
+      9400,
+      10350,
+      11300,
+      12250,
+      13200,
+      14150,
+      15100,
+      16050,
+      17000,
+      17950,
+      18900,
+      19850,
+      20800,
+      21750,
+      22700,
+      23650,
+      24600,
+      25550,
+      26500,
+      27450,
+      28400,
+      29350,
+      30300,
+      31250,
+      32200,
+      33150,
+      34100,
+      35050,
+      36000,
+      36950,
+      37900,
+      38850,
+      39800,
+      40750,
+      42000,
+      43250,
+      44500,
+      45750,
+      47000,
+      48250,
+      49500,
+      50750,
+      52000,
+      53250
+    ],
+    "stages": [
+      {
+        "premiumReward": 24,
+        "countPremiumReward": 1,
+        "regularReward": 24,
+        "countRegularReward": 1,
+        "premiumPlusReward": 26,
+        "countPremiumPlusReward": 1,
+        "premiumRewardName": "KeyResources",
+        "regularRewardName": "KeyResources",
+        "premiumPlusRewardName": "KeyBrawler"
+      },
+      {
+        "premiumReward": 2,
+        "countPremiumReward": 1000,
+        "regularReward": 0,
+        "countRegularReward": 1000,
+        "premiumPlusReward": 1,
+        "countPremiumPlusReward": 300,
+        "premiumRewardName": "Exp",
+        "regularRewardName": "Coins",
+        "premiumPlusRewardName": "Gems"
+      },
+      {
+        "premiumReward": 0,
+        "countPremiumReward": 1000,
+        "regularReward": 2,
+        "countRegularReward": 500,
+        "premiumPlusReward": 25,
+        "countPremiumPlusReward": 1,
+        "premiumRewardName": "Coins",
+        "regularRewardName": "Exp",
+        "premiumPlusRewardName": "KeySkin"
+      },
+      {
+        "premiumReward": 5,
+        "countPremiumReward": 1,
+        "regularReward": 25,
+        "countRegularReward": 1,
+        "premiumPlusReward": 24,
+        "countPremiumPlusReward": 1,
+        "premiumRewardName": "BoxMega",
+        "regularRewardName": "KeySkin",
+        "premiumPlusRewardName": "KeyResources"
+      },
+      {
+        "premiumReward": 17,
+        "countPremiumReward": 1,
+        "regularReward": 18,
+        "countRegularReward": 1,
+        "premiumPlusReward": 26,
+        "countPremiumPlusReward": 1,
+        "premiumRewardName": "BlingBox3",
+        "regularRewardName": "BlingBox4",
+        "premiumPlusRewardName": "KeyBrawler"
+      },
+      {
+        "premiumReward": 23,
+        "countPremiumReward": 1,
+        "regularReward": 5,
+        "countRegularReward": 1,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 3000,
+        "premiumRewardName": "ChaosDrop",
+        "regularRewardName": "BoxMega",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 1,
+        "countPremiumReward": 30,
+        "regularReward": 1,
+        "countRegularReward": 50,
+        "premiumPlusReward": 2,
+        "countPremiumPlusReward": 1500,
+        "premiumRewardName": "Gems",
+        "regularRewardName": "Gems",
+        "premiumPlusRewardName": "Exp"
+      },
+      {
+        "premiumReward": 9,
+        "countPremiumReward": 1,
+        "regularReward": 25,
+        "countRegularReward": 1,
+        "premiumPlusReward": 26,
+        "countPremiumPlusReward": 1,
+        "premiumRewardName": "StarrDrop",
+        "regularRewardName": "KeySkin",
+        "premiumPlusRewardName": "KeyBrawler"
+      },
+      {
+        "premiumReward": 0,
+        "countPremiumReward": 1000,
+        "regularReward": 26,
+        "countRegularReward": 1,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "Coins",
+        "regularRewardName": "KeyBrawler",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 3,
+        "countPremiumReward": 1,
+        "regularReward": 3,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BoxBrawl",
+        "regularRewardName": "BoxBrawl",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 4,
+        "countPremiumReward": 1,
+        "regularReward": 4,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BoxBig",
+        "regularRewardName": "BoxBig",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 5,
+        "countPremiumReward": 1,
+        "regularReward": 5,
+        "countRegularReward": 1,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BoxMega",
+        "regularRewardName": "BoxMega",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 2,
+        "countPremiumReward": 500,
+        "regularReward": 2,
+        "countRegularReward": 1000,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "Exp",
+        "regularRewardName": "Exp",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 23,
+        "countPremiumReward": 1,
+        "regularReward": 23,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "ChaosDrop",
+        "regularRewardName": "ChaosDrop",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 9,
+        "countPremiumReward": 2,
+        "regularReward": 9,
+        "countRegularReward": 3,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "StarrDrop",
+        "regularRewardName": "StarrDrop",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 15,
+        "countPremiumReward": 1,
+        "regularReward": 15,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BlingBox1",
+        "regularRewardName": "BlingBox1",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 16,
+        "countPremiumReward": 1,
+        "regularReward": 16,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BlingBox2",
+        "regularRewardName": "BlingBox2",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 17,
+        "countPremiumReward": 1,
+        "regularReward": 17,
+        "countRegularReward": 1,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BlingBox3",
+        "regularRewardName": "BlingBox3",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 1,
+        "countPremiumReward": 30,
+        "regularReward": 1,
+        "countRegularReward": 50,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "Gems",
+        "regularRewardName": "Gems",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 0,
+        "countPremiumReward": 1000,
+        "regularReward": 0,
+        "countRegularReward": 1000,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "Coins",
+        "regularRewardName": "Coins",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 3,
+        "countPremiumReward": 1,
+        "regularReward": 3,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BoxBrawl",
+        "regularRewardName": "BoxBrawl",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 4,
+        "countPremiumReward": 1,
+        "regularReward": 4,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BoxBig",
+        "regularRewardName": "BoxBig",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 5,
+        "countPremiumReward": 1,
+        "regularReward": 5,
+        "countRegularReward": 1,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BoxMega",
+        "regularRewardName": "BoxMega",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 23,
+        "countPremiumReward": 1,
+        "regularReward": 23,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "ChaosDrop",
+        "regularRewardName": "ChaosDrop",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 2,
+        "countPremiumReward": 500,
+        "regularReward": 2,
+        "countRegularReward": 1000,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "Exp",
+        "regularRewardName": "Exp",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 9,
+        "countPremiumReward": 2,
+        "regularReward": 9,
+        "countRegularReward": 3,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "StarrDrop",
+        "regularRewardName": "StarrDrop",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 0,
+        "countPremiumReward": 500,
+        "regularReward": 24,
+        "countRegularReward": 1,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "Coins",
+        "regularRewardName": "KeyResources",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 15,
+        "countPremiumReward": 1,
+        "regularReward": 15,
+        "countRegularReward": 1,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BlingBox1",
+        "regularRewardName": "BlingBox1",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 16,
+        "countPremiumReward": 1,
+        "regularReward": 16,
+        "countRegularReward": 1,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BlingBox2",
+        "regularRewardName": "BlingBox2",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 17,
+        "countPremiumReward": 1,
+        "regularReward": 17,
+        "countRegularReward": 1,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BlingBox3",
+        "regularRewardName": "BlingBox3",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 23,
+        "countPremiumReward": 2,
+        "regularReward": 23,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "ChaosDrop",
+        "regularRewardName": "ChaosDrop",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 9,
+        "countPremiumReward": 3,
+        "regularReward": 9,
+        "countRegularReward": 5,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "StarrDrop",
+        "regularRewardName": "StarrDrop",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 1,
+        "countPremiumReward": 30,
+        "regularReward": 1,
+        "countRegularReward": 50,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "Gems",
+        "regularRewardName": "Gems",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 0,
+        "countPremiumReward": 500,
+        "regularReward": 0,
+        "countRegularReward": 1000,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "Coins",
+        "regularRewardName": "Coins",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 2,
+        "countPremiumReward": 500,
+        "regularReward": 2,
+        "countRegularReward": 1000,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "Exp",
+        "regularRewardName": "Exp",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 3,
+        "countPremiumReward": 1,
+        "regularReward": 3,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BoxBrawl",
+        "regularRewardName": "BoxBrawl",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 4,
+        "countPremiumReward": 1,
+        "regularReward": 4,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BoxBig",
+        "regularRewardName": "BoxBig",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 5,
+        "countPremiumReward": 1,
+        "regularReward": 5,
+        "countRegularReward": 1,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BoxMega",
+        "regularRewardName": "BoxMega",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 23,
+        "countPremiumReward": 1,
+        "regularReward": 23,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "ChaosDrop",
+        "regularRewardName": "ChaosDrop",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 15,
+        "countPremiumReward": 1,
+        "regularReward": 15,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BlingBox1",
+        "regularRewardName": "BlingBox1",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 3,
+        "countPremiumReward": 1,
+        "regularReward": 3,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BoxBrawl",
+        "regularRewardName": "BoxBrawl",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 16,
+        "countPremiumReward": 1,
+        "regularReward": 16,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BlingBox2",
+        "regularRewardName": "BlingBox2",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 4,
+        "countPremiumReward": 1,
+        "regularReward": 4,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BoxBig",
+        "regularRewardName": "BoxBig",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 17,
+        "countPremiumReward": 1,
+        "regularReward": 17,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BlingBox3",
+        "regularRewardName": "BlingBox3",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 5,
+        "countPremiumReward": 1,
+        "regularReward": 5,
+        "countRegularReward": 1,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BoxMega",
+        "regularRewardName": "BoxMega",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 9,
+        "countPremiumReward": 3,
+        "regularReward": 9,
+        "countRegularReward": 5,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "StarrDrop",
+        "regularRewardName": "StarrDrop",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 23,
+        "countPremiumReward": 3,
+        "regularReward": 23,
+        "countRegularReward": 5,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "ChaosDrop",
+        "regularRewardName": "ChaosDrop",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 1,
+        "countPremiumReward": 30,
+        "regularReward": 1,
+        "countRegularReward": 50,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "Gems",
+        "regularRewardName": "Gems",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 0,
+        "countPremiumReward": 1000,
+        "regularReward": 24,
+        "countRegularReward": 1,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "Coins",
+        "regularRewardName": "KeyResources",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 15,
+        "countPremiumReward": 1,
+        "regularReward": 15,
+        "countRegularReward": 1,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BlingBox1",
+        "regularRewardName": "BlingBox1",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 16,
+        "countPremiumReward": 1,
+        "regularReward": 16,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BlingBox2",
+        "regularRewardName": "BlingBox2",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 17,
+        "countPremiumReward": 1,
+        "regularReward": 17,
+        "countRegularReward": 2,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BlingBox3",
+        "regularRewardName": "BlingBox3",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 2,
+        "countPremiumReward": 500,
+        "regularReward": 25,
+        "countRegularReward": 1,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "Exp",
+        "regularRewardName": "KeySkin",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 9,
+        "countPremiumReward": 3,
+        "regularReward": 9,
+        "countRegularReward": 5,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "StarrDrop",
+        "regularRewardName": "StarrDrop",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 3,
+        "countPremiumReward": 2,
+        "regularReward": 3,
+        "countRegularReward": 3,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BoxBrawl",
+        "regularRewardName": "BoxBrawl",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 4,
+        "countPremiumReward": 2,
+        "regularReward": 4,
+        "countRegularReward": 3,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BoxBig",
+        "regularRewardName": "BoxBig",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 5,
+        "countPremiumReward": 1,
+        "regularReward": 5,
+        "countRegularReward": 1,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BoxMega",
+        "regularRewardName": "BoxMega",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 23,
+        "countPremiumReward": 3,
+        "regularReward": 23,
+        "countRegularReward": 5,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "ChaosDrop",
+        "regularRewardName": "ChaosDrop",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 17,
+        "countPremiumReward": 1,
+        "regularReward": 26,
+        "countRegularReward": 1,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BlingBox3",
+        "regularRewardName": "KeyBrawler",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 18,
+        "countPremiumReward": 1,
+        "regularReward": 19,
+        "countRegularReward": 1,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BlingBox4",
+        "regularRewardName": "BlingBox5",
+        "premiumPlusRewardName": "Coins"
+      },
+      {
+        "premiumReward": 14,
+        "countPremiumReward": 1,
+        "regularReward": 14,
+        "countRegularReward": 1,
+        "premiumPlusReward": 0,
+        "countPremiumPlusReward": 0,
+        "premiumRewardName": "BoxOmega",
+        "regularRewardName": "BoxOmega",
+        "premiumPlusRewardName": "Coins"
+      }
+    ]
+  },
+  "shop": {
+    "offers": [
+      {
+        "currencyPrice": 0,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 170
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 4982
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 18038
+        },
+        "price": 100,
+        "rewardOffer": 3,
+        "countOffer": 1,
+        "rewardOfferName": "BoxBrawl"
+      },
+      {
+        "currencyPrice": 0,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 1278
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 5672
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 5208
+        },
+        "price": 300,
+        "rewardOffer": 4,
+        "countOffer": 1,
+        "rewardOfferName": "BoxBig"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 837
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 7196
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 15372
+        },
+        "price": 60,
+        "rewardOffer": 5,
+        "countOffer": 1,
+        "rewardOfferName": "BoxMega"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 30,
+        "rewardOffer": 0,
+        "countOffer": 300,
+        "rewardOfferName": "Coins"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 80,
+        "rewardOffer": 0,
+        "countOffer": 880,
+        "rewardOfferName": "Coins"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 170,
+        "rewardOffer": 0,
+        "countOffer": 2040,
+        "rewardOfferName": "Coins"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 360,
+        "rewardOffer": 0,
+        "countOffer": 4680,
+        "rewardOfferName": "Coins"
+      },
+      {
+        "currencyPrice": 0,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 2023
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 130,
+        "rewardOffer": 9,
+        "countOffer": 1,
+        "rewardOfferName": "StarrDrop"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 300,
+        "rewardOffer": 14,
+        "countOffer": 1,
+        "rewardOfferName": "BoxOmega"
+      },
+      {
+        "currencyPrice": 0,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 728
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 200,
+        "rewardOffer": 15,
+        "countOffer": 1,
+        "rewardOfferName": "BlingBox1"
+      },
+      {
+        "currencyPrice": 0,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 1622
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 600,
+        "rewardOffer": 16,
+        "countOffer": 1,
+        "rewardOfferName": "BlingBox2"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 1307
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 120,
+        "rewardOffer": 17,
+        "countOffer": 1,
+        "rewardOfferName": "BlingBox3"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 1247
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 240,
+        "rewardOffer": 18,
+        "countOffer": 1,
+        "rewardOfferName": "BlingBox4"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 500,
+        "rewardOffer": 19,
+        "countOffer": 1,
+        "rewardOfferName": "BlingBox5"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 1677
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 30,
+        "rewardOffer": 12,
+        "countOffer": 1,
+        "rewardOfferName": "StarrDropMythic"
+      },
+      {
+        "currencyPrice": 0,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 0,
+        "rewardOffer": 3,
+        "countOffer": 1,
+        "rewardOfferName": "BoxBrawl"
+      },
+      {
+        "currencyPrice": 0,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 0,
+        "rewardOffer": 4,
+        "countOffer": 1,
+        "rewardOfferName": "BoxBig"
+      },
+      {
+        "currencyPrice": 0,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 0,
+        "rewardOffer": 15,
+        "countOffer": 1,
+        "rewardOfferName": "BlingBox1"
+      },
+      {
+        "currencyPrice": 0,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 0,
+        "rewardOffer": 16,
+        "countOffer": 1,
+        "rewardOfferName": "BlingBox2"
+      },
+      {
+        "currencyPrice": 0,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 0,
+        "rewardOffer": 9,
+        "countOffer": 1,
+        "rewardOfferName": "StarrDrop"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 30,
+        "rewardOffer": 5,
+        "countOffer": 1,
+        "rewardOfferName": "BoxMega"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 60,
+        "rewardOffer": 17,
+        "countOffer": 1,
+        "rewardOfferName": "BlingBox3"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 120,
+        "rewardOffer": 18,
+        "countOffer": 1,
+        "rewardOfferName": "BlingBox4"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 15,
+        "rewardOffer": 12,
+        "countOffer": 1,
+        "rewardOfferName": "StarrDropMythic"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 1409
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 40,
+        "rewardOffer": 23,
+        "countOffer": 1,
+        "rewardOfferName": "ChaosDrop"
+      },
+      {
+        "currencyPrice": 0,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 0,
+        "rewardOffer": 23,
+        "countOffer": 1,
+        "rewardOfferName": "ChaosDrop"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 29,
+        "rewardOffer": 5,
+        "countOffer": 1,
+        "rewardOfferName": "BoxMega"
+      },
+      {
+        "currencyPrice": 0,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 0,
+        "rewardOffer": 4,
+        "countOffer": 1,
+        "rewardOfferName": "BoxBig"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 69,
+        "rewardOffer": 17,
+        "countOffer": 1,
+        "rewardOfferName": "BlingBox3"
+      },
+      {
+        "currencyPrice": 0,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 0,
+        "rewardOffer": 9,
+        "countOffer": 3,
+        "rewardOfferName": "StarrDrop"
+      },
+      {
+        "currencyPrice": 0,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 0,
+        "rewardOffer": 0,
+        "countOffer": 300,
+        "rewardOfferName": "Coins"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 19,
+        "rewardOffer": 23,
+        "countOffer": 1,
+        "rewardOfferName": "ChaosDrop"
+      },
+      {
+        "currencyPrice": 0,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 0,
+        "rewardOffer": 5,
+        "countOffer": 1,
+        "rewardOfferName": "BoxMega"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 499,
+        "rewardOffer": 14,
+        "countOffer": 1,
+        "rewardOfferName": "BoxOmega"
+      },
+      {
+        "currencyPrice": 0,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 0,
+        "rewardOffer": 3,
+        "countOffer": 1,
+        "rewardOfferName": "BoxBrawl"
+      },
+      {
+        "currencyPrice": 1,
+        "canBuy": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy2": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "canBuy3": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "price": 1000,
+        "rewardOffer": 28,
+        "countOffer": 1,
+        "rewardOfferName": "PremiumPass"
+      }
+    ],
+    "adsGifts": [
+      {
+        "rewardType": 1,
+        "gameObjects": {
+          "fileId": 0,
+          "pathId": 2549
+        }
+      },
+      {
+        "rewardType": 4,
+        "gameObjects": {
+          "fileId": 0,
+          "pathId": 2597
+        }
+      },
+      {
+        "rewardType": 15,
+        "gameObjects": {
+          "fileId": 0,
+          "pathId": 750
+        }
+      },
+      {
+        "rewardType": 9,
+        "gameObjects": {
+          "fileId": 0,
+          "pathId": 1887
+        }
+      }
+    ]
+  },
+  "specialOffer": {
+    "periodicityLevels": 4
+  }
+}

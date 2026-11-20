@@ -1,0 +1,1 @@
+using UnityEngine; namespace YG { public partial class HeaderYGAttribute:PropertyAttribute { public string header{get;set;} public Color color{get;set;} public int indent{get;set;} private Color ConvertStrinColor(string str){if(string.IsNullOrEmpty(str))return Color.white;Color c;return ColorUtility.TryParseHtmlString(str.StartsWith("#")?str:"#"+str,out c)?c:Color.white;} }}

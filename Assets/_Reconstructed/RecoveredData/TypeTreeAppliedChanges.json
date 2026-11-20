@@ -1,0 +1,1280 @@
+{
+  "changeCount": 85,
+  "changes": [
+    {
+      "file": "Scripts/PassStageController.cs",
+      "class": "PassStageController",
+      "field": "regularRewardsVisualization",
+      "oldType": "object",
+      "newType": "RewardHolder[]",
+      "evidence": {
+        "typeCandidates": {
+          "RewardHolder[]": 1
+        },
+        "typeTreeType": "RewardHolder",
+        "byteSize": -1,
+        "recoveredType": "RewardHolder[]"
+      }
+    },
+    {
+      "file": "Scripts/PassStageController.cs",
+      "class": "PassStageController",
+      "field": "premiumRewardsVisualization",
+      "oldType": "object",
+      "newType": "RewardHolder[]",
+      "evidence": {
+        "typeCandidates": {
+          "RewardHolder[]": 1
+        },
+        "typeTreeType": "RewardHolder",
+        "byteSize": -1,
+        "recoveredType": "RewardHolder[]"
+      }
+    },
+    {
+      "file": "Scripts/PassStageController.cs",
+      "class": "PassStageController",
+      "field": "premiumPlusRewardsVisualization",
+      "oldType": "object",
+      "newType": "RewardHolder[]",
+      "evidence": {
+        "typeCandidates": {
+          "RewardHolder[]": 1
+        },
+        "typeTreeType": "RewardHolder",
+        "byteSize": -1,
+        "recoveredType": "RewardHolder[]"
+      }
+    },
+    {
+      "file": "Scripts/LeaderboardPanelController.cs",
+      "class": "LeaderboardPanelController",
+      "field": "leaderboards",
+      "oldType": "object",
+      "newType": "LeaderboardYG[]",
+      "evidence": {
+        "typeCandidates": {
+          "LeaderboardYG[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "LeaderboardYG[]"
+      }
+    },
+    {
+      "file": "Scripts/LeaderboardPanelController.cs",
+      "class": "LeaderboardPanelController",
+      "field": "count",
+      "oldType": "object",
+      "newType": "TMPro.TextMeshProUGUI[]",
+      "evidence": {
+        "typeCandidates": {
+          "TextMeshProUGUI[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "TextMeshProUGUI[]"
+      }
+    },
+    {
+      "file": "Scripts/LeaderboardPanelController.cs",
+      "class": "LeaderboardPanelController",
+      "field": "namePlayer",
+      "oldType": "object",
+      "newType": "TMPro.TextMeshProUGUI[]",
+      "evidence": {
+        "typeCandidates": {
+          "TextMeshProUGUI[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "TextMeshProUGUI[]"
+      }
+    },
+    {
+      "file": "Scripts/LeaderboardPanelController.cs",
+      "class": "LeaderboardPanelController",
+      "field": "playerId",
+      "oldType": "object",
+      "newType": "TMPro.TextMeshProUGUI[]",
+      "evidence": {
+        "typeCandidates": {
+          "TextMeshProUGUI[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "TextMeshProUGUI[]"
+      }
+    },
+    {
+      "file": "Scripts/LeaderboardPanelController.cs",
+      "class": "LeaderboardPanelController",
+      "field": "playerRanks",
+      "oldType": "object",
+      "newType": "PlayerRank[]",
+      "evidence": {
+        "typeCandidates": {
+          "PlayerRank[]": 1
+        },
+        "typeTreeType": "PlayerRank",
+        "byteSize": -1,
+        "recoveredType": "PlayerRank[]"
+      }
+    },
+    {
+      "file": "Scripts/CupsPanelController.cs",
+      "class": "CupsPanelController",
+      "field": "thresholdMap",
+      "oldType": "object",
+      "newType": "Treshold[]",
+      "evidence": {
+        "typeCandidates": {
+          "Treshold[]": 1
+        },
+        "typeTreeType": "Treshold",
+        "byteSize": -1,
+        "recoveredType": "Treshold[]"
+      }
+    },
+    {
+      "file": "Scripts/CupsPanelController.cs",
+      "class": "CupsPanelController",
+      "field": "repeatRewardPart",
+      "oldType": "object",
+      "newType": "Reward[]",
+      "evidence": {
+        "typeCandidates": {
+          "Reward[]": 1
+        },
+        "typeTreeType": "Reward",
+        "byteSize": -1,
+        "recoveredType": "Reward[]"
+      }
+    },
+    {
+      "file": "Scripts/CupsPanelController.cs",
+      "class": "CupsPanelController",
+      "field": "leagues",
+      "oldType": "object",
+      "newType": "League[]",
+      "evidence": {
+        "typeCandidates": {
+          "League[]": 1
+        },
+        "typeTreeType": "League",
+        "byteSize": -1,
+        "recoveredType": "League[]"
+      }
+    },
+    {
+      "file": "Scripts/CupsPanelController.cs",
+      "class": "CupsPanelController",
+      "field": "steps",
+      "oldType": "object",
+      "newType": "CupsStepController[]",
+      "evidence": {
+        "typeCandidates": {
+          "CupsStepController[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "CupsStepController[]"
+      }
+    },
+    {
+      "file": "Scripts/CupsPanelController.cs",
+      "class": "CupsPanelController",
+      "field": "overwriteRewards",
+      "oldType": "object",
+      "newType": "ProgressOneStep[]",
+      "evidence": {
+        "typeCandidates": {
+          "ProgressOneStep[]": 1
+        },
+        "typeTreeType": "ProgressOneStep",
+        "byteSize": -1,
+        "recoveredType": "ProgressOneStep[]"
+      }
+    },
+    {
+      "file": "Scripts/EveryDayStageController.cs",
+      "class": "EveryDayStageController",
+      "field": "rewards",
+      "oldType": "object",
+      "newType": "Reward[]",
+      "evidence": {
+        "typeCandidates": {
+          "Reward[]": 1
+        },
+        "typeTreeType": "Reward",
+        "byteSize": -1,
+        "recoveredType": "Reward[]"
+      }
+    },
+    {
+      "file": "Scripts/OpenBrawlerPanelUI.cs",
+      "class": "OpenBrawlerPanelUI",
+      "field": "descriptionText",
+      "oldType": "object",
+      "newType": "TMPro.TextMeshProUGUI[]",
+      "evidence": {
+        "typeCandidates": {
+          "TextMeshProUGUI[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "TextMeshProUGUI[]"
+      }
+    },
+    {
+      "file": "Scripts/CupsStepController.cs",
+      "class": "CupsStepController",
+      "field": "rewards",
+      "oldType": "object",
+      "newType": "Reward[]",
+      "evidence": {
+        "typeCandidates": {
+          "Reward[]": 1
+        },
+        "typeTreeType": "Reward",
+        "byteSize": -1,
+        "recoveredType": "Reward[]"
+      }
+    },
+    {
+      "file": "Scripts/BrawlersHolderPanel.cs",
+      "class": "BrawlersHolderPanel",
+      "field": "numUnlockBrawlersText",
+      "oldType": "object",
+      "newType": "TMPro.TextMeshProUGUI[]",
+      "evidence": {
+        "typeCandidates": {
+          "TextMeshProUGUI[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "TextMeshProUGUI[]"
+      }
+    },
+    {
+      "file": "Scripts/BrawlersHolderPanel.cs",
+      "class": "BrawlersHolderPanel",
+      "field": "numAllBrawlersText",
+      "oldType": "object",
+      "newType": "TMPro.TextMeshProUGUI[]",
+      "evidence": {
+        "typeCandidates": {
+          "TextMeshProUGUI[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "TextMeshProUGUI[]"
+      }
+    },
+    {
+      "file": "Scripts/ShopPanel.cs",
+      "class": "ShopPanel",
+      "field": "offers",
+      "oldType": "object",
+      "newType": "Offer[]",
+      "evidence": {
+        "typeCandidates": {
+          "Offer[]": 1
+        },
+        "typeTreeType": "Offer",
+        "byteSize": -1,
+        "recoveredType": "Offer[]"
+      }
+    },
+    {
+      "file": "Scripts/ShopPanel.cs",
+      "class": "ShopPanel",
+      "field": "coinsLimitTexts",
+      "oldType": "object",
+      "newType": "TMPro.TextMeshProUGUI[]",
+      "evidence": {
+        "typeCandidates": {
+          "TextMeshProUGUI[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "TextMeshProUGUI[]"
+      }
+    },
+    {
+      "file": "Scripts/ShopPanel.cs",
+      "class": "ShopPanel",
+      "field": "gemsLimitTexts",
+      "oldType": "object",
+      "newType": "TMPro.TextMeshProUGUI[]",
+      "evidence": {
+        "typeCandidates": {
+          "TextMeshProUGUI[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "TextMeshProUGUI[]"
+      }
+    },
+    {
+      "file": "Scripts/ShopPanel.cs",
+      "class": "ShopPanel",
+      "field": "adsGifts",
+      "oldType": "object",
+      "newType": "AdsGift[]",
+      "evidence": {
+        "typeCandidates": {
+          "AdsGift[]": 1
+        },
+        "typeTreeType": "AdsGift",
+        "byteSize": -1,
+        "recoveredType": "AdsGift[]"
+      }
+    },
+    {
+      "file": "Scripts/EveryDayRewardController.cs",
+      "class": "EveryDayRewardController",
+      "field": "rewards",
+      "oldType": "object",
+      "newType": "Reward[]",
+      "evidence": {
+        "typeCandidates": {
+          "Reward[]": 1
+        },
+        "typeTreeType": "Reward",
+        "byteSize": -1,
+        "recoveredType": "Reward[]"
+      }
+    },
+    {
+      "file": "Scripts/EveryDayRewardController.cs",
+      "class": "EveryDayRewardController",
+      "field": "stages",
+      "oldType": "object",
+      "newType": "EveryDayStageController[]",
+      "evidence": {
+        "typeCandidates": {
+          "EveryDayStageController[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "EveryDayStageController[]"
+      }
+    },
+    {
+      "file": "Scripts/AcountPanelController.cs",
+      "class": "AcountPanelController",
+      "field": "names",
+      "oldType": "object",
+      "newType": "Name[]",
+      "evidence": {
+        "typeCandidates": {
+          "Name[]": 1
+        },
+        "typeTreeType": "Name",
+        "byteSize": -1,
+        "recoveredType": "Name[]"
+      }
+    },
+    {
+      "file": "Scripts/PassPanelHolder.cs",
+      "class": "PassPanelHolder",
+      "field": "stages",
+      "oldType": "object",
+      "newType": "PassStage[]",
+      "evidence": {
+        "typeCandidates": {
+          "PassStage[]": 1
+        },
+        "typeTreeType": "PassStage",
+        "byteSize": -1,
+        "recoveredType": "PassStage[]"
+      }
+    },
+    {
+      "file": "Scripts/PassPanelHolder.cs",
+      "class": "PassPanelHolder",
+      "field": "skins",
+      "oldType": "object",
+      "newType": "UnityEngine.Animator[]",
+      "evidence": {
+        "typeCandidates": {
+          "Animator[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Animator[]"
+      }
+    },
+    {
+      "file": "Scripts/NotificationsController.cs",
+      "class": "NotificationsController",
+      "field": "rewards",
+      "oldType": "object",
+      "newType": "ImageReward[]",
+      "evidence": {
+        "typeCandidates": {
+          "ImageReward[]": 1
+        },
+        "typeTreeType": "ImageReward",
+        "byteSize": -1,
+        "recoveredType": "ImageReward[]"
+      }
+    },
+    {
+      "file": "Scripts/CandyEventStepController.cs",
+      "class": "CandyEventStepController",
+      "field": "rewards",
+      "oldType": "object",
+      "newType": "Reward[]",
+      "evidence": {
+        "typeCandidates": {
+          "Reward[]": 1
+        },
+        "typeTreeType": "Reward",
+        "byteSize": -1,
+        "recoveredType": "Reward[]"
+      }
+    },
+    {
+      "file": "Scripts/IconManager.cs",
+      "class": "IconManager",
+      "field": "avatarsInGame",
+      "oldType": "object",
+      "newType": "UnityEngine.UI.Image[]",
+      "evidence": {
+        "typeCandidates": {
+          "Image[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Image[]"
+      }
+    },
+    {
+      "file": "Scripts/IconManager.cs",
+      "class": "IconManager",
+      "field": "achivableAvatars",
+      "oldType": "object",
+      "newType": "UnityEngine.Sprite[]",
+      "evidence": {
+        "typeCandidates": {
+          "Sprite[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Sprite[]"
+      }
+    },
+    {
+      "file": "Scripts/IconManager.cs",
+      "class": "IconManager",
+      "field": "brawlerAvatars",
+      "oldType": "object",
+      "newType": "UnityEngine.Sprite[]",
+      "evidence": {
+        "typeCandidates": {
+          "Sprite[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Sprite[]"
+      }
+    },
+    {
+      "file": "Scripts/IconManager.cs",
+      "class": "IconManager",
+      "field": "avatarsConfig",
+      "oldType": "object",
+      "newType": "AvatarsConfig",
+      "evidence": {
+        "typeCandidates": {
+          "AvatarsConfig": 1
+        },
+        "typeTreeType": "PPtr<$AvatarsConfig>",
+        "byteSize": 12,
+        "recoveredType": "AvatarsConfig"
+      }
+    },
+    {
+      "file": "Scripts/GameModesExpController.cs",
+      "class": "GameModesExpController",
+      "field": "gamemodeExpText",
+      "oldType": "object",
+      "newType": "TMPro.TextMeshProUGUI[]",
+      "evidence": {
+        "typeCandidates": {
+          "TextMeshProUGUI[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "TextMeshProUGUI[]"
+      }
+    },
+    {
+      "file": "Scripts/GameModesExpController.cs",
+      "class": "GameModesExpController",
+      "field": "gamemodeMapText",
+      "oldType": "object",
+      "newType": "TMPro.TextMeshProUGUI[]",
+      "evidence": {
+        "typeCandidates": {
+          "TextMeshProUGUI[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "TextMeshProUGUI[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/PlayersHolder.cs",
+      "class": "PlayersHolder",
+      "field": "enemies",
+      "oldType": "object",
+      "newType": "NPCController[]",
+      "evidence": {
+        "typeCandidates": {
+          "NPCController[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "NPCController[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/PlayersHolder.cs",
+      "class": "PlayersHolder",
+      "field": "friends",
+      "oldType": "object",
+      "newType": "PersonController[]",
+      "evidence": {
+        "typeCandidates": {
+          "PersonController[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "PersonController[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/PlayersHolder.cs",
+      "class": "PlayersHolder",
+      "field": "nonStaticObjects",
+      "oldType": "object",
+      "newType": "CratePowerup[]",
+      "evidence": {
+        "typeCandidates": {
+          "CratePowerup[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "CratePowerup[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/SeveralAims.cs",
+      "class": "SeveralAims",
+      "field": "aims",
+      "oldType": "object",
+      "newType": "Aim[]",
+      "evidence": {
+        "typeCandidates": {
+          "Aim[]": 1
+        },
+        "typeTreeType": "Aim",
+        "byteSize": -1,
+        "recoveredType": "Aim[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/SpawnCup.cs",
+      "class": "SpawnCup",
+      "field": "cupsSprites",
+      "oldType": "object",
+      "newType": "UnityEngine.UI.Image[]",
+      "evidence": {
+        "typeCandidates": {
+          "Image[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Image[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/CandyEventController.cs",
+      "class": "CandyEventController",
+      "field": "rewards",
+      "oldType": "object",
+      "newType": "ProgressOneStep[]",
+      "evidence": {
+        "typeCandidates": {
+          "ProgressOneStep[]": 1
+        },
+        "typeTreeType": "ProgressOneStep",
+        "byteSize": -1,
+        "recoveredType": "ProgressOneStep[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/GameplayManager.cs",
+      "class": "GameplayManager",
+      "field": "startCanvases",
+      "oldType": "object",
+      "newType": "StartDescription[]",
+      "evidence": {
+        "typeCandidates": {
+          "StartDescription[]": 1
+        },
+        "typeTreeType": "StartDescription",
+        "byteSize": -1,
+        "recoveredType": "StartDescription[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/ChaosDropController.cs",
+      "class": "ChaosDropController",
+      "field": "currentRarity",
+      "oldType": "object",
+      "newType": "int",
+      "evidence": {
+        "typeCandidates": {
+          "int": 1
+        },
+        "typeTreeType": "int",
+        "byteSize": 4,
+        "recoveredType": "int"
+      }
+    },
+    {
+      "file": "Scripts/2018/HotZoneController.cs",
+      "class": "HotZoneController",
+      "field": "hotZones",
+      "oldType": "object",
+      "newType": "HotZone[]",
+      "evidence": {
+        "typeCandidates": {
+          "HotZone[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "HotZone[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/StarrDropController.cs",
+      "class": "StarrDropController",
+      "field": "gachaStages",
+      "oldType": "object",
+      "newType": "Gacha[]",
+      "evidence": {
+        "typeCandidates": {
+          "Gacha[]": 1
+        },
+        "typeTreeType": "Gacha",
+        "byteSize": -1,
+        "recoveredType": "Gacha[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/BrawlerPodium.cs",
+      "class": "BrawlerPodium",
+      "field": "brawlers",
+      "oldType": "object",
+      "newType": "Brawler[]",
+      "evidence": {
+        "typeCandidates": {
+          "Brawler[]": 1
+        },
+        "typeTreeType": "Brawler",
+        "byteSize": -1,
+        "recoveredType": "Brawler[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/GameplayUIController.cs",
+      "class": "GameplayUIController",
+      "field": "killTeamPanels",
+      "oldType": "object",
+      "newType": "KillPanelUI[]",
+      "evidence": {
+        "typeCandidates": {
+          "KillPanelUI[]": 1
+        },
+        "typeTreeType": "KillPanelUI",
+        "byteSize": -1,
+        "recoveredType": "KillPanelUI[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/GameplayUIController.cs",
+      "class": "GameplayUIController",
+      "field": "killEnemyPanels",
+      "oldType": "object",
+      "newType": "KillPanelUI[]",
+      "evidence": {
+        "typeCandidates": {
+          "KillPanelUI[]": 1
+        },
+        "typeTreeType": "KillPanelUI",
+        "byteSize": -1,
+        "recoveredType": "KillPanelUI[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/QuestPanel.cs",
+      "class": "QuestPanel",
+      "field": "questTexts",
+      "oldType": "object",
+      "newType": "TMPro.TextMeshProUGUI[]",
+      "evidence": {
+        "typeCandidates": {
+          "TextMeshProUGUI[]": 2
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "TextMeshProUGUI[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/QuestPanel.cs",
+      "class": "QuestPanel",
+      "field": "completeChangedImages",
+      "oldType": "object",
+      "newType": "UnityEngine.UI.Image[]",
+      "evidence": {
+        "typeCandidates": {
+          "Image[]": 2
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Image[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/KnockoutController.cs",
+      "class": "KnockoutController",
+      "field": "friends",
+      "oldType": "object",
+      "newType": "PlayerAvatar[]",
+      "evidence": {
+        "typeCandidates": {
+          "PlayerAvatar[]": 1
+        },
+        "typeTreeType": "PlayerAvatar",
+        "byteSize": -1,
+        "recoveredType": "PlayerAvatar[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/KnockoutController.cs",
+      "class": "KnockoutController",
+      "field": "enemies",
+      "oldType": "object",
+      "newType": "PlayerAvatar[]",
+      "evidence": {
+        "typeCandidates": {
+          "PlayerAvatar[]": 1
+        },
+        "typeTreeType": "PlayerAvatar",
+        "byteSize": -1,
+        "recoveredType": "PlayerAvatar[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/KnockoutController.cs",
+      "class": "KnockoutController",
+      "field": "rounds",
+      "oldType": "object",
+      "newType": "Round[]",
+      "evidence": {
+        "typeCandidates": {
+          "Round[]": 1
+        },
+        "typeTreeType": "Round",
+        "byteSize": -1,
+        "recoveredType": "Round[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/Explosion.cs",
+      "class": "Explosion",
+      "field": "owner",
+      "oldType": "object",
+      "newType": "PersonController",
+      "evidence": {
+        "typeCandidates": {
+          "PersonController": 1
+        },
+        "typeTreeType": "PPtr<$PersonController>",
+        "byteSize": 12,
+        "recoveredType": "PersonController"
+      }
+    },
+    {
+      "file": "Scripts/2018/PlayerInfo.cs",
+      "class": "PlayerInfo",
+      "field": "bulletsReload",
+      "oldType": "object",
+      "newType": "UnityEngine.UI.Image[]",
+      "evidence": {
+        "typeCandidates": {
+          "Image[]": 3
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Image[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/PlayerInfo.cs",
+      "class": "PlayerInfo",
+      "field": "bulletsCharge",
+      "oldType": "object",
+      "newType": "UnityEngine.UI.Image[]",
+      "evidence": {
+        "typeCandidates": {
+          "Image[]": 3
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Image[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/PlayerInfo.cs",
+      "class": "PlayerInfo",
+      "field": "starsBounty",
+      "oldType": "object",
+      "newType": "UnityEngine.GameObject[]",
+      "evidence": {
+        "typeCandidates": {
+          "GameObject[]": 3
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "GameObject[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/PlayerInfo.cs",
+      "class": "PlayerInfo",
+      "field": "blueStarsBounty",
+      "oldType": "object",
+      "newType": "UnityEngine.GameObject[]",
+      "evidence": {
+        "typeCandidates": {
+          "GameObject[]": 3
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "GameObject[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/ChaosDropStarrs.cs",
+      "class": "ChaosDropStarrs",
+      "field": "flipStarrs",
+      "oldType": "object",
+      "newType": "UnityEngine.UI.Image[]",
+      "evidence": {
+        "typeCandidates": {
+          "Image[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Image[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/ChaosDropStarrs.cs",
+      "class": "ChaosDropStarrs",
+      "field": "glowOpenAnim",
+      "oldType": "object",
+      "newType": "UnityEngine.UI.Image[]",
+      "evidence": {
+        "typeCandidates": {
+          "Image[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Image[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/SpawnXP.cs",
+      "class": "SpawnXP",
+      "field": "xpSprites",
+      "oldType": "object",
+      "newType": "UnityEngine.UI.Image[]",
+      "evidence": {
+        "typeCandidates": {
+          "Image[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Image[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/ConfigHolder.cs",
+      "class": "ConfigHolder",
+      "field": "mapsConfig",
+      "oldType": "object",
+      "newType": "MapsConfig",
+      "evidence": {
+        "typeCandidates": {
+          "MapsConfig": 1
+        },
+        "typeTreeType": "PPtr<$MapsConfig>",
+        "byteSize": 12,
+        "recoveredType": "MapsConfig"
+      }
+    },
+    {
+      "file": "Scripts/2018/GrassHolder.cs",
+      "class": "GrassHolder",
+      "field": "grasses",
+      "oldType": "object",
+      "newType": "DestroyableObjects[]",
+      "evidence": {
+        "typeCandidates": {
+          "DestroyableObjects[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "DestroyableObjects[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/MapBuilder.cs",
+      "class": "MapBuilder",
+      "field": "navMeshSurface",
+      "oldType": "object",
+      "newType": "NavMeshSurface",
+      "evidence": {
+        "typeCandidates": {
+          "NavMeshSurface": 1
+        },
+        "typeTreeType": "PPtr<$NavMeshSurface>",
+        "byteSize": 12,
+        "recoveredType": "NavMeshSurface"
+      }
+    },
+    {
+      "file": "Scripts/2018/MapBuilder.cs",
+      "class": "MapBuilder",
+      "field": "navMeshSurfaceBig",
+      "oldType": "object",
+      "newType": "NavMeshSurface",
+      "evidence": {
+        "typeCandidates": {
+          "NavMeshSurface": 1
+        },
+        "typeTreeType": "PPtr<$NavMeshSurface>",
+        "byteSize": 12,
+        "recoveredType": "NavMeshSurface"
+      }
+    },
+    {
+      "file": "Scripts/2018/GameModesButtonController.cs",
+      "class": "GameModesButtonController",
+      "field": "gameModeVisuals",
+      "oldType": "object",
+      "newType": "GameModeVisual[]",
+      "evidence": {
+        "typeCandidates": {
+          "GameModeVisual[]": 1
+        },
+        "typeTreeType": "GameModeVisual",
+        "byteSize": -1,
+        "recoveredType": "GameModeVisual[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/BallController.cs",
+      "class": "BallController",
+      "field": "state",
+      "oldType": "object",
+      "newType": "int",
+      "evidence": {
+        "typeCandidates": {
+          "int": 1
+        },
+        "typeTreeType": "int",
+        "byteSize": 4,
+        "recoveredType": "int"
+      }
+    },
+    {
+      "file": "Scripts/2018/BallController.cs",
+      "class": "BallController",
+      "field": "lastThrower",
+      "oldType": "object",
+      "newType": "PersonController",
+      "evidence": {
+        "typeCandidates": {
+          "PersonController": 1
+        },
+        "typeTreeType": "PPtr<$PersonController>",
+        "byteSize": 12,
+        "recoveredType": "PersonController"
+      }
+    },
+    {
+      "file": "Scripts/2018/BrawlerRootHolder.cs",
+      "class": "BrawlerRootHolder",
+      "field": "spineRotationConstraint",
+      "oldType": "object",
+      "newType": "UnityEngine.Animations.RotationConstraint[]",
+      "evidence": {
+        "typeCandidates": {
+          "RotationConstraint[]": 48
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "RotationConstraint[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/Bullet.cs",
+      "class": "Bullet",
+      "field": "bulletsAfterDestroy",
+      "oldType": "object",
+      "newType": "Bullet[]",
+      "evidence": {
+        "typeCandidates": {
+          "Bullet[]": 47
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Bullet[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/Bullet.cs",
+      "class": "Bullet",
+      "field": "otherBulletsInOneHitGroup",
+      "oldType": "object",
+      "newType": "Bullet[]",
+      "evidence": {
+        "typeCandidates": {
+          "Bullet[]": 47
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Bullet[]"
+      }
+    },
+    {
+      "file": "Scripts/Boxes/BoxController.cs",
+      "class": "BoxController",
+      "field": "shineImages",
+      "oldType": "object",
+      "newType": "UnityEngine.UI.Image[]",
+      "evidence": {
+        "typeCandidates": {
+          "Image[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Image[]"
+      }
+    },
+    {
+      "file": "Scripts/Boxes/BoxController.cs",
+      "class": "BoxController",
+      "field": "boxes",
+      "oldType": "object",
+      "newType": "Box[]",
+      "evidence": {
+        "typeCandidates": {
+          "Box[]": 1
+        },
+        "typeTreeType": "Box",
+        "byteSize": -1,
+        "recoveredType": "Box[]"
+      }
+    },
+    {
+      "file": "Scripts/Boxes/BoxController.cs",
+      "class": "BoxController",
+      "field": "garandTresholds",
+      "oldType": "object",
+      "newType": "float[]",
+      "evidence": {
+        "typeCandidates": {
+          "float[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "float[]"
+      }
+    },
+    {
+      "file": "Scripts/Boxes/BoxController.cs",
+      "class": "BoxController",
+      "field": "randomItems",
+      "oldType": "object",
+      "newType": "UnityEngine.UI.Image[]",
+      "evidence": {
+        "typeCandidates": {
+          "Image[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Image[]"
+      }
+    },
+    {
+      "file": "Scripts/Boxes/BoxController.cs",
+      "class": "BoxController",
+      "field": "randomSrites",
+      "oldType": "object",
+      "newType": "UnityEngine.Sprite[]",
+      "evidence": {
+        "typeCandidates": {
+          "Sprite[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Sprite[]"
+      }
+    },
+    {
+      "file": "Scripts/Boxes/BoxController.cs",
+      "class": "BoxController",
+      "field": "keysImages",
+      "oldType": "object",
+      "newType": "UnityEngine.UI.Image[]",
+      "evidence": {
+        "typeCandidates": {
+          "Image[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Image[]"
+      }
+    },
+    {
+      "file": "Scripts/Localization/TextLocalizator.cs",
+      "class": "TextLocalizator",
+      "field": "variants",
+      "oldType": "object",
+      "newType": "Localizator[]",
+      "evidence": {
+        "typeCandidates": {
+          "Localizator[]": 3
+        },
+        "typeTreeType": "Localizator",
+        "byteSize": -1,
+        "recoveredType": "Localizator[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/Configs/AvatarsConfig.cs",
+      "class": "AvatarsConfig",
+      "field": "defaultAvatars",
+      "oldType": "object",
+      "newType": "UnityEngine.Sprite[]",
+      "evidence": {
+        "typeCandidates": {
+          "Sprite[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Sprite[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/Configs/AvatarsConfig.cs",
+      "class": "AvatarsConfig",
+      "field": "brawlerAvatars",
+      "oldType": "object",
+      "newType": "UnityEngine.Sprite[]",
+      "evidence": {
+        "typeCandidates": {
+          "Sprite[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Sprite[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/Configs/AvatarsConfig.cs",
+      "class": "AvatarsConfig",
+      "field": "achivableAvatars",
+      "oldType": "object",
+      "newType": "UnityEngine.Sprite[]",
+      "evidence": {
+        "typeCandidates": {
+          "Sprite[]": 1
+        },
+        "typeTreeType": "vector",
+        "byteSize": -1,
+        "recoveredType": "Sprite[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/Configs/ChaosDropConfig.cs",
+      "class": "ChaosDropConfig",
+      "field": "chaosDrops",
+      "oldType": "object",
+      "newType": "ChaosDrop[]",
+      "evidence": {
+        "typeCandidates": {
+          "ChaosDrop[]": 1
+        },
+        "typeTreeType": "ChaosDrop",
+        "byteSize": -1,
+        "recoveredType": "ChaosDrop[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/Configs/AudioConfig.cs",
+      "class": "AudioConfig",
+      "field": "music",
+      "oldType": "object",
+      "newType": "Music[]",
+      "evidence": {
+        "typeCandidates": {
+          "Music[]": 1
+        },
+        "typeTreeType": "Music",
+        "byteSize": -1,
+        "recoveredType": "Music[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/Configs/AudioConfig.cs",
+      "class": "AudioConfig",
+      "field": "sounds",
+      "oldType": "object",
+      "newType": "Sound[]",
+      "evidence": {
+        "typeCandidates": {
+          "Sound[]": 1
+        },
+        "typeTreeType": "Sound",
+        "byteSize": -1,
+        "recoveredType": "Sound[]"
+      }
+    },
+    {
+      "file": "Scripts/2018/Configs/AudioConfig.cs",
+      "class": "AudioConfig",
+      "field": "brawlerSounds",
+      "oldType": "object",
+      "newType": "BrawlerSounds[]",
+      "evidence": {
+        "typeCandidates": {
+          "BrawlerSounds[]": 1
+        },
+        "typeTreeType": "BrawlerSounds",
+        "byteSize": -1,
+        "recoveredType": "BrawlerSounds[]"
+      }
+    }
+  ]
+}

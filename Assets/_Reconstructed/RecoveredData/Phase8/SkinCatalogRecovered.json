@@ -1,0 +1,5576 @@
+[
+  {
+    "brawler": 0,
+    "name": "Shelly",
+    "rarity": 0,
+    "configSkinCount": 4,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -5558339315651026936
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 3243095360128946163
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 5095176500602717577
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 452791927191424927
+        },
+        "skinAccess": 1,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_shelly_15f881975f0cad23a715918e2807b8a9.bundle",
+    "prefabSkinCount": 4,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 3689657505391121923
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 1712524338497328643
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -3888875151925960479
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -2273746651074587133
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 7036535407016154627
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 3637216529015349117
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 7649565134463440387
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 1958924488108938755
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 4460621314946034911
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 3193283953683600899
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 6943014062191613443
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -2775700453330698810
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 1,
+    "name": "Nita",
+    "rarity": 1,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 1838908002218094116
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 8305613303984127173
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 1535443484292091374
+        },
+        "skinAccess": 1,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_nita_ffa64f1330b7bc88f8cda6040a191a48.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 269514224998101572
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -6852101283117780412
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -5648586802186452815
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 269514224998101572
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -6852101283117780412
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -5648586802186452815
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 269514224998101572
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -6852101283117780412
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -5648586802186452815
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 2,
+    "name": "Colt",
+    "rarity": 1,
+    "configSkinCount": 5,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 6174622920821063700
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 3893225163527488048
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 7304237146401934223
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 3301683220648155514
+        },
+        "skinAccess": 1,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 4390129993349927906
+        },
+        "skinAccess": 1,
+        "currentEvent": 1
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_colt_aff59a57db465b38a6e00b715d66b57c.bundle",
+    "prefabSkinCount": 5,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -8426919682125941286
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 3828911145524442586
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -1386873182848655395
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 7466544144069459624
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -1096697102546788157
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -5910136241954900518
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -890246482867341862
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -1386873182848655395
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 7466544144069459624
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -5142340285243694678
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 809642420700624346
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 4033434256761927130
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -1386873182848655395
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 7466544144069459624
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -1729378683909830758
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -802939656660732454
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -4202720759369976358
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -2649013701820556977
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 7995487713275283997
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -4933693276513528790
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -2894631907561196070
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -8809952985946147366
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -3474229871123337494
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 2357164633567184124
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 3810620342844286719
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 3,
+    "name": "Bull",
+    "rarity": 1,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -2401977575260152807
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -87118158371340323
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 3343832813296453499
+        },
+        "skinAccess": 1,
+        "currentEvent": 1
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_bull_70375bf650d6d5345148083df269da73.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 5151003667009613609
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 2802584603376004905
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -208929039955553649
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 9103306439603503317
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -3809543796546292159
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -3272059692860526807
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -7802292764248395991
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -208929039955553649
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 6873795923895723313
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -1595254662607875340
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -9157355096714793175
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -8068507045779362007
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 4076036599675698083
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -1392785029025812365
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 4863881990110951139
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 4,
+    "name": "Brock",
+    "rarity": 1,
+    "configSkinCount": 2,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 5753096245400933325
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 3545499205592437201
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_brock_c57a62e1af7d93797db8865787e99b66.bundle",
+    "prefabSkinCount": 2,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 5721585613239741911
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -3951454390607417897
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -8014438919089076571
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 6686499569238207959
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 9161875457127869911
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 6989841007432756141
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 5,
+    "name": "Jessie",
+    "rarity": 2,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -5953074539193995133
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -3976111646469469039
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 3032795407155047113
+        },
+        "skinAccess": 1,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_jessie_900728200d63aa1680f717085f36748a.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 2983357646980536257
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -6205935674420471871
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -5499592514220499747
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 7678233649919031414
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -6496002847060278850
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -4202367827453847615
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -813052969289885759
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -248773866959647015
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -3689443206952788664
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 3777246650710009324
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -8314206477914908735
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -1027522735344101439
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -2953915060305142644
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 2446045074781945360
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 9139961047013377829
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 6,
+    "name": "Dynamike",
+    "rarity": 2,
+    "configSkinCount": 4,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 5969064387206539768
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -8787440953786723435
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 6740149265938957738
+        },
+        "skinAccess": 1,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 2913758143937466898
+        },
+        "skinAccess": 1,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_dynamike_0392a38eea6637b7c4f88dc1b2c3155e.bundle",
+    "prefabSkinCount": 4,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 3089356655947544489
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 5146955978817927081
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 3536359210424891417
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 2598981683373863451
+        },
+        "material": {
+          "fileId": 2,
+          "pathId": -3691202623639112688
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -5173219660600903767
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 891838500864063401
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 3536359210424891417
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 2598981683373863451
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 399818390206221619
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 5356934250281629609
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -2923268297512323159
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 3536359210424891417
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 2598981683373863451
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 6446133302781613740
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 6499496161835743145
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -5718369213435480151
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 1855090594674482755
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 3909028478863809454
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -5473723163932858560
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 7,
+    "name": "Bo",
+    "rarity": 3,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -8123180847950817345
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 7619919712960548997
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -2591190208645655628
+        },
+        "skinAccess": 1,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_bo_e8a8b31da6e4b7dfc13e9fadb32f96a2.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -1904422532836132373
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -1323079480008738325
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 3638004196289855868
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 7611129164196077573
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -894694140510829154
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -6799478221951895061
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -8561499640589420053
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 3638004196289855868
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 7611129164196077573
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -1508814683258883759
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -1636446471753532949
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -4381700354355791381
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 4693482369044613766
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 7189542124124657868
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 4601898279924689939
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 8,
+    "name": "El Primo",
+    "rarity": 1,
+    "configSkinCount": 4,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 266553061250070764
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -7625157879425135073
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 7804932084578880076
+        },
+        "skinAccess": 1,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 5851320804391697289
+        },
+        "skinAccess": 1,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_primo_ac11cd9b7eed5187f46ecb372a76ce83.bundle",
+    "prefabSkinCount": 4,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -2497436704042050620
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -7167782546358789180
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 7591164808959302596
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 3211657651406162784
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 6201189637026339021
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 99665113481185933
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 8192431120810843076
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 8583144118173703108
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": -6255530744010630204
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 6032015246462586159
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -7377404537727601809
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 1929783423889869777
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -4183746159913264188
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 6120009138624732100
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": -8745208943342445628
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -5657575975759052961
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 8247846332410797877
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -4631399414146745438
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 4270672392708955076
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -8430907401680249916
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": -2094002488558412860
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -5657575975759052961
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 8247846332410797877
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 784830482587710572
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 9,
+    "name": "Barley",
+    "rarity": 1,
+    "configSkinCount": 2,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 6604299892044239534
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -3209356823823607403
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_barley_8eb3b5824fc4c851a0d574e646b1cb78.bundle",
+    "prefabSkinCount": 2,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -2692061202933418016
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -4885506838446999584
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 6064223182872726915
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -7081972757257652256
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -5882262150169495584
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -3391374680883290440
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 10,
+    "name": "Poco",
+    "rarity": 1,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -8174133365718330098
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -4820199648140415802
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -7205896360482906000
+        },
+        "skinAccess": 1,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_poco_5c5e8c45acf2a3f20cd2bf57c6a0d324.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 2387201335263185572
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 8787890754813381284
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -2896585784046801699
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -2522996188446698139
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 382677141108293057
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 3440783169390398116
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 9210324190368254628
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -2896585784046801699
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -2522996188446698139
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 3951923544435306588
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -4611864836287608156
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 4206332568600005284
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -2896585784046801699
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -2522996188446698139
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -5153972788006852555
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 11,
+    "name": "Rosa",
+    "rarity": 1,
+    "configSkinCount": 2,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 5181172045333148456
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -4226542578565820245
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_rosa_d13932521940a5aefdaf145b089cf914.bundle",
+    "prefabSkinCount": 2,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 4163718218188650031
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 4330785341895538223
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 6499544047335832827
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -9153401587186928081
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -477241355101669841
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -3201104183016718690
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 12,
+    "name": "Rico",
+    "rarity": 2,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 6151258043909209792
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -5419569430970417582
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 8847566226576795039
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_rico_b40020b78328e891957627102156000d.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 6331280574811919021
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 7110635006915105453
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 7041960085176706407
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 9080065680387204699
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -7958679017883059994
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 1789453039828587181
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 1428861690124227245
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 7041960085176706407
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 9080065680387204699
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 1724045688151961363
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 4032269904680178349
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -6102536032597781843
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 3222345375891546698
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 2903605043270567572
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -8906177155073360728
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 13,
+    "name": "Darryl",
+    "rarity": 2,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -2529407850121560823
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -6520260660637468314
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -5113566747757131201
+        },
+        "skinAccess": 1,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_darryl_92bdd3040129d955d234dc0737037afa.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 5315582835214764721
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 3323870795626957489
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -5670242989709172839
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -5969843381997680372
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -2414839874116946017
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -8535820532085634383
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -3218350801857951055
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -5670242989709172839
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -5969843381997680372
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 657854345230402036
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -2960146496108770639
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 4679688805444995761
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 3066042098676517655
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -7441023509984250890
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 3382220241893188009
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 14,
+    "name": "Piper",
+    "rarity": 3,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 1382717042848682847
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -5383287684871643583
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 941099806297987509
+        },
+        "skinAccess": 1,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_piper_23c90efd7dc4f08ddb762a2493991e7d.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -6830555459537702102
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 6838475586959536938
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -976497117797894934
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 5013446331063957753
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -9138234938440145204
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -5647453399096724694
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -926213900120132822
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -976497117797894934
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 5013446331063957753
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 3136599395000278936
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -7218090325257456854
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 2594763884325270314
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -976497117797894934
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 5013446331063957753
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -5518555187943217398
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 15,
+    "name": "Leon",
+    "rarity": 5,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -3678388506665762642
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 1192852368220841159
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 4988876660136629496
+        },
+        "skinAccess": 1,
+        "currentEvent": 1
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_leon_f509ab7237d061887171598b502d7843.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -4358466041805058374
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 3196427514533990074
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -5571041120276727725
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 4534594096047947789
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 37421117015943221
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -8416389765412598086
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 707340100267822778
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -5382248120798994343
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 6459077702783756615
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 4699544506303529339
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 8010557719926492858
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 6226909723000786618
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 91546652947242208
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 5372407512089545123
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -7542077784502948628
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 16,
+    "name": "Spike",
+    "rarity": 5,
+    "configSkinCount": 6,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 5779410693365198238
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 3792270834230660913
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -4674901885689814023
+        },
+        "skinAccess": 1,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -6387672268765496546
+        },
+        "skinAccess": 2,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -4682616634131732713
+        },
+        "skinAccess": 2,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -596645198811766805
+        },
+        "skinAccess": 2,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_spike_90d1f894ceb07d21295f2b633a373737.bundle",
+    "prefabSkinCount": 6,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 4080493762096403735
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -3027015696368397033
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 2210476829173054271
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 6353245790066280770
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -5514244195327617655
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -4366550586124593897
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -8279898507259931369
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 2210476829173054271
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 6353245790066280770
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 2902671695658683781
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -8025582280325327593
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -6027579305598970601
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 1289694518518480452
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -1724396439369987871
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -3363705864389700891
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -7822953877288774377
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 419372383285024023
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -8047533091117772532
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 5684433188395319308
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 4324361718177531918
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -7822953877288774377
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 419372383285024023
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -8047533091117772532
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 5684433188395319308
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 3515767240265743789
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -7822953877288774377
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 419372383285024023
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -8047533091117772532
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 5684433188395319308
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 364112254125044310
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 17,
+    "name": "8-Bit",
+    "rarity": 2,
+    "configSkinCount": 2,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -7559856185001471557
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -4730031507134837631
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_8-bit_4efe23ef01a68fcf0799b228f1e0c4b9.bundle",
+    "prefabSkinCount": 2,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -3368192254417659879
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 4312368690862397465
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 7513577401835261265
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 3679793400219998233
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -4438281175374456807
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -6308404051550316052
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 18,
+    "name": "Edgar",
+    "rarity": 3,
+    "configSkinCount": 2,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 7045015412744562521
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -4349875014464645217
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_edgar_12a128dd09b87ecca08e934f0a4a9695.bundle",
+    "prefabSkinCount": 2,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 7828261289698013826
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 7411733137009422978
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 3791255068147513912
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 7526503576763037366
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -2206682455230448514
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 6845788074833949314
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -3003748348451409278
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 8700027433998241404
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 8828312284221859396
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 423278014749814542
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 19,
+    "name": "Crow",
+    "rarity": 5,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 4671977332626494750
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -4601362126490411724
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 6209124739840967848
+        },
+        "skinAccess": 1,
+        "currentEvent": 1
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_crow_0f2d4baf51e36737850df480868940af.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 6143104881735046998
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 3347441762970769238
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -2119828572087294127
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -7836920175447693964
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 208938369050690206
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -2302983322633103530
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 1716969671463278422
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 1062970727126631996
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 5950865605630802548
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -3986744344413521429
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 5602833494438254422
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 5817182626875250518
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 3979776863159152469
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 5279434670946351668
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 1260329216699643737
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 20,
+    "name": "Mortis",
+    "rarity": 4,
+    "configSkinCount": 2,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -434269382473675619
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -6054245323380643125
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_mortis_da7bc3147b261572f849cf14c11455e2.bundle",
+    "prefabSkinCount": 2,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 8604796104386484986
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 2293397254216424186
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 4062071473090886950
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 6289904357318794101
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -382116536618158662
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 1451295099970657018
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 7282585563042355962
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -546194908941020141
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 3966254506929564230
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -1764420216089267312
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 21,
+    "name": "Kit",
+    "rarity": 5,
+    "configSkinCount": 2,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 3063494770601326255
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -5031228017641634600
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_kit_d079eb299dd1b28ebb3b235cd82ac518.bundle",
+    "prefabSkinCount": 2,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -761197120251807594
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 1111062006957160598
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 3088025472504182934
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 7963028819235993640
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -7637902512912666626
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 2081221992660267428
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -8943058542332266346
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -1161988857304041322
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 1678591460486887574
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -8075975601782950640
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 4625499261913027226
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 4545219630126493984
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 22,
+    "name": "Surge",
+    "rarity": 5,
+    "configSkinCount": 2,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 5850346174542884183
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 7558011378290259725
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_surge_f81cee558c01339593857e88159997fb.bundle",
+    "prefabSkinCount": 2,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -6685264231824605614
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 312517664219610706
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": -7754728950010593710
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 5922372529851801135
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -1835813351898216403
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -9115651290633223548
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 1219993970008407634
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -4857770310595494318
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": -4434862547536822702
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 2132953734590105888
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -1835813351898216403
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -153057220227141708
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 23,
+    "name": "Kenji",
+    "rarity": 5,
+    "configSkinCount": 2,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -4157711781758391721
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -4023782846741470777
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_kenji_2afedf9b727a068dd9f4ef9098466aca.bundle",
+    "prefabSkinCount": 2,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 1142393956748116697
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -7070042268545957159
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 7217377663232393945
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -1905850957560124378
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 1240030422155831342
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 3194984643869342046
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -6120323670589422887
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 8257124978660491993
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 1432682537407890137
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -1905850957560124378
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 1240030422155831342
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -5048873042840196855
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 24,
+    "name": "Buzz",
+    "rarity": 4,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -6078922545552584634
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -5258456300390595690
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -6758462193043937631
+        },
+        "skinAccess": 1,
+        "currentEvent": 1
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_buzz_45bad5ffcfd526784586f6aba91a614f.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -3171774586383439504
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 3051234507531938160
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -5378676279263067209
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 3753918836780483052
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 4917119091993936007
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -8834676657841313424
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -8360799012070954640
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 5919046817740860505
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -6177243534607076846
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -2147021383629547899
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -2331922532008531600
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 1788052878950852976
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -1910249252281551473
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 317011785533619167
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 8037508938433994536
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 25,
+    "name": "Ruffs",
+    "rarity": 4,
+    "configSkinCount": 2,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 389303977131540689
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 1844304627135371381
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_ruffs_89a44b209936552f054ac9fc483aaf26.bundle",
+    "prefabSkinCount": 2,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -6351420750642048098
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -2121794804335537250
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 1613775449908281704
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -977352108944424285
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 1166658718548041269
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -5517066944839248994
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -6900253780300688482
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 4049282816036988154
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -7830463778418147446
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -6172631471134168318
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 26,
+    "name": "Berry",
+    "rarity": 3,
+    "configSkinCount": 2,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 3302626618962135567
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 9157810594069509449
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_berry_806f006b9fae6678c5784ecea6a12368.bundle",
+    "prefabSkinCount": 2,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -8414836836787938928
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 3339860161374067088
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -7223750946577007208
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -6893457458495377934
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -3643894545655679811
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 5763128250962942352
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -3521255227966940784
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 7014537290020458198
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -8469742900454412734
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 6820021595138948925
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 27,
+    "name": "Penny",
+    "rarity": 2,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 2118723054937115389
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 6901426023885955480
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 1265329787858722298
+        },
+        "skinAccess": 1,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_penny_0e311059581f2aba679e6df9828d805a.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -7815585408598479276
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -701739007149805996
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -9023554297994835254
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 8198012627004524664
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 6064852481074904189
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 8494733032430038612
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 3254844295844326996
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -2491314142999975860
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 6003432995913087309
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -456456820278223929
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 2879981547442597460
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -6235283290765726124
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -2174414445077393463
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -6747122595384194776
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -1952233562013128707
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 28,
+    "name": "Grom",
+    "rarity": 3,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 651970320006806893
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 8972402244119832045
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -8065384136778564567
+        },
+        "skinAccess": 1,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_grom_75764ccad58343aee7e95223f330d17c.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 8376636134774976023
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -1677927757704221161
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -4340215917308818444
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -9052521765458623440
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 6304052868818499059
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 5603674220670856727
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 3514541227511229975
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 2645208720327129958
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -2299842786891072490
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -7530914372642628031
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -7632387908284535273
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -4210763669625852393
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 225445316709375983
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 9104316620284321022
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 6698593876370767249
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 29,
+    "name": "Pam",
+    "rarity": 3,
+    "configSkinCount": 4,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 1638712729200798746
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -905658512550456544
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 4545368764890944925
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -3719662304606779207
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_pam_748e9990ffc75c1cc5f43c6216980706.bundle",
+    "prefabSkinCount": 4,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 1949194805746548379
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -6818845569603584357
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 922849197498879282
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 3061747881418734287
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 3933508850979866849
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 8643550221200408219
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -2489244283424588133
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -2547046397071135504
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 3570131851190683154
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -7595270417625375572
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 8907367000241028763
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 9177754320073932443
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 3480385025511487142
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -608702837715234222
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 8219695048742601762
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -9101872786735087973
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 5858570253791280795
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 8923870007741900316
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 7581293806013355574
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 1525809349563810266
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 30,
+    "name": "Gene",
+    "rarity": 4,
+    "configSkinCount": 2,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 7134668511385043408
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 4565407393217285066
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_gene_9fc23de35fd62634b8dc03917a0fe2ca.bundle",
+    "prefabSkinCount": 2,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 1924395537716756605
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -6502342181255888771
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -3896102795133120693
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -2982041334510781621
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 7250962408870367384
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 3237063478527344765
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 3467719727231680637
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 4925766909251090699
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -5540262316311395775
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 1650498506993454938
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 31,
+    "name": "Gray",
+    "rarity": 4,
+    "configSkinCount": 2,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 763153175131529708
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -190421320516769575
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_gray_c6d13f6c39e628a556fd07b53e9595fa.bundle",
+    "prefabSkinCount": 2,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 5994723316562965496
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 5318110296467354616
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 1124012549558219768
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -1680566202343911370
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 8063712637239925745
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 2596638255488759268
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 7650810936433292280
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 2667285482244715512
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 5317913388435026936
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -1680566202343911370
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 8063712637239925745
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 1299715615023636016
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 32,
+    "name": "Mandy",
+    "rarity": 3,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 6174971221752480409
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -8825144626061922614
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -9163921609385465649
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_mandy_866fea30187a0bd9abe75dfa572ffc8c.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -2388938948933203598
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 7964224052268288370
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -433230357560186177
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -9077343545644490218
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 5241138898560074143
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -4087695865092322958
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 5043902529452296562
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -7387515022376358192
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 9220028013968867349
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -7225144309267641996
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 1696250850672691570
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 8386560877583780210
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -1583053213403156760
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 2518841923316496302
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 4866991381273706469
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 33,
+    "name": "Gale",
+    "rarity": 3,
+    "configSkinCount": 6,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 5489075927888878437
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -28552688928513652
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -96953866354612957
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 1204066105685209831
+        },
+        "skinAccess": 2,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -8496380967342092934
+        },
+        "skinAccess": 2,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -8356385924452366340
+        },
+        "skinAccess": 2,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_gale_aff886445f25eea683595308ba4594ad.bundle",
+    "prefabSkinCount": 6,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 2243602509954561506
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -5369716332897683998
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -8798582027659986412
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 2329819496880292911
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -2628677066723895267
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 7911459448946701794
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 2192077329827116514
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -519021832913517661
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -2740685322946919526
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -1321425719093955673
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -2686777805272042014
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 8035837974620747234
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 7121123299360600682
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -7768762262368091015
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -1190302484341534614
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -6930926939003079198
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 5794184564992194018
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -4696846078047259947
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 7562976354876189528
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 7719630650791902844
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -6930926939003079198
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 5794184564992194018
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -4696846078047259947
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 7562976354876189528
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 1555278853871505981
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -6930926939003079198
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 5794184564992194018
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -4696846078047259947
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 7562976354876189528
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 1553592266787209275
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 34,
+    "name": "Lola",
+    "rarity": 3,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -742313246586111892
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 4625871212895493585
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -1516843807862893653
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_lola_b61d590bd2afd36ef5394cb7b4de4694.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 3466311190893312217
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 7436054928544446681
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 619947848282633817
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 2129549924944274358
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 2459884834335732556
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -3164299386925532967
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -7007754262734685991
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 183098260774798565
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 1525680588608456685
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -3729191181697202104
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 4172735192072534233
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -8999581528640767783
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 4494414887731543891
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -3283313199082122629
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 8560760301711219878
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 35,
+    "name": "Colette",
+    "rarity": 3,
+    "configSkinCount": 6,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -8430282464943741226
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 3727717544843448886
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -671282589375020407
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -1900164362458789103
+        },
+        "skinAccess": 2,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -491489019961924907
+        },
+        "skinAccess": 2,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 598166029562314808
+        },
+        "skinAccess": 2,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_colette_b766c0835dce746fae10c1db8411c43e.bundle",
+    "prefabSkinCount": 6,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 7718441349153211388
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -2164785126712753156
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -3657907892505965868
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -8263044040908127146
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 4074630523339770918
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -4224853157829032964
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 3991360217742689276
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -9093934885155552649
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -3335618463729912547
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 2171544390428721888
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -6942274535618395140
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -6016003293201316868
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -6109230099726387315
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -4208823023118908787
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -2942833317398177038
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 1217276330660054012
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 8197229232699786236
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 7770915499073427752
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 2414533367468098989
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 4423737960010060660
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 1217276330660054012
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 8197229232699786236
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 7770915499073427752
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 2414533367468098989
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -6218915558874515516
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 1217276330660054012
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 8197229232699786236
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 7770915499073427752
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 2414533367468098989
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -6595390624161788057
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 36,
+    "name": "Griff",
+    "rarity": 3,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -4366871620941968633
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -252830915558453496
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 8042825429487194944
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_griff_4b777c380c34743566db974e9d297e43.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 7180027920734168434
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -229567817122306702
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 704317445652114748
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -2509941283465465688
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 1634185585368086892
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -6882802928077888142
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 611032731121755506
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 4726026792625414117
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -8413337533578921891
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -7205766813910368616
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 3964938754157454706
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -4262020424583338638
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 2899953597199947074
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 6349807454664295042
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -8951573172339169795
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 37,
+    "name": "Willow",
+    "rarity": 4,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -3959841141288527984
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 2588434726734547906
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -5227316580826347102
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_willow_d974c061866e27d3ebfaae50197c2001.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 4304986810894528425
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 2632683828219424681
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 4809325662456408811
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -7731293888061251336
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -8974520413459257452
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -6093562976465375319
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -4888449630605594711
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 7658893197694886109
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 3826960216976953201
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -1703377534961315461
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 7706190893512798121
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -4391907267526905943
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 7408307928237209042
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -6831971435226269259
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -8531107406348958632
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 38,
+    "name": "Starr Nova",
+    "rarity": 4,
+    "configSkinCount": 1,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -9088908466073689899
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_starrnova_18d9f5c60dcaac72e5f567dc080324eb.bundle",
+    "prefabSkinCount": 1,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -5524642844646814684
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 3315778239671192612
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 192838867024360129
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -1104056668360395194
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 3390068265967808988
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 39,
+    "name": "Otis",
+    "rarity": 4,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 7778708749774000215
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -813245277537475419
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 3689590685043414399
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_otis_dfb810753bb39ff7c25187181ce7816a.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -5061536822640581925
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 5813620673699963611
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 6143740091544273170
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -3764226130252533253
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 8553339639687066277
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 3839812008004674267
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -2150277175303413029
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -3163234614863589863
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 818704113964228684
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -7234526791353000046
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -5975051504413973797
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 2653405420145992411
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 5894916517292069199
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -8471771863196032713
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 2199194490504766928
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 40,
+    "name": "Eve",
+    "rarity": 4,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -3562441454856784563
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 7858064643272159717
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 2872718288327656745
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_eve_8f033d8a189c232401c1951400c33445.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 1288701746489901780
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -2412719013942869292
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -7377350781594514241
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 2581961243837916935
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 946606882742619009
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 2657689141467857620
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 6550775203121906388
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -5221885440101248840
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -5411051510497090443
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 7217645877571657595
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -7456959604426358060
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 5816715135230919380
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 7012623126821583295
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 2121392716602631874
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 4624841058658391043
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 41,
+    "name": "Sandy",
+    "rarity": 5,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -8316999301917459033
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -4487426018998311757
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -6005320441104647072
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_sandy_9e0bc69dd6b643990c0ea329e1e3f0d9.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -6587488721851258220
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 348281679772314260
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 2404180044692411624
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 5418907364442835630
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 6306488317474702831
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -6050696830657959276
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 4784289476843793044
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 7294293991274233811
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 73412516519156806
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 8210000681078525032
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 2889859063272434324
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 2816744447796832916
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -2183499480654507189
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -7492811201888274093
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 9112210641953772343
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 42,
+    "name": "Stu",
+    "rarity": 3,
+    "configSkinCount": 6,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 6974430204000217386
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 2605743723478080719
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -5368038087308590165
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -5230097383443140162
+        },
+        "skinAccess": 2,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 3828117100073810639
+        },
+        "skinAccess": 2,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 4547591493017020983
+        },
+        "skinAccess": 2,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_stu_d3657faee2eb20e5c853d7d3b07a05cf.bundle",
+    "prefabSkinCount": 6,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 7497529367483042348
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 854429721615059500
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 5626447996748987404
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 943091914492085844
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -81203910417280736
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -7725130740826650068
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 5912699409396320812
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -3625327726972282043
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -9070616271419314204
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 2855198680735901490
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 6997265162740746796
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -6149277010252608980
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 431906080177793924
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 1180780012970544661
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 4838628491015694384
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -6408785868925646292
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -7743610027814827476
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -6907691899669701538
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 9145029325714202436
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 944792793665124503
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -6408785868925646292
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -7743610027814827476
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -6907691899669701538
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 9145029325714202436
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 6425759209014262716
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -6408785868925646292
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -7743610027814827476
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -6907691899669701538
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 9145029325714202436
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -4048353026741592623
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 43,
+    "name": "Tara",
+    "rarity": 4,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 4950641456411594817
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 2738693580383355047
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -8407739724251168862
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_tara_282e0352209e1833e8fe4f98fafb735b.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -8715660550835428448
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 6142627124092576672
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 1518689073749364096
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 3387172876242441408
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -678302717491955411
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 3276230752188474272
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 966249213610992544
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -1490780363695378264
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -302226734496496896
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -5466268351335207544
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -3156631623521754208
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 8961197698600969120
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 2283928008229938792
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 3575370964138333598
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 3458735475613690640
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 44,
+    "name": "Maisie",
+    "rarity": 3,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 7547234924091396399
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 3963950649944557743
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -6585976667870657106
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_maisie_85fe4a3399b741a02b84329fd8ccfe22.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -8953137258030323515
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -2748607135803070267
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -2497828070661319391
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 334225277428832566
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -5160630557935447516
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -4239967489177311035
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 6078949359715657925
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 6230427738731342824
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -6868185296119407752
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 1488795391717989395
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 8090743094039914693
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 2990775892837640389
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -4971243560577588955
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -2787003771162054305
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 8934363800082893443
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 45,
+    "name": "Meg",
+    "rarity": 5,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -4786645711193995336
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -811314106656101648
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 7686993987486048315
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_meg_b2a837ddb8c480918bafc0be21b63a1a.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 7030663849251975389
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 2559682449798869213
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -7162825823340630076
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 1377127876708399134
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -2494636417787827895
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -2781031300910731043
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 6421934454433132765
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -8747133615166521961
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -4035511970457588060
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -9154819417029315486
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 7174056486910439645
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -4632506674801987363
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -144615119422616226
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 4265206983180030084
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -5445654260552105388
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 46,
+    "name": "Jacky",
+    "rarity": 2,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 5634096096572781218
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 8674946155149811651
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 6245009970223770438
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_jacky_b345064fd50349daadb011c3d5e84fb9.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 664876870986314661
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -9134388254851386459
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -6936989712764023547
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -5281480993560031504
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 7537415097667128855
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -1983119866063211611
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 123413406502695845
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 8228164070408943845
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 2156954744208608117
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 4060031351290463186
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 4888460745588290469
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 7517187734319936421
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 2389898236011077104
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 6841972320768944532
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -8203240060156811210
+        }
+      }
+    ]
+  },
+  {
+    "brawler": 47,
+    "name": "Doug",
+    "rarity": 4,
+    "configSkinCount": 3,
+    "configSkins": [
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -5829758285253003718
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": 8159460438189380805
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      },
+      {
+        "image": {
+          "m_FileID": 0,
+          "m_PathID": -2897309739803644754
+        },
+        "skinAccess": 0,
+        "currentEvent": 0
+      }
+    ],
+    "bundle": "defaultlocalgroup_assets_doug_dab3e0208971774264fbe016ae3ac0ce.bundle",
+    "prefabSkinCount": 3,
+    "prefabSkins": [
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": -2737720090082355391
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": 4242543291006375745
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 1852559958770071802
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": -1730449040145383662
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 2155495852356602290
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 5528740802730841921
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -6301516433984727231
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": 4478286395277289926
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 7201159900843829449
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": 2676726158993961543
+        }
+      },
+      {
+        "skin": {
+          "fileId": 0,
+          "pathId": 8276451841668405057
+        },
+        "root": {
+          "fileId": 0,
+          "pathId": -3514082899359115455
+        },
+        "rootRename": {
+          "fileId": 0,
+          "pathId": 0
+        },
+        "animatorController": {
+          "fileId": 0,
+          "pathId": -6815143769491893182
+        },
+        "avatar": {
+          "fileId": 0,
+          "pathId": 8916702321725728670
+        },
+        "material": {
+          "fileId": 0,
+          "pathId": -2735801293150347707
+        }
+      }
+    ]
+  }
+]

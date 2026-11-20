@@ -1,0 +1,1 @@
+using UnityEngine; namespace YG.Example { public partial class DebugInterstitialAdv:MonoBehaviour { public object timerText; float elapsed; private void Update(){elapsed+=Time.unscaledDeltaTime;RecoveredCompatibilityPrimitives.SetText(timerText,"Interstitial ready in "+Mathf.Max(0,60-Mathf.FloorToInt(elapsed))+"s");} }}

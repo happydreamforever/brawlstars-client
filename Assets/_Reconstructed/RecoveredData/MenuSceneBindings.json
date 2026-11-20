@@ -1,0 +1,53 @@
+{
+  "unityVersion": "6000.3.9f1",
+  "sceneObjects": 93786,
+  "gameObjects": 22313,
+  "monoBehaviours": 27947,
+  "bindings": [
+    {
+      "className": "ConfigHolder",
+      "pathId": 69872,
+      "gameObjectName": "ConfigHolder",
+      "fields": {
+        "brawlersConfig": {
+          "fileId": 5,
+          "pathId": -2373666225153475701
+        },
+        "playerNames": {
+          "fileId": 6,
+          "pathId": -6306703096234954618
+        },
+        "starrDropConfig": {
+          "fileId": 7,
+          "pathId": 8502298942314470535
+        },
+        "boxConfig": {
+          "fileId": 8,
+          "pathId": 9104334390850462736
+        },
+        "audioConfig": {
+          "fileId": 9,
+          "pathId": 2156475020915132261
+        },
+        "questConfig": {
+          "fileId": 10,
+          "pathId": -8778213815006017744
+        },
+        "gameModesConfig": {
+          "fileId": 11,
+          "pathId": -4888498464196997183
+        },
+        "mapsConfig": {
+          "fileId": 12,
+          "pathId": 5592654254955501779
+        }
+      }
+    },
+    {
+      "className": "CurrenciesController",
+      "pathId": 69873,
+      "gameObjectName": "ScriptHolder",
+      "fields": {}
+    }
+  ]
+}

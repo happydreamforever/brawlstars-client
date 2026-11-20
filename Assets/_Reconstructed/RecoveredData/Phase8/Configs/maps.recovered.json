@@ -1,0 +1,1234 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 5492741544062840517
+  },
+  "m_Name": "MapsConfig",
+  "mapObjects": [
+    {
+      "name": "Player",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": -5764693226068287905
+      },
+      "location": 0,
+      "gameMode": -1,
+      "type": 48
+    },
+    {
+      "name": "Friend",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": 3155459563486828762
+      },
+      "location": 0,
+      "gameMode": -1,
+      "type": 49
+    },
+    {
+      "name": "Enemy",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": -6517179538593928557
+      },
+      "location": 0,
+      "gameMode": -1,
+      "type": 50
+    },
+    {
+      "name": "Player Spawn Point",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": -7059252006249076902
+      },
+      "location": 0,
+      "gameMode": -1,
+      "type": 60
+    },
+    {
+      "name": "Enemy Spawn Point",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": 8768493118367589386
+      },
+      "location": 0,
+      "gameMode": -1,
+      "type": 62
+    },
+    {
+      "name": "Y (Football)",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": 4898418298019132664
+      },
+      "location": 3,
+      "gameMode": -1,
+      "type": 89
+    },
+    {
+      "name": "C (Football)",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": 3886790542308582700
+      },
+      "location": 3,
+      "gameMode": -1,
+      "type": 67
+    },
+    {
+      "name": "N (Football)",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": 8067499233897822809
+      },
+      "location": 3,
+      "gameMode": -1,
+      "type": 78
+    },
+    {
+      "name": "F (Football)",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": -8718035955177190080
+      },
+      "location": 3,
+      "gameMode": -1,
+      "type": 70
+    },
+    {
+      "name": "T (Dust)",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": -4555528418511963875
+      },
+      "location": 1,
+      "gameMode": -1,
+      "type": 84
+    },
+    {
+      "name": "F (Dust)",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": 3878053930210033350
+      },
+      "location": 1,
+      "gameMode": -1,
+      "type": 70
+    },
+    {
+      "name": "M (Dust)",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": 3293313876408464369
+      },
+      "location": 1,
+      "gameMode": -1,
+      "type": 77
+    },
+    {
+      "name": "W (Dust)",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": -4383396762031123892
+      },
+      "location": 1,
+      "gameMode": -1,
+      "type": 87
+    },
+    {
+      "name": "F (Mine)",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": 5907751911914566099
+      },
+      "location": 2,
+      "gameMode": -1,
+      "type": 70
+    },
+    {
+      "name": "M (Mine)",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": 3773620845344864656
+      },
+      "location": 2,
+      "gameMode": -1,
+      "type": 77
+    },
+    {
+      "name": "X (Mine)",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": -4887397450316574961
+      },
+      "location": 2,
+      "gameMode": -1,
+      "type": 88
+    },
+    {
+      "name": "4 (Showdown Crate)",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": -4532588860015000179
+      },
+      "location": 0,
+      "gameMode": 3,
+      "type": 52
+    },
+    {
+      "name": "Enemy Showdown",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": -1822173941354753602
+      },
+      "location": 0,
+      "gameMode": 3,
+      "type": 45
+    },
+    {
+      "name": "W (Mine)",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": -792546177138422335
+      },
+      "location": 2,
+      "gameMode": -1,
+      "type": 87
+    },
+    {
+      "name": "8 (Safe Enemy)",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": -4510362809582977946
+      },
+      "location": 0,
+      "gameMode": 4,
+      "type": 56
+    },
+    {
+      "name": "9 (Safe Friend)",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": 4670378582978150181
+      },
+      "location": 0,
+      "gameMode": 4,
+      "type": 57
+    },
+    {
+      "name": "8 (Hot Zone)",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": -5901241565834917959
+      },
+      "location": 0,
+      "gameMode": 5,
+      "type": 56
+    },
+    {
+      "name": "Y",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1635772719086113743
+      },
+      "location": 0,
+      "gameMode": -1,
+      "type": 89
+    },
+    {
+      "name": "I",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": 2484853598613544176
+      },
+      "location": 0,
+      "gameMode": -1,
+      "type": 73
+    },
+    {
+      "name": "N",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": -8166981882913977574
+      },
+      "location": 0,
+      "gameMode": -1,
+      "type": 78
+    },
+    {
+      "name": "C",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": 2981455801921120565
+      },
+      "location": 0,
+      "gameMode": -1,
+      "type": 67
+    },
+    {
+      "name": "6 (Brawl Ball)",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": -7059252006249076902
+      },
+      "location": 0,
+      "gameMode": 6,
+      "type": 54
+    },
+    {
+      "name": "7 (Brawl Ball)",
+      "gameObject": {
+        "m_FileID": 0,
+        "m_PathID": 8768493118367589386
+      },
+      "location": 0,
+      "gameMode": 6,
+      "type": 55
+    }
+  ],
+  "maps": [
+    {
+      "name": "Захват кристаллов (Выгодная позиция)",
+      "nameEN": "Vantage Point",
+      "nameRU": "Выгодная позиция",
+      "nameTR": "Bakış Açısı",
+      "nameES": "Punto de mira",
+      "nameDE": "Aussichtspunkt",
+      "type": 1,
+      "location": 2,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 1078562770221685272
+      }
+    },
+    {
+      "name": "Захват кристаллов (Роковая шахта)",
+      "nameEN": "Hard Rock Mine",
+      "nameRU": "Роковая шахта",
+      "nameTR": "Taş Madeni",
+      "nameES": "Mina rocosa",
+      "nameDE": "Mysteriöse Mine",
+      "type": 1,
+      "location": 2,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -7444551081421746389
+      }
+    },
+    {
+      "name": "Захват кристаллов (Кристальная аркада)",
+      "nameEN": "Crystal Arcade",
+      "nameRU": "Кристальная аркада",
+      "nameTR": "Kristal Macerası",
+      "nameES": "Arcade de cristal",
+      "nameDE": "Kristall-Arcade",
+      "type": 1,
+      "location": 2,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 3277681987929071959
+      }
+    },
+    {
+      "name": "Захват кристаллов (Затопленная шахта)",
+      "nameEN": "Flooded Mine",
+      "nameRU": "Затопленная шахта",
+      "nameTR": "Su Basmış Maden",
+      "nameES": "Mina inundada",
+      "nameDE": "Geflutete Mine",
+      "type": 1,
+      "location": 2,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 6260234467815274178
+      }
+    },
+    {
+      "name": "Захват кристаллов (Поганковая пещера)",
+      "nameEN": "Deathcap Cave",
+      "nameRU": "Поганковая пещера",
+      "nameTR": "Mantar Mağarası",
+      "nameES": "Setas indiscretas",
+      "nameDE": "Giftpilzhöhle",
+      "type": 1,
+      "location": 2,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 1984133292176048029
+      }
+    },
+    {
+      "name": "Захват кристаллов (Сувенирный форт)",
+      "nameEN": "Merch Fort",
+      "nameRU": "Сувенирный форт",
+      "nameTR": "Hediye Kutusu",
+      "nameES": "Fortaleza de souvenirs",
+      "nameDE": "Handelsfort",
+      "type": 1,
+      "location": 2,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -8440689283937727388
+      }
+    },
+    {
+      "name": "Захват кристаллов (Подрыв)",
+      "nameEN": "Undermine",
+      "nameRU": "Подрыв",
+      "nameTR": "Alt Maden",
+      "nameES": "Cueva subterránea",
+      "nameDE": "Erzgrube",
+      "type": 1,
+      "location": 2,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 8578091237347066564
+      }
+    },
+    {
+      "name": "Захват кристаллов (Холодильная камера)",
+      "nameEN": "Chill Space",
+      "nameRU": "Холодильная камера",
+      "nameTR": "Dinlenme Alanı",
+      "nameES": "Sala de ocio",
+      "nameDE": "Chillraum",
+      "type": 1,
+      "location": 2,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -9192478173485808329
+      }
+    },
+    {
+      "name": "Захват кристаллов (Озеро тьмы)",
+      "nameEN": "Dark Pool",
+      "nameRU": "Озеро тьмы",
+      "nameTR": "Karanlık Havuz",
+      "nameES": "Estanque oscuro",
+      "nameDE": "Dunkler Teich",
+      "type": 1,
+      "location": 2,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 6854053725891783363
+      }
+    },
+    {
+      "name": "Захват кристаллов (Алмазная пыль)",
+      "nameEN": "Diamond Dust",
+      "nameRU": "Алмазная пыль",
+      "nameTR": "Elmas Tozu",
+      "nameES": "Prismas de hielo",
+      "nameDE": "Diamantstaub",
+      "type": 1,
+      "location": 2,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -7962709642113129862
+      }
+    },
+    {
+      "name": "Захват кристаллов (Эхо-камера)",
+      "nameEN": "Echo Chamber",
+      "nameRU": "Эхо-камера",
+      "nameTR": "Yankı Dairesi",
+      "nameES": "Cámara de los ecos",
+      "nameDE": "Echokammer",
+      "type": 1,
+      "location": 2,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -3404302793000855283
+      }
+    },
+    {
+      "name": "Нокаут (Ущелье золотой руки)",
+      "nameEN": "Goldarm Gulch",
+      "nameRU": "Ущелье Золотой руки",
+      "nameTR": "Altın Kol Geçidi",
+      "nameES": "Barranco del brazo de oro",
+      "nameDE": "Goldarm-Schlucht",
+      "type": 0,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 4746600826096967554
+      }
+    },
+    {
+      "name": "Нокаут (Живописный утёс)",
+      "nameEN": "Belle's Rock",
+      "nameRU": "Живописный утёс",
+      "nameTR": "Belle'in Kayaları",
+      "nameES": "Roca de Belle",
+      "nameDE": "Belles Fels",
+      "type": 0,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -4662841216262837945
+      }
+    },
+    {
+      "name": "Нокаут (Концы с концами)",
+      "nameEN": "Ends Meet",
+      "nameRU": "Концы с концами",
+      "nameTR": "Darboğaz",
+      "nameES": "Malviviendo",
+      "nameDE": "Über die Runden",
+      "type": 0,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 971379668275647473
+      }
+    },
+    {
+      "name": "Нокаут (Компромисс)",
+      "nameEN": "Middle Ground",
+      "nameRU": "Компромисс",
+      "nameTR": "Orta Yol",
+      "nameES": "Término medio",
+      "nameDE": "Mittelweg",
+      "type": 0,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 3971076521681545572
+      }
+    },
+    {
+      "name": "Нокаут (Месть Луи)",
+      "nameEN": "Luis' Revenge",
+      "nameRU": "Месть Луи",
+      "nameTR": "Luis'in İntikamı",
+      "nameES": "Venganza de Luis",
+      "nameDE": "Luis‘ Rache",
+      "type": 0,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -2951342255618669343
+      }
+    },
+    {
+      "name": "Нокаут (Пылающий феникс)",
+      "nameEN": "Flaring Phoenix",
+      "nameRU": "Пылающий феникс",
+      "nameTR": "Alevli Anka Kuşu",
+      "nameES": "Fénix en llamas",
+      "nameDE": "Brennender Phönix",
+      "type": 0,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 3468869279796607419
+      }
+    },
+    {
+      "name": "Нокаут (Берег реки)",
+      "nameEN": "Riverside",
+      "nameRU": "Берег реки",
+      "nameTR": "Nehir Yatağı",
+      "nameES": "Ribera",
+      "nameDE": "Flussufer",
+      "type": 0,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -6905208606010896842
+      }
+    },
+    {
+      "name": "Нокаут (Бурные ключи)",
+      "nameEN": "Flowing Springs",
+      "nameRU": "Бурные ключи",
+      "nameTR": "Su Pınarı",
+      "nameES": "Manantial caudaloso",
+      "nameDE": "Sprudelnde Quellen",
+      "type": 0,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -835664647576046625
+      }
+    },
+    {
+      "name": "Нокаут (Место удара)",
+      "nameEN": "X Marks the Spot",
+      "nameRU": "Место удара",
+      "nameTR": "İşaretli",
+      "nameES": "Punto perfecto",
+      "nameDE": "Das X markiert das Ziel",
+      "type": 0,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 6619159176012180208
+      }
+    },
+    {
+      "name": "Зачистка (Проклятая ветвь)",
+      "nameEN": "Wicked Twig",
+      "nameRU": "Проклятая ветвь",
+      "nameTR": "Korkunç Dal",
+      "nameES": "Rama retorcida",
+      "nameDE": "Böser Zweig",
+      "type": 2,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 1642616213735108526
+      }
+    },
+    {
+      "name": "Зачистка (Неумолимый рок)",
+      "nameEN": "Infinite Doom",
+      "nameRU": "Неумолимый рок",
+      "nameTR": "Sonsuz Lanet",
+      "nameES": "Destino del infinito",
+      "nameDE": "Unendliches Unheil",
+      "type": 2,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 6193558463712212809
+      }
+    },
+    {
+      "name": "Зачистка (Территория кемпинга)",
+      "nameEN": "Camping Grounds",
+      "nameRU": "Территория кемпинга",
+      "nameTR": "Kamp Alanı",
+      "nameES": "Campamento",
+      "nameDE": "Campingplatz",
+      "type": 2,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -1612053325124693121
+      }
+    },
+    {
+      "name": "Зачистка (Стрельба по своим)",
+      "nameEN": "Friendly Fire: Off",
+      "nameRU": "Стрельба по своим",
+      "nameTR": "Dost Ateşi: Yok",
+      "nameES": "Fuego enemigo",
+      "nameDE": "Teamschaden: Aus",
+      "type": 2,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 8861392776020033361
+      }
+    },
+    {
+      "name": "Зачистка (Транслокация)",
+      "nameEN": "Translocator Exchange",
+      "nameRU": "Транслокация",
+      "nameTR": "Taşıyıcı Değişimi",
+      "nameES": "Translocación",
+      "nameDE": "Translokatorenaustausch",
+      "type": 2,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -319126409306132800
+      }
+    },
+    {
+      "name": "Зачистка (Рай для злодея)",
+      "nameEN": "Slayer's Paradise",
+      "nameRU": "Рай для злодея",
+      "nameTR": "Avcı Cenneti",
+      "nameES": "Paraíso destructivo",
+      "nameDE": "Paradies der Unholde",
+      "type": 2,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 7264501980808979034
+      }
+    },
+    {
+      "name": "Зачистка (Четверной урон)",
+      "nameEN": "Quad Damage",
+      "nameRU": "Четверной урон",
+      "nameTR": "Dört Kat Hasar",
+      "nameES": "Daño cuatriplicado",
+      "nameDE": "Quad-Schaden",
+      "type": 2,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -1577008178175816637
+      }
+    },
+    {
+      "name": "Зачистка (Производство специй)",
+      "nameEN": "Spice Production",
+      "nameRU": "Производство специй",
+      "nameTR": "Baharat Üretimi",
+      "nameES": "Producción de especias",
+      "nameDE": "Gewürzproduktion",
+      "type": 2,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 4785995066187026697
+      }
+    },
+    {
+      "name": "Столкновение (Двойная проблема)",
+      "nameEN": "Double Trouble",
+      "nameRU": "Двойная проблема",
+      "nameTR": "Çifte Bela",
+      "nameES": "Doble dilema",
+      "nameDE": "Doppelter Ärger",
+      "type": 3,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 6401294795315308444
+      }
+    },
+    {
+      "name": "Столкновение (Озеро мертвецов)",
+      "nameEN": "Skull Creek",
+      "nameRU": "Озеро мертвецов",
+      "nameTR": "Kafatası Deresi",
+      "nameES": "Arroyo Calavera",
+      "nameDE": "Schädelufer",
+      "type": 3,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 699449213592054021
+      }
+    },
+    {
+      "name": "Столкновение (Тысяча озёр)",
+      "nameEN": "Acid Lakes",
+      "nameRU": "Тысяча озёр",
+      "nameTR": "Asit Gölleri",
+      "nameES": "Lagos ácidos",
+      "nameDE": "Säureseen",
+      "type": 3,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -6338479906287442949
+      }
+    },
+    {
+      "name": "Столкновение (Вторжение на остров)",
+      "nameEN": "Island Invasion",
+      "nameRU": "Вторжение на остров",
+      "nameTR": "Ada İşgali",
+      "nameES": "Invasión en la isla",
+      "nameDE": "Inselinvasion",
+      "type": 3,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -386150603487424307
+      }
+    },
+    {
+      "name": "Столкновение (Знойный лабиринт)",
+      "nameEN": "Hot Maze",
+      "nameRU": "Знойный лабиринт",
+      "nameTR": "Sıcak Labirent",
+      "nameES": "Laberinto caluroso",
+      "nameDE": "Lavalabyrinth",
+      "type": 3,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -7579157813092770434
+      }
+    },
+    {
+      "name": "Столкновение (Опалённый камень)",
+      "nameEN": "Scorched Stone",
+      "nameRU": "Опалённый камень",
+      "nameTR": "Taş Taşkını",
+      "nameES": "Pedrusco chamuscado",
+      "nameDE": "Feuerfels",
+      "type": 3,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -1507695743383917892
+      }
+    },
+    {
+      "name": "Столкновение (Всё или ничего)",
+      "nameEN": "Feast or Famine",
+      "nameRU": "Всё или ничего",
+      "nameTR": "Bolluk ve Kıtlık",
+      "nameES": "Todo o nada",
+      "nameDE": "Alles oder nichts",
+      "type": 3,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -6377692292680274305
+      }
+    },
+    {
+      "name": "Столкновение (Двойная проблема)",
+      "nameEN": "Double Trouble",
+      "nameRU": "Двойная проблема",
+      "nameTR": "Çifte Bela",
+      "nameES": "Doble dilema",
+      "nameDE": "Doppelter Ärger",
+      "type": 3,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -2946023777232428802
+      }
+    },
+    {
+      "name": "Столкновение (Штольня)",
+      "nameEN": "Cavern Churn",
+      "nameRU": "Штольня",
+      "nameTR": "Mağara Arası",
+      "nameES": "Cueva profunda",
+      "nameDE": "Wirbelhöhle",
+      "type": 3,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 7344439175740448272
+      }
+    },
+    {
+      "name": "Столкновение (Дрифт в дюнах)",
+      "nameEN": "Dune Drift",
+      "nameRU": "Дрифт в дюнах",
+      "nameTR": "Çöl Yarışı",
+      "nameES": "Dunas",
+      "nameDE": "Dornendünen",
+      "type": 3,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -5252986055855397691
+      }
+    },
+    {
+      "name": "Столкновение (Горячая точка)",
+      "nameEN": "Ghost Point",
+      "nameRU": "Горячая точка",
+      "nameTR": "Hayaletli Bölge",
+      "nameES": "Punto fantasmal",
+      "nameDE": "Geisterfeld",
+      "type": 3,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 5209324612410968019
+      }
+    },
+    {
+      "name": "Ограбление (Тайник бандитов)",
+      "nameEN": "Bandit Stash",
+      "nameRU": "Тайник бандитов",
+      "nameTR": "Haydut Zulası",
+      "nameES": "Alijo bandolero",
+      "nameDE": "Banditenversteck",
+      "type": 4,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -6450787084896295627
+      }
+    },
+    {
+      "name": "Пороховой каньон (Ограбление)",
+      "nameEN": "Kaboom Canyon",
+      "nameRU": "Пороховой каньон",
+      "nameTR": "Bomba Kanyonu",
+      "nameES": "Cañón explosivo",
+      "nameDE": "Kabumm-Canyon",
+      "type": 4,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -5574208243287155157
+      }
+    },
+    {
+      "name": "Надёжное укрытие (Ограбление)",
+      "nameEN": "Safe Zone",
+      "nameRU": "Надёжное укрытие",
+      "nameTR": "Güvenli Bölge",
+      "nameES": "Refugio",
+      "nameDE": "Sichere Zone",
+      "type": 4,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 4827942412128236369
+      }
+    },
+    {
+      "name": "Морг GG (Ограбление)",
+      "nameEN": "G.G. Mortuary",
+      "nameRU": "Морг GG",
+      "nameTR": "G.G. Mezarlık",
+      "nameES": "Cementerio G. G.",
+      "nameDE": "G.G. Mortuary",
+      "type": 4,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -2445856178169774184
+      }
+    },
+    {
+      "name": "Причудливая изгородь (Ограбление)",
+      "nameEN": "Fancy Fencing",
+      "nameRU": "Причудливая изгородь",
+      "nameTR": "Çift Çitler",
+      "nameES": "Cerco lujoso",
+      "nameDE": "Zaunhauen",
+      "type": 4,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 3282961790900673258
+      }
+    },
+    {
+      "name": "Горячая зона (Храм пальбы)",
+      "nameEN": "Temple of Boom",
+      "nameRU": "Храм пальбы",
+      "nameTR": "Gürleyen Tapınak",
+      "nameES": "Templo estruendoso",
+      "nameDE": "Tempel des Codes",
+      "type": 5,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 8891498020604786656
+      }
+    },
+    {
+      "name": "Горячая зона (Хитрый трюк)",
+      "nameEN": "Golden Hacks",
+      "nameRU": "Хитрый трюк",
+      "nameTR": "Altın Saldırı",
+      "nameES": "Área analógica",
+      "nameDE": "Goldene Hacks",
+      "type": 5,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 2905990215973291549
+      }
+    },
+    {
+      "name": "Горячая зона (Арканоид)",
+      "nameEN": "Breakout Brawl",
+      "nameRU": "Арканоид",
+      "nameTR": "Vur Kaç",
+      "nameES": "Brawl frenético",
+      "nameDE": "Breakout-Brawl",
+      "type": 5,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -2204108595243649262
+      }
+    },
+    {
+      "name": "Горячая зона (Порядок и хаос)",
+      "nameEN": "Controller Chaos",
+      "nameRU": "Порядок и хаос",
+      "nameTR": "Kumanda Kavgası",
+      "nameES": "Consolas caóticas",
+      "nameDE": "Controller-Chaos",
+      "type": 5,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 1975342541157874937
+      }
+    },
+    {
+      "name": "Горячая зона (Уличный боец 2)",
+      "nameEN": "Street Brawler 2",
+      "nameRU": "Уличный боец 2",
+      "nameTR": "Sokak Savaşçısı 2",
+      "nameES": "Street brawler 2",
+      "nameDE": "Street Brawler 2",
+      "type": 5,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -4906975212265875583
+      }
+    },
+    {
+      "name": "Броубол (Зловредные поля)",
+      "nameEN": "Sneaky Fields",
+      "nameRU": "Зловредные поля",
+      "nameTR": "Sinsi Tarla",
+      "nameES": "Campos furtivos",
+      "nameDE": "Gewiefte Wiesen",
+      "type": 6,
+      "location": 3,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 2209633930267552507
+      }
+    },
+    {
+      "name": "Броубол (Пенальти)",
+      "nameEN": "Penalty Kick",
+      "nameRU": "Пенальти",
+      "nameTR": "Penaltı Atışı",
+      "nameES": "Penalti",
+      "nameDE": "Strafstoß",
+      "type": 6,
+      "location": 3,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 9002976392914559529
+      }
+    },
+    {
+      "name": "Броубол (Галактическая арена)",
+      "nameEN": "Galaxy Arena",
+      "nameRU": "Галактическая арена",
+      "nameTR": "Galaksi Arenası",
+      "nameES": "Arena galáctica",
+      "nameDE": "Milchstraßenarena",
+      "type": 6,
+      "location": 3,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -7514535256594807258
+      }
+    },
+    {
+      "name": "Броубол (Плечом к плечу)",
+      "nameEN": "Shoulder Bash",
+      "nameRU": "Плечом к плечу",
+      "nameTR": "Omuz Darbesi",
+      "nameES": "Césped artificial",
+      "nameDE": "Schulterschlag",
+      "type": 6,
+      "location": 3,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 3053632667891811186
+      }
+    },
+    {
+      "name": "Броубол (Центр поля)",
+      "nameEN": "Center Field",
+      "nameRU": "Центр поля",
+      "nameTR": "Orta Saha",
+      "nameES": "Centrocampo",
+      "nameDE": "Mittelfeld",
+      "type": 6,
+      "location": 3,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -1018063668529457380
+      }
+    },
+    {
+      "name": "Броубол (Кривой пляж)",
+      "nameEN": "Warped Beach",
+      "nameRU": "Кривой пляж",
+      "nameTR": "Çarpık Sahil",
+      "nameES": "Playa combada",
+      "nameDE": "Strandbogen",
+      "type": 6,
+      "location": 3,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 3058538778918867096
+      }
+    },
+    {
+      "name": "Броубол (Суперпляж)",
+      "nameEN": "Super Beach",
+      "nameRU": "Суперпляж",
+      "nameTR": "Süper Sahil",
+      "nameES": "Superplaya",
+      "nameDE": "Superstrand",
+      "type": 6,
+      "location": 3,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 4565081691927496081
+      }
+    },
+    {
+      "name": "Броубол (Игровая площадка)",
+      "nameEN": "Playbox",
+      "nameRU": "Игровая площадка",
+      "nameTR": "Oyun Kutusu",
+      "nameES": "Caja de peleas",
+      "nameDE": "Spielzeugkiste",
+      "type": 6,
+      "location": 3,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -6339245318387281464
+      }
+    },
+    {
+      "name": "Броубол (Замена на поле)",
+      "nameEN": "Substitute",
+      "nameRU": "Замена на поле",
+      "nameTR": "Oyuncu Değişikliği",
+      "nameES": "Sustitución",
+      "nameDE": "Von der Bank",
+      "type": 6,
+      "location": 3,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 750122729093804848
+      }
+    },
+    {
+      "name": "Награда за поимку (Каменный форт)",
+      "nameEN": "Stone Fort",
+      "nameRU": "Каменный форт",
+      "nameTR": "Taş Kale",
+      "nameES": "Fuerte de la muerte",
+      "nameDE": "Steinfort",
+      "type": 7,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 6070946649762965693
+      }
+    },
+    {
+      "name": "Награда за поимку (Падающая звезда)",
+      "nameEN": "Shooting Star",
+      "nameRU": "Падающая звезда",
+      "nameTR": "Kayan Yıldız",
+      "nameES": "Tiroteo estelar",
+      "nameDE": "Shootingstar",
+      "type": 7,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 5996388231321461603
+      }
+    },
+    {
+      "name": "Награда за поимку (Вечеринка в бассейне)",
+      "nameEN": "Pool Party",
+      "nameRU": "Вечеринка в бассейне",
+      "nameTR": "Havuz Partisi",
+      "nameES": "Fiesta fiera",
+      "nameDE": "Poolparty",
+      "type": 7,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -6024057055740383613
+      }
+    },
+    {
+      "name": "Награда за поимку (Засуха)",
+      "nameEN": "Dry Season",
+      "nameRU": "Засуха",
+      "nameTR": "Kurak Sezon",
+      "nameES": "Sequía sanguinaria",
+      "nameDE": "Trockenzeit",
+      "type": 7,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -7048383840358534239
+      }
+    },
+    {
+      "name": "Награда за поимку (Догонялки на пляже)",
+      "nameEN": "Beach Bounty",
+      "nameRU": "Догонялки на пляже",
+      "nameTR": "Sahilde Ödül Avı",
+      "nameES": "Caza veraniega",
+      "nameDE": "Strandhatz",
+      "type": 7,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 3735981818374599048
+      }
+    },
+    {
+      "name": "Награда за поимку (Тепловой удар)",
+      "nameEN": "Sunstroke",
+      "nameRU": "Тепловой удар",
+      "nameTR": "Güneş Çarpması",
+      "nameES": "Insolación",
+      "nameDE": "Sonnenstich",
+      "type": 7,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -7495284966508682487
+      }
+    },
+    {
+      "name": "Награда за поимку (Цепная реакция)",
+      "nameEN": "Chain Reaction",
+      "nameRU": "Цепная реакция",
+      "nameTR": "Zincir Tepkimesi",
+      "nameES": "Efecto dominó",
+      "nameDE": "Kettenreaktion",
+      "type": 7,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -7220434477918664133
+      }
+    },
+    {
+      "name": "Награда за поимку (Кольцо пушек)",
+      "nameEN": "Cozy Cannons",
+      "nameRU": "Кольцо пушек",
+      "nameTR": "Tehlikeli Top",
+      "nameES": "Artillería pesada",
+      "nameDE": "Krasse Kanonen",
+      "type": 7,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": -6954665720711168103
+      }
+    },
+    {
+      "name": "Награда за поимку (Жара)",
+      "nameEN": "Heat Wave",
+      "nameRU": "Жара",
+      "nameTR": "Sıcak Hava Dalgası",
+      "nameES": "Ola de calor",
+      "nameDE": "Hitzewelle",
+      "type": 7,
+      "location": 1,
+      "csvFile": {
+        "m_FileID": 0,
+        "m_PathID": 6695130827740653309
+      }
+    }
+  ]
+}

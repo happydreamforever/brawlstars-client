@@ -1,0 +1,1 @@
+using UnityEngine; namespace EpicToonFX { public partial class ETFXPitchRandomizer:MonoBehaviour { public float randomPercent; private void Start(){var a=GetComponent<AudioSource>();if(a){float d=Mathf.Abs(randomPercent)*.01f;a.pitch*=Random.Range(1f-d,1f+d);}} }}
